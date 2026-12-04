@@ -1,0 +1,31 @@
+// ===========================================================================
+// GAME CONFIG — «Кругозор»: four short trivia puzzles a day, 3 orbs and 3 hearts each; 6 orbs of 12 win the day.
+// Contract with the platform: ../../../../docs/GAME_CONTRACT.md
+// ===========================================================================
+import GameComponent from './GameComponent.svelte';
+import { DAYS } from './data/days.js';
+import { WIN_ORBS } from './logic.js';
+
+export const GAME = {
+  id: 'krugozor-ru', // storage + backend namespace; MUST stay stable after launch
+  title: 'Кругозор',
+  tagline: 'Четыре короткие викторины каждый день. Собери 6 орбов из 12.',
+  anchorDate: [2026, 11, 4], // day 0 = 4 December 2026
+
+  component: GameComponent,
+
+  dayIndexes: () => DAYS.map((_, i) => i),
+  loadDay: (idx) => DAYS[idx] || null,
+
+  // Higher = better: orbs collected (0..12).
+  scoreOf: (result) => (result && typeof result.orbs === 'number' ? result.orbs : null),
+
+  //   <url> #<day> -- 8/12 орбов[, время]
+  //   🟡🟡⚪ 🟡🟡🟡 🟡⚪⚪ 🟡🟡⚪
+  shareLine(result, dayIdx, url) {
+    const per = result?.per ?? [];
+    const row = per.map((n) => '🟡'.repeat(n) + '⚪'.repeat(3 - n)).join(' ');
+    const verdict = (result?.orbs ?? 0) >= WIN_ORBS ? '🏆 ' : '';
+    return `${url} #${dayIdx} -- ${verdict}${result?.orbs ?? 0}/12 орбов\n${row}`;
+  }
+};
