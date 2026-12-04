@@ -3500,5 +3500,3902 @@ export const DAYS = [
     ]
    }
   ]
+ },
+ {
+  "puzzles": [
+   {
+    "id": "arctic-antarctic",
+    "title": "Арктика или Антарктика?",
+    "section": "Природа",
+    "engine": "groups",
+    "prompt": "Где живёт этот зверь?",
+    "note": "Белые медведи и пингвины никогда не встречаются в дикой природе: одни живут на севере, другие на юге.",
+    "labels": [
+     "Арктика",
+     "Антарктика"
+    ],
+    "cards": [
+     {
+      "t": "морской леопард",
+      "g": 1
+     },
+     {
+      "t": "нарвал",
+      "g": 0
+     },
+     {
+      "t": "белуха",
+      "g": 0
+     },
+     {
+      "t": "морж",
+      "g": 0
+     },
+     {
+      "t": "снежный буревестник",
+      "g": 1
+     },
+     {
+      "t": "императорский пингвин",
+      "g": 1
+     },
+     {
+      "t": "антарктический криль",
+      "g": 1
+     },
+     {
+      "t": "пингвин Адели",
+      "g": 1
+     },
+     {
+      "t": "песец",
+      "g": 0
+     },
+     {
+      "t": "овцебык",
+      "g": 0
+     },
+     {
+      "t": "белый медведь",
+      "g": 0
+     },
+     {
+      "t": "тюлень Уэдделла",
+      "g": 1
+     }
+    ]
+   },
+   {
+    "id": "writer-portrait",
+    "title": "Портрет писателя",
+    "section": "Искусство и спорт",
+    "engine": "reveal",
+    "prompt": "Угадайте писателя по фрагменту портрета.",
+    "mode": "zoom",
+    "items": [
+     {
+      "q": "Картинка 1",
+      "a": "Лев Толстой",
+      "alt": [
+       "Толстой"
+      ],
+      "img": "img/writer-portrait/0.jpg",
+      "credit": "Sergei Prokudin-Gorskii, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Leo_Tolstoy_1908_Portrait_(3x4_cropped).jpg"
+     },
+     {
+      "q": "Картинка 2",
+      "a": "Фёдор Достоевский",
+      "alt": [
+       "Достоевский"
+      ],
+      "img": "img/writer-portrait/1.jpg",
+      "credit": "Vasily Perov, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Vasily_Perov_-_%D0%9F%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82_%D0%A4.%D0%9C.%D0%94%D0%BE%D1%81%D1%82%D0%BE%D0%B5%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_-_Google_Art_Project.jpg"
+     },
+     {
+      "q": "Картинка 3",
+      "a": "Антон Чехов",
+      "alt": [
+       "Чехов"
+      ],
+      "img": "img/writer-portrait/2.jpg",
+      "credit": "V. Chekhovskii, Moscow, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Anton_Chekhov_1889.jpg"
+     },
+     {
+      "q": "Картинка 4",
+      "a": "Александр Пушкин",
+      "alt": [
+       "Пушкин"
+      ],
+      "img": "img/writer-portrait/3.jpg",
+      "credit": "Orest Kiprensky, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Orest_Kiprensky_-_%D0%9F%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82_%D0%BF%D0%BE%D1%8D%D1%82%D0%B0_%D0%90.%D0%A1.%D0%9F%D1%83%D1%88%D0%BA%D0%B8%D0%BD%D0%B0_-_Google_Art_Project.jpg"
+     },
+     {
+      "q": "Картинка 5",
+      "a": "Николай Гоголь",
+      "alt": [
+       "Гоголь"
+      ],
+      "img": "img/writer-portrait/4.jpg",
+      "credit": "Sergey Lvovich Levitsky, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:NV_Gogol.png"
+     },
+     {
+      "q": "Картинка 6",
+      "a": "Уильям Шекспир",
+      "alt": [
+       "Шекспир"
+      ],
+      "img": "img/writer-portrait/5.jpg",
+      "credit": "Attributed to John Taylor, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:William_Shakespeare_by_John_Taylor,_edited.jpg"
+     },
+     {
+      "q": "Картинка 7",
+      "a": "Марк Твен",
+      "alt": [
+       "Твен"
+      ],
+      "img": "img/writer-portrait/6.jpg",
+      "credit": "A.F. Bradley, New York, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Mark_Twain_by_AF_Bradley_(cropped_2).jpg"
+     },
+     {
+      "q": "Картинка 8",
+      "a": "Эрнест Хемингуэй",
+      "alt": [
+       "Хемингуэй"
+      ],
+      "img": "img/writer-portrait/7.jpg",
+      "credit": "Lloyd Arnold, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:ErnestHemingway.jpg"
+     },
+     {
+      "q": "Картинка 9",
+      "a": "Оскар Уайльд",
+      "alt": [
+       "Уайльд"
+      ],
+      "img": "img/writer-portrait/8.jpg",
+      "credit": "Napoleon Sarony / Adam Cuerden, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Oscar_Wilde_by_Napoleon_Sarony._Three-quarter-length_photograph,_seated_(cropped).jpg"
+     },
+     {
+      "q": "Картинка 10",
+      "a": "Чарльз Диккенс",
+      "alt": [
+       "Диккенс"
+      ],
+      "img": "img/writer-portrait/9.jpg",
+      "credit": "Jeremiah Gurney, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Dickens_Gurney_head.jpg"
+     }
+    ],
+    "images": "Википедия/Викисклад, свободные лицензии"
+   },
+   {
+    "id": "rapper-or-river",
+    "title": "Рэпер или река?",
+    "section": "Музыка",
+    "engine": "groups",
+    "prompt": "Кто здесь русский рэпер, а что — река?",
+    "note": "Мста течёт в Ильмень, Сож — приток Днепра, Тым и Кеть — притоки Оби, Иж — приток Камы (на нём Ижевск), Уса — приток Печоры.",
+    "labels": [
+     "Рэпер",
+     "Река"
+    ],
+    "cards": [
+     {
+      "t": "Кравц",
+      "g": 0
+     },
+     {
+      "t": "Хаски",
+      "g": 0
+     },
+     {
+      "t": "Иж",
+      "g": 1
+     },
+     {
+      "t": "Птаха",
+      "g": 0
+     },
+     {
+      "t": "Уса",
+      "g": 1
+     },
+     {
+      "t": "Тым",
+      "g": 1
+     },
+     {
+      "t": "Гуф",
+      "g": 0
+     },
+     {
+      "t": "Мот",
+      "g": 0
+     },
+     {
+      "t": "Сож",
+      "g": 1
+     },
+     {
+      "t": "Кеть",
+      "g": 1
+     },
+     {
+      "t": "Мста",
+      "g": 1
+     },
+     {
+      "t": "Мияги",
+      "g": 0
+     }
+    ]
+   },
+   {
+    "id": "banknotes",
+    "title": "Кто на купюре",
+    "section": "История",
+    "engine": "input",
+    "prompt": "Кто изображён на этой банкноте?",
+    "items": [
+     {
+      "q": "1 доллар США",
+      "a": "Джордж Вашингтон",
+      "alt": [
+       "Вашингтон"
+      ]
+     },
+     {
+      "q": "5 долларов США",
+      "a": "Авраам Линкольн",
+      "alt": [
+       "Линкольн"
+      ]
+     },
+     {
+      "q": "10 долларов США",
+      "a": "Александр Гамильтон",
+      "alt": [
+       "Гамильтон"
+      ]
+     },
+     {
+      "q": "20 долларов США",
+      "a": "Эндрю Джексон",
+      "alt": [
+       "Джексон"
+      ]
+     },
+     {
+      "q": "50 долларов США",
+      "a": "Улисс Грант",
+      "alt": [
+       "Грант"
+      ]
+     },
+     {
+      "q": "100 долларов США",
+      "a": "Бенджамин Франклин",
+      "alt": [
+       "Франклин"
+      ]
+     },
+     {
+      "q": "5 фунтов (на обороте)",
+      "a": "Уинстон Черчилль",
+      "alt": [
+       "Черчилль"
+      ]
+     },
+     {
+      "q": "10 фунтов (на обороте)",
+      "a": "Джейн Остин",
+      "alt": [
+       "Остин"
+      ]
+     },
+     {
+      "q": "20 фунтов (на обороте)",
+      "a": "Уильям Тёрнер",
+      "alt": [
+       "Тёрнер",
+       "Тернер"
+      ]
+     },
+     {
+      "q": "50 фунтов (на обороте)",
+      "a": "Алан Тьюринг",
+      "alt": [
+       "Тьюринг"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "puzzles": [
+   {
+    "id": "he-and-she",
+    "title": "Он и она",
+    "section": "Язык",
+    "engine": "input",
+    "prompt": "Назовите пару: самку для самца или самца для самки.",
+    "items": [
+     {
+      "q": "тетерев → ?",
+      "a": "тетёрка",
+      "alt": [
+       "тетерка"
+      ]
+     },
+     {
+      "q": "утка → ?",
+      "a": "селезень"
+     },
+     {
+      "q": "лось → ?",
+      "a": "лосиха"
+     },
+     {
+      "q": "индюк → ?",
+      "a": "индейка",
+      "alt": [
+       "индюшка"
+      ]
+     },
+     {
+      "q": "кобыла → ?",
+      "a": "жеребец"
+     },
+     {
+      "q": "кабан → ?",
+      "a": "свинья",
+      "alt": [
+       "кабаниха"
+      ]
+     },
+     {
+      "q": "овца → ?",
+      "a": "баран"
+     },
+     {
+      "q": "глухарь → ?",
+      "a": "глухарка"
+     },
+     {
+      "q": "пчела-матка → ?",
+      "a": "трутень"
+     },
+     {
+      "q": "корова → ?",
+      "a": "бык"
+     }
+    ]
+   },
+   {
+    "id": "sink-or-float",
+    "title": "Утонет?",
+    "section": "Наука",
+    "engine": "groups",
+    "prompt": "Что утонет в пресной воде, а что останется на плаву?",
+    "note": "Эбеновое дерево плотнее воды. Апельсин держит на плаву кожура с пузырьками воздуха, без неё он тонет. Свежее яйцо тонет, тухлое всплывает.",
+    "labels": [
+     "Утонет",
+     "Плавает"
+    ],
+    "cards": [
+     {
+      "t": "стеклянный шарик",
+      "g": 0
+     },
+     {
+      "t": "эбеновое дерево",
+      "g": 0
+     },
+     {
+      "t": "кокос",
+      "g": 1
+     },
+     {
+      "t": "бальса",
+      "g": 1
+     },
+     {
+      "t": "апельсин в кожуре",
+      "g": 1
+     },
+     {
+      "t": "свежее куриное яйцо",
+      "g": 0
+     },
+     {
+      "t": "алюминиевая ложка",
+      "g": 0
+     },
+     {
+      "t": "лёд",
+      "g": 1
+     },
+     {
+      "t": "пемза",
+      "g": 1
+     },
+     {
+      "t": "пробка",
+      "g": 1
+     },
+     {
+      "t": "очищенный апельсин",
+      "g": 0
+     },
+     {
+      "t": "гранит",
+      "g": 0
+     }
+    ]
+   },
+   {
+    "id": "lost-in-translation",
+    "title": "Трудности перевода",
+    "section": "Масс-культура",
+    "engine": "pairs",
+    "prompt": "Сопоставьте оригинальное название фильма с прокатным.",
+    "left": [
+     "Die Hard",
+     "Some Like It Hot",
+     "Les Intouchables",
+     "The Hangover",
+     "Knocked Up",
+     "Superbad",
+     "Ocean's Eleven",
+     "Lost in Translation",
+     "The Fast and the Furious",
+     "Lock, Stock and Two Smoking Barrels"
+    ],
+    "right": [
+     "Крепкий орешек",
+     "В джазе только девушки",
+     "1+1",
+     "Мальчишник в Вегасе",
+     "Немножко беременна",
+     "SuperПерцы",
+     "Одиннадцать друзей Оушена",
+     "Трудности перевода",
+     "Форсаж",
+     "Карты, деньги, два ствола"
+    ],
+    "lorder": [
+     9,
+     1,
+     6,
+     7,
+     3,
+     5,
+     2,
+     4,
+     0,
+     8
+    ],
+    "rorder": [
+     4,
+     0,
+     3,
+     9,
+     7,
+     6,
+     8,
+     5,
+     1,
+     2
+    ]
+   },
+   {
+    "id": "flag-detail-2",
+    "title": "Флаг по детали II",
+    "section": "География",
+    "engine": "reveal",
+    "prompt": "Угадайте страну по фрагменту флага.",
+    "mode": "zoom",
+    "items": [
+     {
+      "q": "Картинка 1",
+      "a": "Кения",
+      "img": "img/flag-detail-2/0.jpg",
+      "credit": "User:Pumbaa80, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Kenya.svg"
+     },
+     {
+      "q": "Картинка 2",
+      "a": "Албания",
+      "img": "img/flag-detail-2/1.jpg",
+      "credit": "Sadik Kaceli, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Albania.svg"
+     },
+     {
+      "q": "Картинка 3",
+      "a": "Аргентина",
+      "img": "img/flag-detail-2/2.jpg",
+      "credit": "Manuel Belgrano, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Argentina.svg"
+     },
+     {
+      "q": "Картинка 4",
+      "a": "Южная Корея",
+      "alt": [
+       "Корея"
+      ],
+      "img": "img/flag-detail-2/3.jpg",
+      "credit": "Original: Government of the Republic of Korea Vector: Great Brightstar, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Flag_of_South_Korea.svg"
+     },
+     {
+      "q": "Картинка 5",
+      "a": "Канада",
+      "img": "img/flag-detail-2/4.jpg",
+      "credit": "Original: George F. G. Stanley Modified by: The original uploader was Illegitima, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Canada_(Pantone).svg"
+     },
+     {
+      "q": "Картинка 6",
+      "a": "Казахстан",
+      "img": "img/flag-detail-2/5.jpg",
+      "credit": "Shaken Niyazbekop, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Kazakhstan.svg"
+     },
+     {
+      "q": "Картинка 7",
+      "a": "Непал",
+      "img": "img/flag-detail-2/6.jpg",
+      "credit": "Drawn by Pumbaa80, Achim1999, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Nepal.svg"
+     },
+     {
+      "q": "Картинка 8",
+      "a": "Барбадос",
+      "img": "img/flag-detail-2/7.jpg",
+      "credit": "User:Denelson83, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Barbados.svg"
+     },
+     {
+      "q": "Картинка 9",
+      "a": "Папуа — Новая Гвинея",
+      "alt": [
+       "Папуа-Новая Гвинея"
+      ],
+      "img": "img/flag-detail-2/8.jpg",
+      "credit": "User:Nightstallion, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Papua_New_Guinea.svg"
+     },
+     {
+      "q": "Картинка 10",
+      "a": "Киргизия",
+      "alt": [
+       "Кыргызстан"
+      ],
+      "img": "img/flag-detail-2/9.jpg",
+      "credit": "Shakiev N.T., Primov U.B., общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Kyrgyzstan.svg"
+     }
+    ],
+    "images": "Википедия/Викисклад, свободные лицензии"
+   }
+  ]
+ },
+ {
+  "puzzles": [
+   {
+    "id": "color-phrase",
+    "title": "Цвет пропущен",
+    "section": "Язык",
+    "engine": "input",
+    "prompt": "Вставьте пропущенный цвет.",
+    "items": [
+     {
+      "q": "«___ дыра» — объект, из которого не вырваться даже свету",
+      "a": "чёрная"
+     },
+     {
+      "q": "«___ кардинал» — тайный правитель",
+      "a": "серый"
+     },
+     {
+      "q": "«___ ворона» — тот, кто не похож на остальных",
+      "a": "белая"
+     },
+     {
+      "q": "«___ змий» — алкоголь",
+      "a": "зелёный"
+     },
+     {
+      "q": "«___ вещество» — то, чем думают",
+      "a": "серое"
+     },
+     {
+      "q": "«___ книга» — список редких видов",
+      "a": "красная"
+     },
+     {
+      "q": "«___ кровь» — аристократия",
+      "a": "голубая"
+     },
+     {
+      "q": "«___ пресса» — бульварные газеты",
+      "a": "жёлтая"
+     },
+     {
+      "q": "«___ золото» — нефть",
+      "a": "чёрное"
+     },
+     {
+      "q": "«___ ночи» — летом в Петербурге",
+      "a": "белые"
+     }
+    ]
+   },
+   {
+    "id": "nobel-writers",
+    "title": "Нобелевский лауреат?",
+    "section": "Искусство и спорт",
+    "engine": "groups",
+    "prompt": "Кто из писателей получил Нобелевскую премию по литературе?",
+    "note": "Толстого номинировали несколько раз, но премию так и не дали. Пастернак от премии был вынужден отказаться.",
+    "labels": [
+     "Получил",
+     "Не получил"
+    ],
+    "cards": [
+     {
+      "t": "Александр Солженицын",
+      "g": 0
+     },
+     {
+      "t": "Иосиф Бродский",
+      "g": 0
+     },
+     {
+      "t": "Борис Пастернак",
+      "g": 0
+     },
+     {
+      "t": "Антон Чехов",
+      "g": 1
+     },
+     {
+      "t": "Иван Бунин",
+      "g": 0
+     },
+     {
+      "t": "Хорхе Луис Борхес",
+      "g": 1
+     },
+     {
+      "t": "Джеймс Джойс",
+      "g": 1
+     },
+     {
+      "t": "Михаил Шолохов",
+      "g": 0
+     },
+     {
+      "t": "Владимир Маяковский",
+      "g": 1
+     },
+     {
+      "t": "Владимир Набоков",
+      "g": 1
+     },
+     {
+      "t": "Лев Толстой",
+      "g": 1
+     },
+     {
+      "t": "Эрнест Хемингуэй",
+      "g": 0
+     }
+    ]
+   },
+   {
+    "id": "composer-portrait",
+    "title": "Портрет композитора",
+    "section": "Музыка",
+    "engine": "reveal",
+    "prompt": "Угадайте композитора по фрагменту портрета.",
+    "mode": "zoom",
+    "items": [
+     {
+      "q": "Картинка 1",
+      "a": "Вольфганг Амадей Моцарт",
+      "alt": [
+       "Моцарт"
+      ],
+      "img": "img/composer-portrait/0.jpg",
+      "credit": "Johann Nepomuk della Croce, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:The_Mozart_Family_-_Wolfgang_Amadeus_Mozart_headshot.jpg"
+     },
+     {
+      "q": "Картинка 2",
+      "a": "Людвиг ван Бетховен",
+      "alt": [
+       "Бетховен"
+      ],
+      "img": "img/composer-portrait/1.jpg",
+      "credit": "Joseph Karl Stieler, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Joseph_Karl_Stieler%27s_Beethoven_mit_dem_Manuskript_der_Missa_solemnis.jpg"
+     },
+     {
+      "q": "Картинка 3",
+      "a": "Иоганн Себастьян Бах",
+      "alt": [
+       "Бах"
+      ],
+      "img": "img/composer-portrait/2.jpg",
+      "credit": "Elias Gottlob Haussmann, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Johann_Sebastian_Bach.jpg"
+     },
+     {
+      "q": "Картинка 4",
+      "a": "Пётр Чайковский",
+      "alt": [
+       "Чайковский"
+      ],
+      "img": "img/composer-portrait/3.jpg",
+      "credit": "Émile Reutlinger, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Tchaikovsky_by_Reutlinger_(cropped).jpg"
+     },
+     {
+      "q": "Картинка 5",
+      "a": "Фредерик Шопен",
+      "alt": [
+       "Шопен"
+      ],
+      "img": "img/composer-portrait/4.jpg",
+      "credit": "Louis-Auguste Bisson, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Frederic_Chopin_photo.jpeg"
+     },
+     {
+      "q": "Картинка 6",
+      "a": "Антонио Вивальди",
+      "alt": [
+       "Вивальди"
+      ],
+      "img": "img/composer-portrait/5.jpg",
+      "credit": "Unidentified painter, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Vivaldi.jpg"
+     },
+     {
+      "q": "Картинка 7",
+      "a": "Сергей Рахманинов",
+      "alt": [
+       "Рахманинов"
+      ],
+      "img": "img/composer-portrait/6.jpg",
+      "credit": "Kubey-Rembrandt Studios, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Sergei_Rachmaninoff,_pianist_(SAYRE_1608)_(restored).jpg"
+     },
+     {
+      "q": "Картинка 8",
+      "a": "Джузеппе Верди",
+      "alt": [
+       "Верди"
+      ],
+      "img": "img/composer-portrait/7.jpg",
+      "credit": "Ferdinand Mulnier, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Giuseppe_Verdi_by_Ferdinand_Mulnier_BW.jpg"
+     },
+     {
+      "q": "Картинка 9",
+      "a": "Рихард Вагнер",
+      "alt": [
+       "Вагнер"
+      ],
+      "img": "img/composer-portrait/8.jpg",
+      "credit": "Franz Hanfstaengl, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:RichardWagner.jpg"
+     },
+     {
+      "q": "Картинка 10",
+      "a": "Иоганн Штраус",
+      "alt": [
+       "Штраус"
+      ],
+      "img": "img/composer-portrait/9.jpg",
+      "credit": "Fritz Luckhardt / Adam Cuerden, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Johann_Strauss_II_by_Fritz_Luckhardt_3-4_crop.jpg"
+     }
+    ],
+    "images": "Википедия/Викисклад, свободные лицензии"
+   },
+   {
+    "id": "older-than-usa",
+    "title": "Старше США?",
+    "section": "История",
+    "engine": "groups",
+    "prompt": "Что появилось раньше, чем США (1776), а что — позже?",
+    "note": "Гарвард — 1636, Британский музей — 1753, МГУ — 1755, Эрмитаж — 1764, «Британника» — 1768. Нью-Йоркская биржа и «Марсельеза» — 1792, Лувр открылся как музей в 1793-м.",
+    "labels": [
+     "Раньше",
+     "Позже"
+    ],
+    "cards": [
+     {
+      "t": "«Британская энциклопедия»",
+      "g": 0
+     },
+     {
+      "t": "Московский университет",
+      "g": 0
+     },
+     {
+      "t": "Гарвардский университет",
+      "g": 0
+     },
+     {
+      "t": "Британский музей",
+      "g": 0
+     },
+     {
+      "t": "Мариинский театр",
+      "g": 1
+     },
+     {
+      "t": "Эрмитаж",
+      "g": 0
+     },
+     {
+      "t": "Санкт-Петербург",
+      "g": 0
+     },
+     {
+      "t": "Лувр как музей",
+      "g": 1
+     },
+     {
+      "t": "«Марсельеза»",
+      "g": 1
+     },
+     {
+      "t": "метрическая система",
+      "g": 1
+     },
+     {
+      "t": "первая британская колония в Австралии",
+      "g": 1
+     },
+     {
+      "t": "Нью-Йоркская фондовая биржа",
+      "g": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "puzzles": [
+   {
+    "id": "team-size",
+    "title": "Сколько на поле?",
+    "section": "Искусство и спорт",
+    "engine": "input",
+    "prompt": "Сколько игроков одной команды одновременно в игре (с вратарём)?",
+    "items": [
+     {
+      "q": "футбол",
+      "a": "11",
+      "alt": [
+       "одиннадцать"
+      ]
+     },
+     {
+      "q": "баскетбол",
+      "a": "5",
+      "alt": [
+       "пять"
+      ]
+     },
+     {
+      "q": "волейбол",
+      "a": "6",
+      "alt": [
+       "шесть"
+      ]
+     },
+     {
+      "q": "хоккей с шайбой",
+      "a": "6",
+      "alt": [
+       "шесть"
+      ]
+     },
+     {
+      "q": "регби-15",
+      "a": "15",
+      "alt": [
+       "пятнадцать"
+      ]
+     },
+     {
+      "q": "водное поло",
+      "a": "7",
+      "alt": [
+       "семь"
+      ]
+     },
+     {
+      "q": "бейсбол",
+      "a": "9",
+      "alt": [
+       "девять"
+      ]
+     },
+     {
+      "q": "крикет",
+      "a": "11",
+      "alt": [
+       "одиннадцать"
+      ]
+     },
+     {
+      "q": "керлинг",
+      "a": "4",
+      "alt": [
+       "четыре"
+      ]
+     },
+     {
+      "q": "пляжный волейбол",
+      "a": "2",
+      "alt": [
+       "два"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "pokemon-or-pill",
+    "title": "Покемон или лекарство?",
+    "section": "Масс-культура",
+    "engine": "groups",
+    "prompt": "Это покемон или препарат из российской аптеки?",
+    "labels": [
+     "Покемон",
+     "Лекарство"
+    ],
+    "cards": [
+     {
+      "t": "Мирамистин",
+      "g": 1
+     },
+     {
+      "t": "Эксеггутор",
+      "g": 0
+     },
+     {
+      "t": "Пантогам",
+      "g": 1
+     },
+     {
+      "t": "Оникс",
+      "g": 0
+     },
+     {
+      "t": "Метапод",
+      "g": 0
+     },
+     {
+      "t": "Ингавирин",
+      "g": 1
+     },
+     {
+      "t": "Вапореон",
+      "g": 0
+     },
+     {
+      "t": "Кадабра",
+      "g": 0
+     },
+     {
+      "t": "Магнемайт",
+      "g": 0
+     },
+     {
+      "t": "Кагоцел",
+      "g": 1
+     },
+     {
+      "t": "Эргоферон",
+      "g": 1
+     },
+     {
+      "t": "Арбидол",
+      "g": 1
+     }
+    ]
+   },
+   {
+    "id": "fruit-zoom",
+    "title": "Фрукт по кусочку",
+    "section": "Природа",
+    "engine": "reveal",
+    "prompt": "Угадайте фрукт по фрагменту фото.",
+    "mode": "zoom",
+    "items": [
+     {
+      "q": "Картинка 1",
+      "a": "питахайя",
+      "alt": [
+       "драконов фрукт",
+       "питайя"
+      ],
+      "img": "img/fruit-zoom/0.jpg",
+      "credit": "SMasters, CC BY-SA 3.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Pitaya_cross_section_ed2.jpg",
+      "focus": [
+       0.78,
+       0.5
+      ]
+     },
+     {
+      "q": "Картинка 2",
+      "a": "киви",
+      "img": "img/fruit-zoom/1.jpg",
+      "credit": "André Karwath aka Aka, CC BY-SA 2.5",
+      "link": "https://commons.wikimedia.org/wiki/File:Kiwi_aka.jpg"
+     },
+     {
+      "q": "Картинка 3",
+      "a": "гранат",
+      "img": "img/fruit-zoom/2.jpg",
+      "credit": "Augustus Binu : flickr, CC BY-SA 3.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Pomegranate_Juice_(2019).jpg"
+     },
+     {
+      "q": "Картинка 4",
+      "a": "дуриан",
+      "img": "img/fruit-zoom/3.jpg",
+      "credit": "مانفی, CC BY-SA 4.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Durian_in_black.jpg"
+     },
+     {
+      "q": "Картинка 5",
+      "a": "рамбутан",
+      "img": "img/fruit-zoom/4.jpg",
+      "credit": "Muhammad Mahdi Karim, GFDL 1.2",
+      "link": "https://commons.wikimedia.org/wiki/File:Rambutan_white_background_alt.jpg",
+      "focus": [
+       0.3,
+       0.5
+      ]
+     },
+     {
+      "q": "Картинка 6",
+      "a": "карамбола",
+      "img": "img/fruit-zoom/5.jpg",
+      "credit": "общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Averrhoa_carambola_ARS_k5735-7.jpg"
+     },
+     {
+      "q": "Картинка 7",
+      "a": "личи",
+      "img": "img/fruit-zoom/6.jpg",
+      "credit": "B.navez, CC BY-SA 3.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Litchi_chinensis_fruits.JPG"
+     },
+     {
+      "q": "Картинка 8",
+      "a": "мангостин",
+      "img": "img/fruit-zoom/7.jpg",
+      "credit": "Berthe Hoola van Nooten (1817-1892), Pieter De Pannemaeker (lithographer), общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Berthe_Hoola_van_Nooten48.jpg"
+     },
+     {
+      "q": "Картинка 9",
+      "a": "ананас",
+      "img": "img/fruit-zoom/8.jpg",
+      "credit": "Suniltg at Malayalam Wikipedia, CC BY 3.0",
+      "link": "https://commons.wikimedia.org/wiki/File:%E0%B4%95%E0%B5%88%E0%B4%A4%E0%B4%9A%E0%B5%8D%E0%B4%9A%E0%B4%95%E0%B5%8D%E0%B4%95.jpg"
+     },
+     {
+      "q": "Картинка 10",
+      "a": "физалис",
+      "img": "img/fruit-zoom/9.jpg",
+      "credit": "No machine-readable author provided. JuanseG~commonswiki assumed, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Uchuva_2005.jpg"
+     }
+    ],
+    "images": "Википедия/Викисклад, свободные лицензии"
+   },
+   {
+    "id": "country-silhouette-2",
+    "title": "Силуэт страны II",
+    "section": "География",
+    "engine": "reveal",
+    "prompt": "Угадайте страну по силуэту.",
+    "mode": "full",
+    "items": [
+     {
+      "q": "Картинка 1",
+      "a": "Великобритания",
+      "alt": [
+       "Британия",
+       "Соединённое Королевство"
+      ],
+      "img": "img/country-silhouette-2/0.png",
+      "credit": "Natural Earth, общественное достояние",
+      "link": "https://www.naturalearthdata.com/"
+     },
+     {
+      "q": "Картинка 2",
+      "a": "Австралия",
+      "img": "img/country-silhouette-2/1.png",
+      "credit": "Natural Earth, общественное достояние",
+      "link": "https://www.naturalearthdata.com/"
+     },
+     {
+      "q": "Картинка 3",
+      "a": "Турция",
+      "img": "img/country-silhouette-2/2.png",
+      "credit": "Natural Earth, общественное достояние",
+      "link": "https://www.naturalearthdata.com/"
+     },
+     {
+      "q": "Картинка 4",
+      "a": "Греция",
+      "img": "img/country-silhouette-2/3.png",
+      "credit": "Natural Earth, общественное достояние",
+      "link": "https://www.naturalearthdata.com/"
+     },
+     {
+      "q": "Картинка 5",
+      "a": "Мексика",
+      "img": "img/country-silhouette-2/4.png",
+      "credit": "Natural Earth, общественное достояние",
+      "link": "https://www.naturalearthdata.com/"
+     },
+     {
+      "q": "Картинка 6",
+      "a": "Таиланд",
+      "img": "img/country-silhouette-2/5.png",
+      "credit": "Natural Earth, общественное достояние",
+      "link": "https://www.naturalearthdata.com/"
+     },
+     {
+      "q": "Картинка 7",
+      "a": "Сомали",
+      "img": "img/country-silhouette-2/6.png",
+      "credit": "Natural Earth, общественное достояние",
+      "link": "https://www.naturalearthdata.com/"
+     },
+     {
+      "q": "Картинка 8",
+      "a": "Куба",
+      "img": "img/country-silhouette-2/7.png",
+      "credit": "Natural Earth, общественное достояние",
+      "link": "https://www.naturalearthdata.com/"
+     },
+     {
+      "q": "Картинка 9",
+      "a": "Исландия",
+      "img": "img/country-silhouette-2/8.png",
+      "credit": "Natural Earth, общественное достояние",
+      "link": "https://www.naturalearthdata.com/"
+     },
+     {
+      "q": "Картинка 10",
+      "a": "Казахстан",
+      "img": "img/country-silhouette-2/9.png",
+      "credit": "Natural Earth, общественное достояние",
+      "link": "https://www.naturalearthdata.com/"
+     }
+    ],
+    "images": "Natural Earth, общественное достояние"
+   }
+  ]
+ },
+ {
+  "puzzles": [
+   {
+    "id": "discoveries",
+    "title": "Кто открыл",
+    "section": "Наука",
+    "engine": "pairs",
+    "prompt": "Сопоставьте открытие с учёным.",
+    "left": [
+     "пенициллин",
+     "радиоактивность",
+     "электрон",
+     "закон всемирного тяготения",
+     "периодический закон",
+     "X-лучи",
+     "условный рефлекс",
+     "группы крови",
+     "пульсары",
+     "вакцина от бешенства"
+    ],
+    "right": [
+     "Александр Флеминг",
+     "Анри Беккерель",
+     "Джозеф Джон Томсон",
+     "Исаак Ньютон",
+     "Дмитрий Менделеев",
+     "Вильгельм Рентген",
+     "Иван Павлов",
+     "Карл Ландштейнер",
+     "Джоселин Белл",
+     "Луи Пастер"
+    ],
+    "lorder": [
+     6,
+     9,
+     1,
+     5,
+     7,
+     4,
+     2,
+     0,
+     3,
+     8
+    ],
+    "rorder": [
+     3,
+     1,
+     6,
+     7,
+     4,
+     8,
+     5,
+     2,
+     9,
+     0
+    ]
+   },
+   {
+    "id": "band-members",
+    "title": "Чья участница? Чей участник?",
+    "section": "Музыка",
+    "engine": "pairs",
+    "prompt": "Сопоставьте участника с группой.",
+    "left": [
+     "Джери Халлиуэлл",
+     "Бейонсе",
+     "Джастин Тимберлейк",
+     "Робби Уильямс",
+     "Ник Картер",
+     "Гарри Стайлс",
+     "Чимин",
+     "Лиса",
+     "Юлия Волкова",
+     "Жанна Фриске"
+    ],
+    "right": [
+     "Spice Girls",
+     "Destiny's Child",
+     "'N Sync",
+     "Take That",
+     "Backstreet Boys",
+     "One Direction",
+     "BTS",
+     "BLACKPINK",
+     "«Тату»",
+     "«Блестящие»"
+    ],
+    "lorder": [
+     9,
+     6,
+     2,
+     4,
+     8,
+     3,
+     7,
+     0,
+     5,
+     1
+    ],
+    "rorder": [
+     5,
+     9,
+     7,
+     3,
+     2,
+     0,
+     8,
+     4,
+     6,
+     1
+    ]
+   },
+   {
+    "id": "politician-portrait",
+    "title": "Портрет политика",
+    "section": "История",
+    "engine": "reveal",
+    "prompt": "Угадайте исторического деятеля по фрагменту изображения.",
+    "mode": "zoom",
+    "items": [
+     {
+      "q": "Картинка 1",
+      "a": "Юлий Цезарь",
+      "alt": [
+       "Цезарь"
+      ],
+      "img": "img/politician-portrait/0.jpg",
+      "credit": "Ángel M. Felicísimo from Mérida, España, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Retrato_de_Julio_C%C3%A9sar_(26724093101)_(cropped).jpg"
+     },
+     {
+      "q": "Картинка 2",
+      "a": "Джордж Вашингтон",
+      "alt": [
+       "Вашингтон"
+      ],
+      "img": "img/politician-portrait/1.jpg",
+      "credit": "Gilbert Stuart, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Gilbert_Stuart_Williamstown_Portrait_of_George_Washington.jpg"
+     },
+     {
+      "q": "Картинка 3",
+      "a": "Авраам Линкольн",
+      "alt": [
+       "Линкольн"
+      ],
+      "img": "img/politician-portrait/2.jpg",
+      "credit": "Alexander Gardner, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Abraham_Lincoln_O-77_matte_collodion_print.jpg"
+     },
+     {
+      "q": "Картинка 4",
+      "a": "Уинстон Черчилль",
+      "alt": [
+       "Черчилль"
+      ],
+      "img": "img/politician-portrait/3.jpg",
+      "credit": "общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Sir_Winston_Churchill_-_19086236948_(restored).jpg"
+     },
+     {
+      "q": "Картинка 5",
+      "a": "Чингисхан",
+      "img": "img/politician-portrait/4.jpg",
+      "credit": "автор неизвестен, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:YuanEmperorAlbumGenghisPortrait.jpg"
+     },
+     {
+      "q": "Картинка 6",
+      "a": "Владимир Ленин",
+      "alt": [
+       "Ленин"
+      ],
+      "img": "img/politician-portrait/5.jpg",
+      "credit": "Unknown, presumably official, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Lenin_in_1920_(cropped).jpg"
+     },
+     {
+      "q": "Картинка 7",
+      "a": "Махатма Ганди",
+      "alt": [
+       "Ганди"
+      ],
+      "img": "img/politician-portrait/6.jpg",
+      "credit": "Elliott & Fry, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Mahatma-Gandhi,_studio,_1931.jpg"
+     },
+     {
+      "q": "Картинка 8",
+      "a": "Шарль де Голль",
+      "alt": [
+       "де Голль"
+      ],
+      "img": "img/politician-portrait/7.jpg",
+      "credit": "Office of War Information, Overseas Picture Division., общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:De_Gaulle-OWI_(cropped)_(c)(2).jpg"
+     },
+     {
+      "q": "Картинка 9",
+      "a": "Елизавета II",
+      "img": "img/politician-portrait/8.jpg",
+      "credit": "Donald McKague, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Queen_Elizabeth_II_official_portrait_for_1959_tour_(retouched)_(cropped)_(3-to-4_aspect_ratio).jpg"
+     },
+     {
+      "q": "Картинка 10",
+      "a": "Наполеон Бонапарт",
+      "alt": [
+       "Наполеон"
+      ],
+      "img": "img/politician-portrait/9.jpg",
+      "credit": "Jacques-Louis David, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg"
+     }
+    ],
+    "images": "Википедия/Викисклад, свободные лицензии"
+   },
+   {
+    "id": "number-inside",
+    "title": "Число внутри",
+    "section": "Язык",
+    "engine": "input",
+    "prompt": "В каждом ответе спрятано число: сто, три, пять, семь или сорок.",
+    "items": [
+     {
+      "q": "Птица-воровка",
+      "a": "сорока"
+     },
+     {
+      "q": "Сторона света, где встаёт солнце",
+      "a": "восток"
+     },
+     {
+      "q": "Земноводное с гребнем на спине",
+      "a": "тритон"
+     },
+     {
+      "q": "Задняя часть стопы",
+      "a": "пятка"
+     },
+     {
+      "q": "Ячейка общества",
+      "a": "семья"
+     },
+     {
+      "q": "Предмет мебели на четырёх ножках",
+      "a": "стол"
+     },
+     {
+      "q": "Копна сена",
+      "a": "стог"
+     },
+     {
+      "q": "Пролитый кофе оставляет…",
+      "a": "пятно"
+     },
+     {
+      "q": "Жалобный звук от боли",
+      "a": "стон"
+     },
+     {
+      "q": "День недели перед субботой",
+      "a": "пятница"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "puzzles": [
+   {
+    "id": "disney-villains",
+    "title": "Злодеи Диснея",
+    "section": "Масс-культура",
+    "engine": "pairs",
+    "prompt": "Сопоставьте злодея с мультфильмом.",
+    "left": [
+     "Урсула",
+     "Шрам",
+     "Джафар",
+     "Круэлла де Виль",
+     "Малефисента",
+     "Капитан Крюк",
+     "Аид",
+     "Мать Готель",
+     "Гастон",
+     "Шерхан"
+    ],
+    "right": [
+     "«Русалочка»",
+     "«Король Лев»",
+     "«Аладдин»",
+     "«101 далматинец»",
+     "«Спящая красавица»",
+     "«Питер Пэн»",
+     "«Геркулес»",
+     "«Рапунцель»",
+     "«Красавица и чудовище»",
+     "«Книга джунглей»"
+    ],
+    "lorder": [
+     0,
+     5,
+     3,
+     9,
+     1,
+     7,
+     8,
+     4,
+     2,
+     6
+    ],
+    "rorder": [
+     4,
+     9,
+     3,
+     2,
+     0,
+     6,
+     7,
+     5,
+     8,
+     1
+    ]
+   },
+   {
+    "id": "olympic-mascots",
+    "title": "Талисман Олимпиады",
+    "section": "Искусство и спорт",
+    "engine": "pairs",
+    "prompt": "Сопоставьте талисман с Играми.",
+    "left": [
+     "Миша",
+     "Вальди (такса)",
+     "Коби",
+     "Фриж",
+     "Венлок",
+     "Белый мишка, Леопард и Зайка",
+     "Бин Дунь Дунь",
+     "Мирайтова",
+     "Винисиус",
+     "Фува"
+    ],
+    "right": [
+     "Москва-1980",
+     "Мюнхен-1972",
+     "Барселона-1992",
+     "Париж-2024",
+     "Лондон-2012",
+     "Сочи-2014",
+     "Пекин-2022",
+     "Токио-2020",
+     "Рио-2016",
+     "Пекин-2008"
+    ],
+    "lorder": [
+     4,
+     7,
+     8,
+     0,
+     6,
+     3,
+     1,
+     2,
+     5,
+     9
+    ],
+    "rorder": [
+     6,
+     7,
+     2,
+     3,
+     5,
+     0,
+     4,
+     8,
+     1,
+     9
+    ]
+   },
+   {
+    "id": "mushroom-zoom",
+    "title": "Гриб по кусочку",
+    "section": "Природа",
+    "engine": "reveal",
+    "prompt": "Угадайте гриб по фрагменту фото.",
+    "mode": "zoom",
+    "items": [
+     {
+      "q": "Картинка 1",
+      "a": "мухомор",
+      "alt": [
+       "красный мухомор"
+      ],
+      "img": "img/mushroom-zoom/0.jpg",
+      "credit": "Kieran Roy Powell, CC BY 4.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Amanita_muscaria_Aberystwyth_2023.jpg"
+     },
+     {
+      "q": "Картинка 2",
+      "a": "белый гриб",
+      "alt": [
+       "боровик"
+      ],
+      "img": "img/mushroom-zoom/1.jpg",
+      "credit": "ReddishClover, CC BY-SA 4.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Boletus_edulis_IT.jpg"
+     },
+     {
+      "q": "Картинка 3",
+      "a": "лисичка",
+      "img": "img/mushroom-zoom/2.jpg",
+      "credit": "CC BY-SA 3.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Chanterelle_Cantharellus_cibarius.jpg"
+     },
+     {
+      "q": "Картинка 4",
+      "a": "сморчок",
+      "img": "img/mushroom-zoom/3.jpg",
+      "credit": "Beentree, CC BY-SA 4.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Morchella_conica_1_beentree.jpg"
+     },
+     {
+      "q": "Картинка 5",
+      "a": "шампиньон",
+      "img": "img/mushroom-zoom/4.jpg",
+      "credit": "chris_73, CC BY-SA 3.0",
+      "link": "https://commons.wikimedia.org/wiki/File:ChampignonMushroom.jpg"
+     },
+     {
+      "q": "Картинка 6",
+      "a": "вешенка",
+      "img": "img/mushroom-zoom/5.jpg",
+      "credit": "voir ci-dessous / see below, CC BY 3.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Pleurotus_ostreatus_JPG7.jpg"
+     },
+     {
+      "q": "Картинка 7",
+      "a": "бледная поганка",
+      "img": "img/mushroom-zoom/6.jpg",
+      "credit": "Archenzo, CC BY-SA 3.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Amanita_phalloides_1.JPG"
+     },
+     {
+      "q": "Картинка 8",
+      "a": "подберёзовик",
+      "img": "img/mushroom-zoom/7.jpg",
+      "credit": "CC BY-SA 3.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Birkenpilz01.jpg"
+     },
+     {
+      "q": "Картинка 9",
+      "a": "сыроежка",
+      "img": "img/mushroom-zoom/8.jpg",
+      "credit": "Alan Rockefeller, CC BY-SA 4.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Russulamexicana.jpg"
+     },
+     {
+      "q": "Картинка 10",
+      "a": "навозник",
+      "alt": [
+       "навозник белый"
+      ],
+      "img": "img/mushroom-zoom/9.jpg",
+      "credit": "Bigredwine1, CC BY-SA 4.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Coprinus_comatus,_the_shaggy_ink_cap,_lawyer%27s_wig,_or_shaggy_mane_mushroom.jpg"
+     }
+    ],
+    "images": "Википедия/Викисклад, свободные лицензии"
+   },
+   {
+    "id": "capital-not-largest",
+    "title": "Главный, но не самый большой",
+    "section": "География",
+    "engine": "groups",
+    "prompt": "В каких странах столица — не самый крупный город?",
+    "labels": [
+     "Столица не крупнейшая",
+     "Столица крупнейшая"
+    ],
+    "cards": [
+     {
+      "t": "Бразилия",
+      "g": 0
+     },
+     {
+      "t": "Австралия",
+      "g": 0
+     },
+     {
+      "t": "Турция",
+      "g": 0
+     },
+     {
+      "t": "Великобритания",
+      "g": 1
+     },
+     {
+      "t": "США",
+      "g": 0
+     },
+     {
+      "t": "Аргентина",
+      "g": 1
+     },
+     {
+      "t": "Швейцария",
+      "g": 0
+     },
+     {
+      "t": "Канада",
+      "g": 0
+     },
+     {
+      "t": "Япония",
+      "g": 1
+     },
+     {
+      "t": "Египет",
+      "g": 1
+     },
+     {
+      "t": "Россия",
+      "g": 1
+     },
+     {
+      "t": "Франция",
+      "g": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "puzzles": [
+   {
+    "id": "band-country",
+    "title": "Откуда группа: мир",
+    "section": "Музыка",
+    "engine": "pairs",
+    "prompt": "Сопоставьте группу со страной.",
+    "left": [
+     "ABBA",
+     "AC/DC",
+     "U2",
+     "Rammstein",
+     "Måneskin",
+     "Nightwish",
+     "a-ha",
+     "BTS",
+     "Daft Punk",
+     "Sepultura"
+    ],
+    "right": [
+     "Швеция",
+     "Австралия",
+     "Ирландия",
+     "Германия",
+     "Италия",
+     "Финляндия",
+     "Норвегия",
+     "Южная Корея",
+     "Франция",
+     "Бразилия"
+    ],
+    "lorder": [
+     1,
+     0,
+     7,
+     6,
+     3,
+     4,
+     9,
+     5,
+     8,
+     2
+    ],
+    "rorder": [
+     5,
+     6,
+     4,
+     2,
+     3,
+     0,
+     9,
+     7,
+     8,
+     1
+    ]
+   },
+   {
+    "id": "false-friends",
+    "title": "Ложные друзья",
+    "section": "Язык",
+    "engine": "pairs",
+    "prompt": "Сопоставьте английское слово с его настоящим переводом.",
+    "left": [
+     "magazine",
+     "fabric",
+     "accurate",
+     "decade",
+     "lunatic",
+     "preservative",
+     "family",
+     "complexion",
+     "angina",
+     "intelligent"
+    ],
+    "right": [
+     "журнал",
+     "ткань",
+     "точный",
+     "десятилетие",
+     "безумец",
+     "консервант",
+     "семья",
+     "цвет лица",
+     "стенокардия",
+     "умный"
+    ],
+    "lorder": [
+     2,
+     6,
+     1,
+     0,
+     7,
+     3,
+     4,
+     9,
+     8,
+     5
+    ],
+    "rorder": [
+     0,
+     6,
+     8,
+     1,
+     7,
+     2,
+     9,
+     3,
+     4,
+     5
+    ]
+   },
+   {
+    "id": "space-zoom",
+    "title": "Космос по кусочку",
+    "section": "Наука",
+    "engine": "reveal",
+    "prompt": "Что на снимке?",
+    "mode": "zoom",
+    "items": [
+     {
+      "q": "Картинка 1",
+      "a": "Юпитер",
+      "img": "img/space-zoom/0.jpg",
+      "credit": "NASA/STSCI (S.T.A.R.S), общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Jupiter_OPAL_2024.png"
+     },
+     {
+      "q": "Картинка 2",
+      "a": "Сатурн",
+      "img": "img/space-zoom/1.jpg",
+      "credit": "NASA / JPL-Caltech / SSI / color composite by Gordan Ugarkovic, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Saturn_global_view_from_Cassini,_rings_open_Better_Colour.png"
+     },
+     {
+      "q": "Картинка 3",
+      "a": "Марс",
+      "img": "img/space-zoom/2.jpg",
+      "credit": "Kevin Gill from Los Angeles, CA, United States, CC BY 2.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Mars_-_August_30_2021_-_Flickr_-_Kevin_M._Gill.png"
+     },
+     {
+      "q": "Картинка 4",
+      "a": "Луна",
+      "img": "img/space-zoom/3.jpg",
+      "credit": "Gregory H. Revera, CC BY-SA 3.0",
+      "link": "https://commons.wikimedia.org/wiki/File:FullMoon2010.jpg"
+     },
+     {
+      "q": "Картинка 5",
+      "a": "Земля",
+      "img": "img/space-zoom/4.jpg",
+      "credit": "EUMETSAT, Attribution",
+      "link": "https://commons.wikimedia.org/wiki/File:Meteosat-12-fci-march-equinox-2025-noon.jpg"
+     },
+     {
+      "q": "Картинка 6",
+      "a": "галактика Андромеды",
+      "alt": [
+       "Андромеда",
+       "туманность Андромеды"
+      ],
+      "img": "img/space-zoom/5.jpg",
+      "credit": "Lviatour, CC BY-SA 2.5",
+      "link": "https://commons.wikimedia.org/wiki/File:M31-Andromede-16-09-2023-Hamois.jpg"
+     },
+     {
+      "q": "Картинка 7",
+      "a": "Крабовидная туманность",
+      "img": "img/space-zoom/6.jpg",
+      "credit": "NASA, ESA, J. Hester and A. Loll (Arizona State University), общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Crab_Nebula.jpg"
+     },
+     {
+      "q": "Картинка 8",
+      "a": "Столпы творения",
+      "img": "img/space-zoom/7.jpg",
+      "credit": "Credit: NASA, Jeff Hester, and Paul Scowen (Arizona State University), общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Eagle_nebula_pillars.jpg"
+     },
+     {
+      "q": "Картинка 9",
+      "a": "Международная космическая станция",
+      "alt": [
+       "МКС"
+      ],
+      "img": "img/space-zoom/8.jpg",
+      "credit": "NASA, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:The_station_pictured_from_the_SpaceX_Crew_Dragon_5.jpg"
+     },
+     {
+      "q": "Картинка 10",
+      "a": "Венера",
+      "img": "img/space-zoom/9.jpg",
+      "credit": "NASA/JPL-Caltech, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Venus_from_Mariner_10.jpg"
+     }
+    ],
+    "images": "Википедия/Викисклад, свободные лицензии"
+   },
+   {
+    "id": "real-or-fiction-town",
+    "title": "Есть на карте?",
+    "section": "География",
+    "engine": "groups",
+    "prompt": "Какие из этих населённых пунктов существуют, а какие выдуманы?",
+    "note": "Глупов — Салтыков-Щедрин, Старгород — «12 стульев», Скотопригоньевск — «Братья Карамазовы», Калинов — «Гроза», Колоколамск — Ильф и Петров.",
+    "labels": [
+     "Настоящие",
+     "Выдуманные"
+    ],
+    "cards": [
+     {
+      "t": "Глупов",
+      "g": 1
+     },
+     {
+      "t": "Колоколамск",
+      "g": 1
+     },
+     {
+      "t": "Калинов",
+      "g": 1
+     },
+     {
+      "t": "Мухосранск",
+      "g": 1
+     },
+     {
+      "t": "Козельск",
+      "g": 0
+     },
+     {
+      "t": "Старгород",
+      "g": 1
+     },
+     {
+      "t": "Крыжополь",
+      "g": 0
+     },
+     {
+      "t": "Скотопригоньевск",
+      "g": 1
+     },
+     {
+      "t": "Урюпинск",
+      "g": 0
+     },
+     {
+      "t": "Кимры",
+      "g": 0
+     },
+     {
+      "t": "Петушки",
+      "g": 0
+     },
+     {
+      "t": "Мышкин",
+      "g": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "puzzles": [
+   {
+    "id": "bc-or-ad",
+    "title": "До или после нашей эры?",
+    "section": "История",
+    "engine": "groups",
+    "prompt": "Что произошло до нашей эры, а что — после?",
+    "note": "Цезаря убили в 44 году до н. э., Клеопатра умерла в 30 году до н. э. Помпеи погибли в 79 году, Колизей открыли в 80-м.",
+    "labels": [
+     "До н. э.",
+     "Наша эра"
+    ],
+    "cards": [
+     {
+      "t": "основание Рима",
+      "g": 0
+     },
+     {
+      "t": "Марафонская битва",
+      "g": 0
+     },
+     {
+      "t": "падение Западной Римской империи",
+      "g": 1
+     },
+     {
+      "t": "казнь Сократа",
+      "g": 0
+     },
+     {
+      "t": "гибель Помпей",
+      "g": 1
+     },
+     {
+      "t": "постройка Святой Софии в Константинополе",
+      "g": 1
+     },
+     {
+      "t": "открытие Колизея",
+      "g": 1
+     },
+     {
+      "t": "постройка пирамиды Хеопса",
+      "g": 0
+     },
+     {
+      "t": "смерть Клеопатры",
+      "g": 0
+     },
+     {
+      "t": "убийство Юлия Цезаря",
+      "g": 0
+     },
+     {
+      "t": "рождение пророка Мухаммеда",
+      "g": 1
+     },
+     {
+      "t": "правление Нерона",
+      "g": 1
+     }
+    ]
+   },
+   {
+    "id": "animal-fur",
+    "title": "Зверь по шкуре",
+    "section": "Природа",
+    "engine": "reveal",
+    "prompt": "Угадайте зверя по узору шкуры.",
+    "mode": "zoom",
+    "items": [
+     {
+      "q": "Картинка 1",
+      "a": "зебра",
+      "img": "img/animal-fur/0.jpg",
+      "credit": "Yathin S Krishnappa, CC BY-SA 3.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Equus_quagga_burchellii_-_Etosha,_2014.jpg"
+     },
+     {
+      "q": "Картинка 2",
+      "a": "жираф",
+      "img": "img/animal-fur/1.jpg",
+      "credit": "Muhammad Mahdi Karim Facebook The making of this document was supported by Wikim, GFDL 1.2",
+      "link": "https://commons.wikimedia.org/wiki/File:Giraffe_Mikumi_National_Park.jpg"
+     },
+     {
+      "q": "Картинка 3",
+      "a": "леопард",
+      "img": "img/animal-fur/2.jpg",
+      "credit": "Sumeet Moghe, CC BY-SA 4.0",
+      "link": "https://commons.wikimedia.org/wiki/File:African_leopard_male_(cropped).jpg"
+     },
+     {
+      "q": "Картинка 4",
+      "a": "тигр",
+      "img": "img/animal-fur/3.jpg",
+      "credit": "Charles J. Sharp, CC BY-SA 4.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Bengal_tiger_(Panthera_tigris_tigris)_female_3_crop.jpg"
+     },
+     {
+      "q": "Картинка 5",
+      "a": "гепард",
+      "img": "img/animal-fur/4.jpg",
+      "credit": "AfricanConservation, CC BY-SA 4.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Male_cheetah_facing_left_in_South_Africa.jpg"
+     },
+     {
+      "q": "Картинка 6",
+      "a": "ягуар",
+      "img": "img/animal-fur/5.jpg",
+      "credit": "USFWS, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Standing_jaguar.jpg"
+     },
+     {
+      "q": "Картинка 7",
+      "a": "окапи",
+      "img": "img/animal-fur/6.jpg",
+      "credit": "Daniel Jolivet, CC BY 2.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Saint-Aignan_(Loir-et-Cher)._Okapi.jpg"
+     },
+     {
+      "q": "Картинка 8",
+      "a": "снежный барс",
+      "alt": [
+       "ирбис"
+      ],
+      "img": "img/animal-fur/7.jpg",
+      "credit": "Irbis1983, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Irbis4.JPG"
+     },
+     {
+      "q": "Картинка 9",
+      "a": "оцелот",
+      "img": "img/animal-fur/8.jpg",
+      "credit": "Giles Laurent, CC BY-SA 4.0",
+      "link": "https://commons.wikimedia.org/wiki/File:016_Ocelot_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg"
+     },
+     {
+      "q": "Картинка 10",
+      "a": "чепрачный тапир",
+      "alt": [
+       "малайский тапир",
+       "тапир"
+      ],
+      "img": "img/animal-fur/9.jpg",
+      "credit": "Rufus46, CC BY-SA 3.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Schabrackentapir_Tapirus_indicus_Tiergarten-Nuernberg-1.jpg"
+     }
+    ],
+    "images": "Википедия/Викисклад, свободные лицензии"
+   },
+   {
+    "id": "spin-offs",
+    "title": "Спин-оффы",
+    "section": "Масс-культура",
+    "engine": "pairs",
+    "prompt": "Сопоставьте спин-офф с тем, из чего он вырос.",
+    "left": [
+     "«Лучше звоните Солу»",
+     "«Джоуи»",
+     "«Фрейзер»",
+     "«Детство Шелдона»",
+     "«Дом Дракона»",
+     "«Частная практика»",
+     "«Ангел»",
+     "«Шоу Кливленда»",
+     "«Дарья»",
+     "«Пингвины из Мадагаскара»"
+    ],
+    "right": [
+     "«Во все тяжкие»",
+     "«Друзья»",
+     "«Весёлая компания» (Cheers)",
+     "«Теория большого взрыва»",
+     "«Игра престолов»",
+     "«Анатомия страсти»",
+     "«Баффи — истребительница вампиров»",
+     "«Гриффины»",
+     "«Бивис и Батт-Хед»",
+     "«Мадагаскар»"
+    ],
+    "lorder": [
+     5,
+     1,
+     8,
+     6,
+     3,
+     2,
+     7,
+     9,
+     0,
+     4
+    ],
+    "rorder": [
+     0,
+     3,
+     7,
+     2,
+     8,
+     9,
+     1,
+     5,
+     6,
+     4
+    ]
+   },
+   {
+    "id": "hits-90s-ru",
+    "title": "Русские хиты 90-х",
+    "section": "Музыка",
+    "engine": "pairs",
+    "prompt": "Сопоставьте песню с исполнителем.",
+    "left": [
+     "«Мальчик хочет в Тамбов»",
+     "«Комбат»",
+     "«Тополиный пух»",
+     "«American Boy»",
+     "«Ветер с моря дул»",
+     "«Крошка моя»",
+     "«Хали-гали, паратрупер»",
+     "«Ворона»",
+     "«Кукла колдуна»",
+     "«Владимирский централ»"
+    ],
+    "right": [
+     "Мурат Насыров",
+     "«Любэ»",
+     "«Иванушки International»",
+     "«Комбинация»",
+     "Натали",
+     "«Руки Вверх!»",
+     "«Леприконсы»",
+     "Линда",
+     "«Король и Шут»",
+     "Михаил Круг"
+    ],
+    "lorder": [
+     7,
+     9,
+     6,
+     0,
+     8,
+     1,
+     3,
+     2,
+     5,
+     4
+    ],
+    "rorder": [
+     8,
+     4,
+     9,
+     6,
+     2,
+     1,
+     7,
+     5,
+     3,
+     0
+    ]
+   }
+  ]
+ },
+ {
+  "puzzles": [
+   {
+    "id": "pixel-painting-2",
+    "title": "Картина в пикселях II",
+    "section": "Искусство и спорт",
+    "engine": "reveal",
+    "prompt": "Угадайте картину по пиксельной версии.",
+    "mode": "pixel",
+    "items": [
+     {
+      "q": "Картинка 1",
+      "a": "Мона Лиза",
+      "alt": [
+       "Джоконда"
+      ],
+      "img": "img/pixel-painting-2/0.jpg",
+      "credit": "Leonardo da Vinci, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_retouched.jpg"
+     },
+     {
+      "q": "Картинка 2",
+      "a": "Звёздная ночь",
+      "img": "img/pixel-painting-2/1.jpg",
+      "credit": "Vincent van Gogh, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_Starry_Night.jpg"
+     },
+     {
+      "q": "Картинка 3",
+      "a": "Крик",
+      "img": "img/pixel-painting-2/2.jpg",
+      "credit": "Edvard Munch, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Edvard_Munch,_1893,_The_Scream,_oil,_tempera_and_pastel_on_cardboard,_91_x_73_cm,_National_Gallery_of_Norway.jpg"
+     },
+     {
+      "q": "Картинка 4",
+      "a": "Девушка с жемчужной серёжкой",
+      "img": "img/pixel-painting-2/3.jpg",
+      "credit": "Johannes Vermeer, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:1665_Girl_with_a_Pearl_Earring.jpg"
+     },
+     {
+      "q": "Картинка 5",
+      "a": "Большая волна в Канагаве",
+      "alt": [
+       "Большая волна",
+       "Волна"
+      ],
+      "img": "img/pixel-painting-2/4.jpg",
+      "credit": "Katsushika Hokusai, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Tsunami_by_hokusai_19th_century.jpg"
+     },
+     {
+      "q": "Картинка 6",
+      "a": "Рождение Венеры",
+      "img": "img/pixel-painting-2/5.jpg",
+      "credit": "Sandro Botticelli, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg"
+     },
+     {
+      "q": "Картинка 7",
+      "a": "Ночной дозор",
+      "img": "img/pixel-painting-2/6.jpg",
+      "credit": "Rembrandt, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:La_ronda_de_noche,_por_Rembrandt_van_Rijn.jpg"
+     },
+     {
+      "q": "Картинка 8",
+      "a": "Менины",
+      "img": "img/pixel-painting-2/7.jpg",
+      "credit": "Diego Velázquez, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Las_Meninas,_by_Diego_Vel%C3%A1zquez,_from_Prado_in_Google_Earth.jpg"
+     },
+     {
+      "q": "Картинка 9",
+      "a": "Сотворение Адама",
+      "img": "img/pixel-painting-2/8.jpg",
+      "credit": "Michelangelo, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Michelangelo_-_Creation_of_Adam_(cropped).jpg"
+     },
+     {
+      "q": "Картинка 10",
+      "a": "Американская готика",
+      "img": "img/pixel-painting-2/9.jpg",
+      "credit": "Grant Wood, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Grant_Wood_-_American_Gothic_(1930).jpg"
+     }
+    ],
+    "images": "Википедия/Викисклад, свободные лицензии"
+   },
+   {
+    "id": "fictional-brands",
+    "title": "Вымышленные бренды",
+    "section": "Масс-культура",
+    "engine": "pairs",
+    "prompt": "Сопоставьте выдуманную компанию с произведением.",
+    "left": [
+     "пиво Duff",
+     "Oceanic Airlines",
+     "Los Pollos Hermanos",
+     "Dunder Mifflin",
+     "Central Perk",
+     "Umbrella Corporation",
+     "Cyberdyne Systems",
+     "Weyland-Yutani",
+     "«Рога и копыта»",
+     "Acme"
+    ],
+    "right": [
+     "Симпсоны",
+     "Остаться в живых",
+     "Во все тяжкие",
+     "Офис",
+     "Друзья",
+     "Обитель зла",
+     "Терминатор",
+     "Чужой",
+     "Золотой телёнок",
+     "Looney Tunes"
+    ],
+    "lorder": [
+     2,
+     6,
+     5,
+     0,
+     3,
+     4,
+     8,
+     9,
+     1,
+     7
+    ],
+    "rorder": [
+     6,
+     0,
+     4,
+     3,
+     5,
+     2,
+     9,
+     1,
+     8,
+     7
+    ]
+   },
+   {
+    "id": "currency",
+    "title": "Чья валюта?",
+    "section": "География",
+    "engine": "pairs",
+    "prompt": "Сопоставьте валюту со страной.",
+    "left": [
+     "злотый",
+     "форинт",
+     "лей",
+     "рэнд",
+     "бат",
+     "реал",
+     "шекель",
+     "драм",
+     "лари",
+     "сом"
+    ],
+    "right": [
+     "Польша",
+     "Венгрия",
+     "Румыния",
+     "ЮАР",
+     "Таиланд",
+     "Бразилия",
+     "Израиль",
+     "Армения",
+     "Грузия",
+     "Киргизия"
+    ],
+    "lorder": [
+     6,
+     7,
+     0,
+     1,
+     4,
+     9,
+     8,
+     5,
+     2,
+     3
+    ],
+    "rorder": [
+     7,
+     9,
+     5,
+     3,
+     4,
+     6,
+     0,
+     8,
+     2,
+     1
+    ]
+   },
+   {
+    "id": "cheese-or-disease",
+    "title": "Сыр или болезнь?",
+    "section": "Наука",
+    "engine": "groups",
+    "prompt": "Что из этого сыр, а что — болезнь?",
+    "labels": [
+     "Сыр",
+     "Болезнь"
+    ],
+    "cards": [
+     {
+      "t": "кашкавал",
+      "g": 0
+     },
+     {
+      "t": "таледжо",
+      "g": 0
+     },
+     {
+      "t": "цуцугамуши",
+      "g": 1
+     },
+     {
+      "t": "фрамбезия",
+      "g": 1
+     },
+     {
+      "t": "эпуас",
+      "g": 0
+     },
+     {
+      "t": "мимолет",
+      "g": 0
+     },
+     {
+      "t": "квашиоркор",
+      "g": 1
+     },
+     {
+      "t": "ливаро",
+      "g": 0
+     },
+     {
+      "t": "реблошон",
+      "g": 0
+     },
+     {
+      "t": "бери-бери",
+      "g": 1
+     },
+     {
+      "t": "пеллагра",
+      "g": 1
+     },
+     {
+      "t": "куру",
+      "g": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "puzzles": [
+   {
+    "id": "instrument-zoom",
+    "title": "Инструмент по кусочку",
+    "section": "Музыка",
+    "engine": "reveal",
+    "prompt": "Угадайте музыкальный инструмент по фрагменту фото.",
+    "mode": "zoom",
+    "items": [
+     {
+      "q": "Картинка 1",
+      "a": "скрипка",
+      "img": "img/instrument-zoom/0.jpg",
+      "credit": "Just plain Bill, CC0",
+      "link": "https://commons.wikimedia.org/wiki/File:Violin_VL100.png"
+     },
+     {
+      "q": "Картинка 2",
+      "a": "саксофон",
+      "img": "img/instrument-zoom/1.jpg",
+      "credit": "Jonathanischoice, CC BY 4.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Eight_saxophone_sizes_smaller.png"
+     },
+     {
+      "q": "Картинка 3",
+      "a": "аккордеон",
+      "img": "img/instrument-zoom/2.jpg",
+      "credit": "Necz0r, CC BY-SA 3.0",
+      "link": "https://commons.wikimedia.org/wiki/File:A_converter_free-bass_piano-accordion_and_a_Russian_bayan.jpg"
+     },
+     {
+      "q": "Картинка 4",
+      "a": "арфа",
+      "img": "img/instrument-zoom/3.jpg",
+      "credit": "общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Harp.png"
+     },
+     {
+      "q": "Картинка 5",
+      "a": "балалайка",
+      "img": "img/instrument-zoom/4.jpg",
+      "credit": "User:MaGz96, CC BY-SA 3.0",
+      "link": "https://commons.wikimedia.org/wiki/File:3_string_prim_balalaika.png"
+     },
+     {
+      "q": "Картинка 6",
+      "a": "волынка",
+      "img": "img/instrument-zoom/5.jpg",
+      "credit": "Lucas Kendall, CC BY-SA 4.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Scotland_Independence_March,_28_March_2026_(32).jpg"
+     },
+     {
+      "q": "Картинка 7",
+      "a": "ситар",
+      "img": "img/instrument-zoom/6.jpg",
+      "credit": "unknown, MET museum, CC0",
+      "link": "https://commons.wikimedia.org/wiki/File:Sitar,_late_19th_Century.jpg"
+     },
+     {
+      "q": "Картинка 8",
+      "a": "банджо",
+      "img": "img/instrument-zoom/7.jpg",
+      "credit": "Arent, CC BY-SA 4.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Bluegrass_banjo.png"
+     },
+     {
+      "q": "Картинка 9",
+      "a": "диджериду",
+      "img": "img/instrument-zoom/8.jpg",
+      "credit": "Hmarin, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Australiandidgeridoos.jpg"
+     },
+     {
+      "q": "Картинка 10",
+      "a": "терменвокс",
+      "img": "img/instrument-zoom/9.jpg",
+      "credit": "Hutschi, CC BY-SA 3.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Etherwave_Theremin_Kit.jpg"
+     }
+    ],
+    "images": "Википедия/Викисклад, свободные лицензии"
+   },
+   {
+    "id": "planet-or-moon",
+    "title": "Планета или спутник?",
+    "section": "Наука",
+    "engine": "groups",
+    "prompt": "Что здесь планета (в том числе карликовая), а что — спутник?",
+    "labels": [
+     "Планета",
+     "Спутник"
+    ],
+    "cards": [
+     {
+      "t": "Меркурий",
+      "g": 0
+     },
+     {
+      "t": "Нептун",
+      "g": 0
+     },
+     {
+      "t": "Эрида",
+      "g": 0
+     },
+     {
+      "t": "Харон",
+      "g": 1
+     },
+     {
+      "t": "Макемаке",
+      "g": 0
+     },
+     {
+      "t": "Церера",
+      "g": 0
+     },
+     {
+      "t": "Тритон",
+      "g": 1
+     },
+     {
+      "t": "Титан",
+      "g": 1
+     },
+     {
+      "t": "Хаумеа",
+      "g": 0
+     },
+     {
+      "t": "Фобос",
+      "g": 1
+     },
+     {
+      "t": "Энцелад",
+      "g": 1
+     },
+     {
+      "t": "Европа",
+      "g": 1
+     }
+    ]
+   },
+   {
+    "id": "ruler-nicknames",
+    "title": "Прозвища",
+    "section": "История",
+    "engine": "pairs",
+    "prompt": "Сопоставьте правителя с прозвищем.",
+    "left": [
+     "Всеволод",
+     "Пипин",
+     "Ричард",
+     "Ярослав",
+     "Филипп IV",
+     "Вильгельм",
+     "Василий II",
+     "Юрий",
+     "Иван IV",
+     "Карл"
+    ],
+    "right": [
+     "Большое Гнездо",
+     "Короткий",
+     "Львиное Сердце",
+     "Мудрый",
+     "Красивый",
+     "Завоеватель",
+     "Тёмный",
+     "Долгорукий",
+     "Грозный",
+     "Великий"
+    ],
+    "lorder": [
+     6,
+     9,
+     4,
+     0,
+     7,
+     2,
+     3,
+     8,
+     5,
+     1
+    ],
+    "rorder": [
+     8,
+     3,
+     1,
+     2,
+     6,
+     5,
+     9,
+     7,
+     4,
+     0
+    ]
+   },
+   {
+    "id": "noun-gender",
+    "title": "Он или она?",
+    "section": "Язык",
+    "engine": "groups",
+    "prompt": "Какого рода эти слова?",
+    "labels": [
+     "Мужской",
+     "Женский"
+    ],
+    "cards": [
+     {
+      "t": "тюль",
+      "g": 0
+     },
+     {
+      "t": "картофель",
+      "g": 0
+     },
+     {
+      "t": "моль",
+      "g": 1
+     },
+     {
+      "t": "мозоль",
+      "g": 1
+     },
+     {
+      "t": "рояль",
+      "g": 0
+     },
+     {
+      "t": "толь",
+      "g": 0
+     },
+     {
+      "t": "канифоль",
+      "g": 1
+     },
+     {
+      "t": "шампунь",
+      "g": 0
+     },
+     {
+      "t": "бандероль",
+      "g": 1
+     },
+     {
+      "t": "лебедь",
+      "g": 0
+     },
+     {
+      "t": "вуаль",
+      "g": 1
+     },
+     {
+      "t": "тушь",
+      "g": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "puzzles": [
+   {
+    "id": "chem-formula",
+    "title": "Формула → вещество",
+    "section": "Наука",
+    "engine": "input",
+    "prompt": "Назовите вещество по формуле.",
+    "items": [
+     {
+      "q": "H₂O",
+      "a": "вода"
+     },
+     {
+      "q": "NaCl",
+      "a": "поваренная соль",
+      "alt": [
+       "соль",
+       "хлорид натрия"
+      ]
+     },
+     {
+      "q": "CO₂",
+      "a": "углекислый газ",
+      "alt": [
+       "диоксид углерода",
+       "углекислота"
+      ]
+     },
+     {
+      "q": "C₂H₅OH",
+      "a": "этанол",
+      "alt": [
+       "этиловый спирт",
+       "спирт"
+      ]
+     },
+     {
+      "q": "H₂SO₄",
+      "a": "серная кислота"
+     },
+     {
+      "q": "NH₃",
+      "a": "аммиак"
+     },
+     {
+      "q": "O₃",
+      "a": "озон"
+     },
+     {
+      "q": "CH₄",
+      "a": "метан"
+     },
+     {
+      "q": "NaHCO₃",
+      "a": "пищевая сода",
+      "alt": [
+       "сода",
+       "гидрокарбонат натрия",
+       "бикарбонат натрия"
+      ]
+     },
+     {
+      "q": "CaCO₃",
+      "a": "карбонат кальция",
+      "alt": [
+       "мел",
+       "известняк",
+       "мрамор"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "middle-earth",
+    "title": "Город или Средиземье?",
+    "section": "География",
+    "engine": "groups",
+    "prompt": "Какие из этих мест есть на карте Земли, а какие — только у Толкина?",
+    "note": "Рохтак — город в Индии, Минас — в Уругвае, Ургенч — в Узбекистане, Эрзурум — в Турции, Мазари-Шариф — в Афганистане.",
+    "labels": [
+     "Реальный город",
+     "Средиземье"
+    ],
+    "cards": [
+     {
+      "t": "Минас-Моргул",
+      "g": 1
+     },
+     {
+      "t": "Дол-Гулдур",
+      "g": 1
+     },
+     {
+      "t": "Хоббитон",
+      "g": 1
+     },
+     {
+      "t": "Эсгарот",
+      "g": 1
+     },
+     {
+      "t": "Тромсё",
+      "g": 0
+     },
+     {
+      "t": "Эрзурум",
+      "g": 0
+     },
+     {
+      "t": "Ургенч",
+      "g": 0
+     },
+     {
+      "t": "Минас",
+      "g": 0
+     },
+     {
+      "t": "Мазари-Шариф",
+      "g": 0
+     },
+     {
+      "t": "Эдорас",
+      "g": 1
+     },
+     {
+      "t": "Умбар",
+      "g": 1
+     },
+     {
+      "t": "Рохтак",
+      "g": 0
+     }
+    ]
+   },
+   {
+    "id": "car-zoom",
+    "title": "Машина по кусочку",
+    "section": "Масс-культура",
+    "engine": "reveal",
+    "prompt": "Угадайте модель машины по фрагменту фото.",
+    "mode": "zoom",
+    "items": [
+     {
+      "q": "Картинка 1",
+      "a": "Volkswagen Жук",
+      "alt": [
+       "Фольксваген Жук",
+       "Жук",
+       "Beetle"
+      ],
+      "img": "img/car-zoom/0.jpg",
+      "credit": "Vwexport1300, CC BY-SA 3.0",
+      "link": "https://commons.wikimedia.org/wiki/File:VW_K%C3%A4fer_Baujahr_1966.jpg"
+     },
+     {
+      "q": "Картинка 2",
+      "a": "ВАЗ-2101",
+      "alt": [
+       "Копейка",
+       "Жигули"
+      ],
+      "img": "img/car-zoom/1.jpg",
+      "credit": "Forrexp, CC BY-SA 4.0",
+      "link": "https://commons.wikimedia.org/wiki/File:1980_-_VAZ_2101.JPG"
+     },
+     {
+      "q": "Картинка 3",
+      "a": "ГАЗ-21",
+      "alt": [
+       "Волга"
+      ],
+      "img": "img/car-zoom/2.jpg",
+      "credit": "Andrey Butko, CC BY-SA 4.0",
+      "link": "https://commons.wikimedia.org/wiki/File:2018-08-26._%D0%90%D0%B2%D1%82%D0%BE-%D0%BC%D0%BE%D1%82%D0%BE_%D1%8D%D0%BA%D0%B7%D0%BE%D1%82%D0%B8%D0%BA%D0%B0_20.jpg"
+     },
+     {
+      "q": "Картинка 4",
+      "a": "Mini",
+      "alt": [
+       "Мини"
+      ],
+      "img": "img/car-zoom/3.jpg",
+      "credit": "DeFacto, CC BY-SA 2.5",
+      "link": "https://commons.wikimedia.org/wiki/File:Morris_Mini-Minor_1959_(621_AOK).jpg"
+     },
+     {
+      "q": "Картинка 5",
+      "a": "Fiat 500",
+      "alt": [
+       "Фиат 500"
+      ],
+      "img": "img/car-zoom/4.jpg",
+      "credit": "IFCAR, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:1970_Fiat_500_L_--_2011_DC_1.jpg"
+     },
+     {
+      "q": "Картинка 6",
+      "a": "Citroën 2CV",
+      "alt": [
+       "Ситроен 2CV",
+       "2CV"
+      ],
+      "img": "img/car-zoom/5.jpg",
+      "credit": "Alexander Migl, CC BY-SA 4.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Citroen_2CV_1X7A7979.jpg"
+     },
+     {
+      "q": "Картинка 7",
+      "a": "Ford Model T",
+      "alt": [
+       "Форд Т",
+       "Модель Т"
+      ],
+      "img": "img/car-zoom/6.jpg",
+      "credit": "ModelTMitch, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:1925_Ford_Model_T_touring.jpg"
+     },
+     {
+      "q": "Картинка 8",
+      "a": "DeLorean",
+      "alt": [
+       "Делориан"
+      ],
+      "img": "img/car-zoom/7.jpg",
+      "credit": "Kevin Abato, www.grenexmedia.com, CC BY-SA 3.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Delorean_DMC-12_side.jpg"
+     },
+     {
+      "q": "Картинка 9",
+      "a": "Porsche 911",
+      "alt": [
+       "Порше 911"
+      ],
+      "img": "img/car-zoom/8.jpg",
+      "credit": "Matti Blume, CC BY-SA 4.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Porsche_911_No_1000000,_70_Years_Porsche_Sports_Car,_Berlin_(1X7A3888).jpg"
+     },
+     {
+      "q": "Картинка 10",
+      "a": "Tesla Cybertruck",
+      "alt": [
+       "Кибертрак",
+       "Cybertruck"
+      ],
+      "img": "img/car-zoom/9.jpg",
+      "credit": "Mr.choppers, CC BY-SA 3.0",
+      "link": "https://commons.wikimedia.org/wiki/File:2024_Tesla_Cybertruck_Foundation_Series,_front_left_(Greenwich).jpg"
+     }
+    ],
+    "images": "Википедия/Викисклад, свободные лицензии"
+   },
+   {
+    "id": "first-line",
+    "title": "Первая строка",
+    "section": "Искусство и спорт",
+    "engine": "pairs",
+    "prompt": "Сопоставьте первую строку с автором.",
+    "left": [
+     "«Все счастливые семьи похожи друг на друга…»",
+     "«Мой дядя самых честных правил…»",
+     "«Зовите меня Измаил»",
+     "«В начале июля, в чрезвычайно жаркое время…»",
+     "«Это было лучшее из всех времён, это было худшее из всех времён…»",
+     "«Однажды весною, в час небывало жаркого заката…»",
+     "«Много лет спустя, перед самым расстрелом…»",
+     "«Мистер и миссис Дурсль проживали в доме номер четыре…»",
+     "«В земле была нора, а в норе жил хоббит»",
+     "«Был холодный ясный апрельский день, и часы пробили тринадцать»"
+    ],
+    "right": [
+     "Лев Толстой",
+     "Александр Пушкин",
+     "Герман Мелвилл",
+     "Фёдор Достоевский",
+     "Чарльз Диккенс",
+     "Михаил Булгаков",
+     "Габриэль Гарсиа Маркес",
+     "Джоан Роулинг",
+     "Джон Р. Р. Толкин",
+     "Джордж Оруэлл"
+    ],
+    "lorder": [
+     2,
+     6,
+     1,
+     3,
+     7,
+     8,
+     4,
+     5,
+     9,
+     0
+    ],
+    "rorder": [
+     0,
+     1,
+     8,
+     9,
+     2,
+     5,
+     6,
+     7,
+     4,
+     3
+    ]
+   }
+  ]
+ },
+ {
+  "puzzles": [
+   {
+    "id": "hits-2000s",
+    "title": "Хиты нулевых",
+    "section": "Музыка",
+    "engine": "pairs",
+    "prompt": "Сопоставьте хит 2000-х с исполнителем.",
+    "left": [
+     "Hey Ya!",
+     "Crazy",
+     "Umbrella",
+     "Toxic",
+     "Mr. Brightside",
+     "Seven Nation Army",
+     "Hips Don't Lie",
+     "Lose Yourself",
+     "Rehab",
+     "Poker Face"
+    ],
+    "right": [
+     "OutKast",
+     "Gnarls Barkley",
+     "Рианна",
+     "Бритни Спирс",
+     "The Killers",
+     "The White Stripes",
+     "Шакира",
+     "Эминем",
+     "Эми Уайнхаус",
+     "Леди Гага"
+    ],
+    "lorder": [
+     3,
+     0,
+     8,
+     1,
+     2,
+     6,
+     4,
+     9,
+     5,
+     7
+    ],
+    "rorder": [
+     5,
+     2,
+     4,
+     9,
+     0,
+     6,
+     8,
+     3,
+     7,
+     1
+    ]
+   },
+   {
+    "id": "dog-breeds",
+    "title": "Какая порода? Собаки",
+    "section": "Природа",
+    "engine": "reveal",
+    "prompt": "Угадайте породу собаки по фрагменту фото.",
+    "mode": "zoom",
+    "items": [
+     {
+      "q": "Картинка 1",
+      "a": "такса",
+      "img": "img/dog-breeds/0.jpg",
+      "credit": "Katemil94, CC BY-SA 4.0",
+      "link": "https://commons.wikimedia.org/wiki/File:%EB%8B%A5%EC%8A%A4%ED%9B%88%ED%8A%B8(%EB%8B%A8%EB%AA%A8%EC%A2%85)_(Dachshund_(Short)).jpg"
+     },
+     {
+      "q": "Картинка 2",
+      "a": "далматин",
+      "alt": [
+       "далматинец"
+      ],
+      "img": "img/dog-breeds/1.jpg",
+      "credit": "Bradlien, CC BY-SA 4.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Sun_Dog_Dalmatian.jpg"
+     },
+     {
+      "q": "Картинка 3",
+      "a": "мопс",
+      "img": "img/dog-breeds/2.jpg",
+      "credit": "Dagur Brynjólfsson from Hafnarfjordur, Iceland; derivative work: Anka Friedrich, CC BY-SA 2.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Mops_oct09_cropped2.jpg"
+     },
+     {
+      "q": "Картинка 4",
+      "a": "вельш-корги",
+      "alt": [
+       "корги"
+      ],
+      "img": "img/dog-breeds/3.jpg",
+      "credit": "Dog breed facts, CC BY-SA 4.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Welsh_Pembroke_Corgi.jpg"
+     },
+     {
+      "q": "Картинка 5",
+      "a": "сибирский хаски",
+      "alt": [
+       "хаски"
+      ],
+      "img": "img/dog-breeds/4.jpg",
+      "credit": "xJaM (talk · contribs), CC BY-SA 3.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Husky_L.jpg"
+     },
+     {
+      "q": "Картинка 6",
+      "a": "сиба-ину",
+      "alt": [
+       "сиба",
+       "шиба-ину"
+      ],
+      "img": "img/dog-breeds/5.jpg",
+      "credit": "Takashiba at English Wikipedia, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Taka_Shiba.jpg"
+     },
+     {
+      "q": "Картинка 7",
+      "a": "бульдог",
+      "alt": [
+       "английский бульдог"
+      ],
+      "img": "img/dog-breeds/6.jpg",
+      "credit": "Av3553 at English Wikipedia., GFDL",
+      "link": "https://commons.wikimedia.org/wiki/File:Whitebulldog.jpg"
+     },
+     {
+      "q": "Картинка 8",
+      "a": "чихуахуа",
+      "img": "img/dog-breeds/7.jpg",
+      "credit": "Bonnie van den Born, http://www.bonfoto.nl. The original uploader was Cwazi at D, CC BY-SA 3.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Chihuahua1_bvdb.jpg"
+     },
+     {
+      "q": "Картинка 9",
+      "a": "сенбернар",
+      "img": "img/dog-breeds/8.jpg",
+      "credit": "Blanky, CC BY-SA 3.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Hummel_Vedor_vd_Robandahoeve.jpg"
+     },
+     {
+      "q": "Картинка 10",
+      "a": "русская псовая борзая",
+      "alt": [
+       "борзая"
+      ],
+      "img": "img/dog-breeds/9.jpg",
+      "credit": "Pleple2000, CC BY-SA 4.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Chart_rosyjski_borzoj_rybnik-kamien_pl.jpg"
+     }
+    ],
+    "images": "Википедия/Викисклад, свободные лицензии"
+   },
+   {
+    "id": "word-origin",
+    "title": "Откуда слово",
+    "section": "Язык",
+    "engine": "pairs",
+    "prompt": "Сопоставьте слово с языком, из которого оно пришло.",
+    "left": [
+     "шлагбаум",
+     "вокзал",
+     "кенгуру",
+     "цунами",
+     "шоколад",
+     "карандаш",
+     "каникулы",
+     "робот",
+     "алгебра",
+     "тундра"
+    ],
+    "right": [
+     "немецкий",
+     "английский",
+     "австралийский язык гуугу-йимитир",
+     "японский",
+     "ацтекский (науатль)",
+     "тюркский",
+     "латынь",
+     "чешский",
+     "арабский",
+     "саамский"
+    ],
+    "lorder": [
+     1,
+     9,
+     0,
+     4,
+     2,
+     7,
+     6,
+     8,
+     3,
+     5
+    ],
+    "rorder": [
+     6,
+     5,
+     3,
+     8,
+     9,
+     2,
+     0,
+     7,
+     1,
+     4
+    ]
+   },
+   {
+    "id": "landlocked",
+    "title": "Есть выход к морю?",
+    "section": "География",
+    "engine": "groups",
+    "prompt": "У каких стран есть выход к морю?",
+    "note": "У Боснии и Герцеговины около 20 км берега у города Неум. Иордания выходит к Красному морю у Акабы.",
+    "labels": [
+     "Есть",
+     "Нет"
+    ],
+    "cards": [
+     {
+      "t": "Парагвай",
+      "g": 1
+     },
+     {
+      "t": "Словения",
+      "g": 0
+     },
+     {
+      "t": "Эфиопия",
+      "g": 1
+     },
+     {
+      "t": "Иордания",
+      "g": 0
+     },
+     {
+      "t": "Лаос",
+      "g": 1
+     },
+     {
+      "t": "Босния и Герцеговина",
+      "g": 0
+     },
+     {
+      "t": "Чехия",
+      "g": 1
+     },
+     {
+      "t": "ДР Конго",
+      "g": 0
+     },
+     {
+      "t": "Монголия",
+      "g": 1
+     },
+     {
+      "t": "Бельгия",
+      "g": 0
+     },
+     {
+      "t": "Ирак",
+      "g": 0
+     },
+     {
+      "t": "Боливия",
+      "g": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "puzzles": [
+   {
+    "id": "event-year",
+    "title": "Год события",
+    "section": "История",
+    "engine": "pairs",
+    "prompt": "Сопоставьте событие с годом.",
+    "left": [
+     "высадка на Луну",
+     "падение Берлинской стены",
+     "полёт Гагарина",
+     "начало Первой мировой",
+     "распад СССР",
+     "Колумб доплыл до Америки",
+     "взятие Бастилии",
+     "крещение Руси",
+     "Куликовская битва",
+     "гибель «Титаника»"
+    ],
+    "right": [
+     "1969",
+     "1989",
+     "1961",
+     "1914",
+     "1991",
+     "1492",
+     "1789",
+     "988",
+     "1380",
+     "1912"
+    ],
+    "lorder": [
+     0,
+     7,
+     4,
+     3,
+     5,
+     2,
+     1,
+     8,
+     6,
+     9
+    ],
+    "rorder": [
+     8,
+     5,
+     1,
+     0,
+     3,
+     2,
+     4,
+     9,
+     6,
+     7
+    ]
+   },
+   {
+    "id": "ball-zoom",
+    "title": "Мяч по кусочку",
+    "section": "Искусство и спорт",
+    "engine": "reveal",
+    "prompt": "Для какого спорта этот мяч (или снаряд)?",
+    "mode": "zoom",
+    "items": [
+     {
+      "q": "Картинка 1",
+      "a": "футбол",
+      "img": "img/ball-zoom/0.jpg",
+      "credit": "OhanaUnitedTalk page, CC BY-SA 4.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Adidas_Trionda_ball.jpg"
+     },
+     {
+      "q": "Картинка 2",
+      "a": "баскетбол",
+      "img": "img/ball-zoom/1.jpg",
+      "credit": "Reisio, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Basketball.png"
+     },
+     {
+      "q": "Картинка 3",
+      "a": "волейбол",
+      "img": "img/ball-zoom/2.jpg",
+      "credit": "Petar Milošević, CC BY-SA 4.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Mikasa_VLS300_official_beach_volleyball.jpg"
+     },
+     {
+      "q": "Картинка 4",
+      "a": "регби",
+      "img": "img/ball-zoom/3.jpg",
+      "credit": "CC BY-SA 3.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Lions_signed_ball.jpg"
+     },
+     {
+      "q": "Картинка 5",
+      "a": "теннис",
+      "alt": [
+       "большой теннис"
+      ],
+      "img": "img/ball-zoom/4.jpg",
+      "credit": "Miscellaneous contributor, CC0",
+      "link": "https://commons.wikimedia.org/wiki/File:Closeup_of_a_tennis_ball_(2).jpg"
+     },
+     {
+      "q": "Картинка 6",
+      "a": "бадминтон",
+      "img": "img/ball-zoom/5.jpg",
+      "credit": "Arne Nordmann (user:norro), Germany, CC BY-SA 3.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Shuttlecocks_Yonex_Aerosensa_20.jpg"
+     },
+     {
+      "q": "Картинка 7",
+      "a": "крикет",
+      "img": "img/ball-zoom/6.jpg",
+      "credit": "CC BY 2.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Cricket-ball-red-madeinaustralia.jpg"
+     },
+     {
+      "q": "Картинка 8",
+      "a": "гольф",
+      "img": "img/ball-zoom/7.jpg",
+      "credit": "Lotus Head from Johannesburg, Gauteng, South Africa, CC BY-SA 3.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Golfball.jpg"
+     },
+     {
+      "q": "Картинка 9",
+      "a": "хоккей",
+      "alt": [
+       "хоккей с шайбой"
+      ],
+      "img": "img/ball-zoom/8.jpg",
+      "credit": "Matt Boulton derivative work: MrPanyGoff, CC BY-SA 2.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Ice_hockey_puck_-_2.jpg"
+     },
+     {
+      "q": "Картинка 10",
+      "a": "бейсбол",
+      "img": "img/ball-zoom/9.jpg",
+      "credit": "Own work, CC BY-SA 3.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Baseball-2.jpg"
+     }
+    ],
+    "images": "Википедия/Викисклад, свободные лицензии"
+   },
+   {
+    "id": "river-mouth",
+    "title": "Куда впадает",
+    "section": "География",
+    "engine": "pairs",
+    "prompt": "Сопоставьте реку с тем, куда она впадает.",
+    "left": [
+     "Волга",
+     "Дунай",
+     "Нил",
+     "Енисей",
+     "Амур",
+     "Рейн",
+     "Дон",
+     "Лена",
+     "Миссисипи",
+     "Нева"
+    ],
+    "right": [
+     "Каспийское море",
+     "Чёрное море",
+     "Средиземное море",
+     "Карское море",
+     "Охотское море (Амурский лиман)",
+     "Северное море",
+     "Азовское море",
+     "море Лаптевых",
+     "Мексиканский залив",
+     "Финский залив"
+    ],
+    "lorder": [
+     4,
+     0,
+     8,
+     6,
+     5,
+     9,
+     3,
+     1,
+     7,
+     2
+    ],
+    "rorder": [
+     2,
+     9,
+     3,
+     7,
+     8,
+     1,
+     6,
+     5,
+     4,
+     0
+    ]
+   },
+   {
+    "id": "book-first",
+    "title": "Сначала была книга?",
+    "section": "Масс-культура",
+    "engine": "groups",
+    "prompt": "Какие фильмы сняты по книге, а какие — по оригинальному сценарию?",
+    "note": "Подвохи: «Шрек» — по детской книжке Уильяма Стейга (1990), «Крепкий орешек» — по роману Родерика Торпа «Ничто не вечно».",
+    "labels": [
+     "По книге",
+     "Оригинальный сценарий"
+    ],
+    "cards": [
+     {
+      "t": "«Аватар»",
+      "g": 1
+     },
+     {
+      "t": "«Назад в будущее»",
+      "g": 1
+     },
+     {
+      "t": "«Криминальное чтиво»",
+      "g": 1
+     },
+     {
+      "t": "«Матрица»",
+      "g": 1
+     },
+     {
+      "t": "«Форрест Гамп»",
+      "g": 0
+     },
+     {
+      "t": "«Челюсти»",
+      "g": 0
+     },
+     {
+      "t": "«Начало»",
+      "g": 1
+     },
+     {
+      "t": "«Психо»",
+      "g": 0
+     },
+     {
+      "t": "«Титаник»",
+      "g": 1
+     },
+     {
+      "t": "«Шрек»",
+      "g": 0
+     },
+     {
+      "t": "«Бойцовский клуб»",
+      "g": 0
+     },
+     {
+      "t": "«Крепкий орешек»",
+      "g": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "puzzles": [
+   {
+    "id": "mammal-or-not",
+    "title": "Млекопитающее?",
+    "section": "Природа",
+    "engine": "groups",
+    "prompt": "Кто здесь млекопитающее?",
+    "labels": [
+     "Млекопитающее",
+     "Нет"
+    ],
+    "cards": [
+     {
+      "t": "пингвин",
+      "g": 1
+     },
+     {
+      "t": "ламантин",
+      "g": 0
+     },
+     {
+      "t": "летучая мышь",
+      "g": 0
+     },
+     {
+      "t": "дельфин",
+      "g": 0
+     },
+     {
+      "t": "ехидна",
+      "g": 0
+     },
+     {
+      "t": "летучая рыба",
+      "g": 1
+     },
+     {
+      "t": "саламандра",
+      "g": 1
+     },
+     {
+      "t": "акула",
+      "g": 1
+     },
+     {
+      "t": "черепаха",
+      "g": 1
+     },
+     {
+      "t": "морской конёк",
+      "g": 1
+     },
+     {
+      "t": "кит",
+      "g": 0
+     },
+     {
+      "t": "утконос",
+      "g": 0
+     }
+    ]
+   },
+   {
+    "id": "superhero-names",
+    "title": "Кто под маской",
+    "section": "Масс-культура",
+    "engine": "pairs",
+    "prompt": "Сопоставьте супергероя с его настоящим именем.",
+    "left": [
+     "Бэтмен",
+     "Супермен",
+     "Человек-паук",
+     "Железный человек",
+     "Капитан Америка",
+     "Чудо-женщина",
+     "Халк",
+     "Флэш",
+     "Чёрная вдова",
+     "Росомаха"
+    ],
+    "right": [
+     "Брюс Уэйн",
+     "Кларк Кент",
+     "Питер Паркер",
+     "Тони Старк",
+     "Стив Роджерс",
+     "Диана Принс",
+     "Брюс Бэннер",
+     "Барри Аллен",
+     "Наташа Романофф",
+     "Логан"
+    ],
+    "lorder": [
+     8,
+     9,
+     0,
+     5,
+     4,
+     6,
+     2,
+     1,
+     3,
+     7
+    ],
+    "rorder": [
+     0,
+     6,
+     1,
+     4,
+     9,
+     8,
+     5,
+     2,
+     7,
+     3
+    ]
+   },
+   {
+    "id": "landmark-zoom",
+    "title": "Достопримечательность по кусочку",
+    "section": "География",
+    "engine": "reveal",
+    "prompt": "Угадайте достопримечательность по фрагменту фото.",
+    "mode": "zoom",
+    "items": [
+     {
+      "q": "Картинка 1",
+      "a": "Эйфелева башня",
+      "img": "img/landmark-zoom/0.jpg",
+      "credit": "Benh LIEU SONG, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Tour_Eiffel_Wikimedia_Commons_(cropped).jpg"
+     },
+     {
+      "q": "Картинка 2",
+      "a": "Тадж-Махал",
+      "img": "img/landmark-zoom/1.jpg",
+      "credit": "Yann; edited by Jim Carter, CC BY-SA 4.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Taj_Mahal_(Edited).jpeg"
+     },
+     {
+      "q": "Картинка 3",
+      "a": "Колизей",
+      "img": "img/landmark-zoom/2.jpg",
+      "credit": "FeaturedPics, CC BY-SA 4.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Colosseo_2020.jpg"
+     },
+     {
+      "q": "Картинка 4",
+      "a": "Статуя Свободы",
+      "img": "img/landmark-zoom/3.jpg",
+      "credit": "AskALotl, CC0",
+      "link": "https://commons.wikimedia.org/wiki/File:Front_view_of_Statue_of_Liberty_(cropped).jpg"
+     },
+     {
+      "q": "Картинка 5",
+      "a": "Сиднейский оперный театр",
+      "alt": [
+       "Сиднейская опера"
+      ],
+      "img": "img/landmark-zoom/4.jpg",
+      "credit": "BAVhah, CC BY-SA 4.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Sydney_Opera_House_2026.jpg"
+     },
+     {
+      "q": "Картинка 6",
+      "a": "Пизанская башня",
+      "img": "img/landmark-zoom/5.jpg",
+      "credit": "Arne Müseler, CC BY-SA 3.0 de",
+      "link": "https://commons.wikimedia.org/wiki/File:Italy_-_Pisa_-_Leaning_Tower.jpg"
+     },
+     {
+      "q": "Картинка 7",
+      "a": "Мачу-Пикчу",
+      "img": "img/landmark-zoom/6.jpg",
+      "credit": "Draceane, CC BY-SA 4.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Machu_Picchu,_2023_(012).jpg"
+     },
+     {
+      "q": "Картинка 8",
+      "a": "Храм Василия Блаженного",
+      "alt": [
+       "Покровский собор"
+      ],
+      "img": "img/landmark-zoom/7.jpg",
+      "credit": "Tsy1980, CC BY-SA 4.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Saint_Basil%27s_Cathedral_in_Moscow.jpg"
+     },
+     {
+      "q": "Картинка 9",
+      "a": "Биг-Бен",
+      "img": "img/landmark-zoom/8.jpg",
+      "credit": "Christian David, CC BY-SA 4.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Elizabeth_Tower_and_the_north_front_of_the_Palace_of_Westminster,_London.jpg"
+     },
+     {
+      "q": "Картинка 10",
+      "a": "Статуя Христа-Искупителя",
+      "alt": [
+       "Христос-Искупитель"
+      ],
+      "img": "img/landmark-zoom/9.jpg",
+      "credit": "Arne Müseler, CC BY-SA 3.0 de",
+      "link": "https://commons.wikimedia.org/wiki/File:Christ_the_Redeemer_-_Cristo_Redentor.jpg"
+     }
+    ],
+    "images": "Википедия/Викисклад, свободные лицензии"
+   },
+   {
+    "id": "self-names",
+    "title": "Самоназвание страны",
+    "section": "Язык",
+    "engine": "pairs",
+    "prompt": "Сопоставьте самоназвание страны с её русским названием.",
+    "left": [
+     "Suomi",
+     "Hellas",
+     "Nippon",
+     "Magyarország",
+     "Hrvatska",
+     "Sakartvelo",
+     "Hayastan",
+     "Shqipëria",
+     "Bhārat",
+     "Eesti"
+    ],
+    "right": [
+     "Финляндия",
+     "Греция",
+     "Япония",
+     "Венгрия",
+     "Хорватия",
+     "Грузия",
+     "Армения",
+     "Албания",
+     "Индия",
+     "Эстония"
+    ],
+    "lorder": [
+     0,
+     7,
+     5,
+     3,
+     6,
+     1,
+     8,
+     4,
+     9,
+     2
+    ],
+    "rorder": [
+     8,
+     2,
+     9,
+     5,
+     7,
+     6,
+     0,
+     3,
+     1,
+     4
+    ]
+   }
+  ]
  }
 ];

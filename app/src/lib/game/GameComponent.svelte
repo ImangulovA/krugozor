@@ -218,7 +218,8 @@
       return;
     }
     touch();
-    if (matches(guess, P[k].items[i].a)) {
+    const it = P[k].items[i];
+    if ([it.a, ...(it.alt || [])].some((x) => matches(guess, x))) {
       s.ok[i] = true;
       hit(k, 'i' + i);
     } else {

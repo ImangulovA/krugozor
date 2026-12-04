@@ -13,6 +13,15 @@ pool = {p["id"]: p for p in json.loads((ROOT / "content" / "pool.json").read_tex
 schedule = json.loads((ROOT / "content" / "schedule.json").read_text(encoding="utf-8"))
 
 
+def answer(it, a):
+    """«Основной|вариант|…»: показываем первый, остальные тоже принимаются (поле alt)."""
+    main, *alt = [x.strip() for x in a.split("|")]
+    it["a"] = main
+    if alt:
+        it["alt"] = alt
+    return it
+
+
 def build(p, rng):
     out = {k: p[k] for k in ("id", "title", "section", "engine", "prompt") if k in p}
     if p.get("note"):
@@ -31,13 +40,13 @@ def build(p, rng):
         out["labels"] = labels
         out["cards"] = [{"t": c, "g": g} for c, g in cards]
     elif e == "input":
-        out["items"] = [{"q": q, "a": a} for q, a in p["items"]]
+        out["items"] = [answer({"q": q}, a) for q, a in p["items"]]
     elif e == "reveal":
         media = p.get("media") or [{} for _ in p["answers"]]
         out["mode"] = p.get("mode", "zoom")
         out["items"] = []
         for i, (a, m) in enumerate(zip(p["answers"], media)):
-            it = {"q": f"Картинка {i + 1}", "a": a}
+            it = answer({"q": f"Картинка {i + 1}"}, a)
             if m.get("src"):
                 it.update(img=m["src"], credit=m.get("credit", ""), link=m.get("link", ""))
             if m.get("focus"):
