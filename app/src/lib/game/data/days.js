@@ -8,46 +8,77 @@ export const DAYS = [
     "section": "Искусство и спорт",
     "engine": "reveal",
     "prompt": "Угадайте картину по пиксельной версии.",
+    "mode": "pixel",
     "items": [
      {
       "q": "Картинка 1",
-      "a": "Утро в сосновом лесу"
+      "a": "Утро в сосновом лесу",
+      "img": "img/pixel-painting/0.jpg",
+      "credit": "Иван Иванович Шишкин / Константин Аполлонович Савицкий, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Shishkin,_Ivan_-_Morning_in_a_Pine_Forest.jpg"
      },
      {
       "q": "Картинка 2",
-      "a": "Богатыри"
+      "a": "Богатыри",
+      "img": "img/pixel-painting/1.jpg",
+      "credit": "Виктор Михайлович Васнецов, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Viktor_Vasnetsov_-_%D0%91%D0%BE%D0%B3%D0%B0%D1%82%D1%8B%D1%80%D0%B8_-_Google_Art_Project.jpg"
      },
      {
       "q": "Картинка 3",
-      "a": "Девятый вал"
+      "a": "Девятый вал",
+      "img": "img/pixel-painting/2.jpg",
+      "credit": "Hovhannes Aivazovsky, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Hovhannes_Aivazovsky_-_The_Ninth_Wave_-_Google_Art_Project.jpg"
      },
      {
       "q": "Картинка 4",
-      "a": "Бурлаки на Волге"
+      "a": "Бурлаки на Волге",
+      "img": "img/pixel-painting/3.jpg",
+      "credit": "Илья Ефимович Репин, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Ilya_Repin_-_Barge_Haulers_on_the_Volga_-_Google_Art_Project.jpg"
      },
      {
       "q": "Картинка 5",
-      "a": "Грачи прилетели"
+      "a": "Грачи прилетели",
+      "img": "img/pixel-painting/4.jpg",
+      "credit": "Алексей Кондратьевич Саврасов, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:RooksBackOfSavrasov.jpg"
      },
      {
       "q": "Картинка 6",
-      "a": "Чёрный квадрат"
+      "a": "Чёрный квадрат",
+      "img": "img/pixel-painting/5.jpg",
+      "credit": "Казимир Малевич, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:%D0%A7%D1%91%D1%80%D0%BD%D1%8B%D0%B9_%D1%81%D1%83%D0%BF%D1%80%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D0%B2%D0%B0%D0%B4%D1%80%D0%B0%D1%82._1915._%D0%93%D0%A2%D0%93.png"
      },
      {
       "q": "Картинка 7",
-      "a": "Последний день Помпеи"
+      "a": "Последний день Помпеи",
+      "img": "img/pixel-painting/6.jpg",
+      "credit": "Карл Павлович Брюллов, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Karl_Brullov_-_The_Last_Day_of_Pompeii_-_Google_Art_Project.jpg"
      },
      {
       "q": "Картинка 8",
-      "a": "Алёнушка"
+      "a": "Алёнушка",
+      "img": "img/pixel-painting/7.jpg",
+      "credit": "Виктор Михайлович Васнецов, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Viktor_Vasnetsov_-_%D0%90%D0%BB%D0%B5%D0%BD%D1%83%D1%88%D0%BA%D0%B0_-_Google_Art_Project.jpg"
      },
      {
       "q": "Картинка 9",
-      "a": "Охотники на привале"
+      "a": "Охотники на привале",
+      "img": "img/pixel-painting/8.jpg",
+      "credit": "Василий Григорьевич Перов, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Wassili_Grigorjewitsch_Perow_-_Hunters_resting.jpg"
      },
      {
       "q": "Картинка 10",
-      "a": "Иван Грозный и сын его Иван"
+      "a": "Иван Грозный и сын его Иван",
+      "img": "img/pixel-painting/9.jpg",
+      "credit": "Илья Ефимович Репин, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Iv%C3%A1n_el_Terrible_y_su_hijo,_por_Ili%C3%A1_Repin.jpg"
      }
     ],
     "images": "Викисклад, общественное достояние; пикселизация скриптом"
@@ -518,46 +549,77 @@ export const DAYS = [
     "section": "История",
     "engine": "reveal",
     "prompt": "Угадайте правителя по фрагменту портрета.",
+    "mode": "zoom",
     "items": [
      {
       "q": "Картинка 1",
-      "a": "Пётр I"
+      "a": "Пётр I",
+      "img": "img/ruler-portrait/0.jpg",
+      "credit": "Attributed to Jean-Marc Nattier, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Inconnu_d%27apr%C3%A8s_J.-M._Nattier,_Portrait_de_Pierre_Ier_(mus%C3%A9e_de_l%E2%80%99Ermitage).jpg"
      },
      {
       "q": "Картинка 2",
-      "a": "Елизавета I"
+      "a": "Елизавета I",
+      "img": "img/ruler-portrait/1.jpg",
+      "credit": "Unidentified painter, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Darnley_stage_3.jpg"
      },
      {
       "q": "Картинка 3",
-      "a": "Екатерина II"
+      "a": "Екатерина II",
+      "img": "img/ruler-portrait/2.jpg",
+      "credit": "After Alexander Roslin, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Catherine_II_after_Roslin,_Rokotov_(1780s,_Kunsthistorisches_Museum).jpg"
      },
      {
       "q": "Картинка 4",
-      "a": "Наполеон"
+      "a": "Наполеон",
+      "img": "img/ruler-portrait/3.jpg",
+      "credit": "Jacques-Louis David, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg"
      },
      {
       "q": "Картинка 5",
-      "a": "Людовик XIV"
+      "a": "Людовик XIV",
+      "img": "img/ruler-portrait/4.jpg",
+      "credit": "Hyacinthe Rigaud, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Louis_XIV_of_France.jpg"
      },
      {
       "q": "Картинка 6",
-      "a": "Генрих VIII"
+      "a": "Генрих VIII",
+      "img": "img/ruler-portrait/5.jpg",
+      "credit": "Workshop of Hans Holbein the Younger, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:After_Hans_Holbein_the_Younger_-_Portrait_of_Henry_VIII_-_Google_Art_Project.jpg"
      },
      {
       "q": "Картинка 7",
-      "a": "Иван Грозный"
+      "a": "Иван Грозный",
+      "img": "img/ruler-portrait/6.jpg",
+      "credit": "автор неизвестен, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Ivan_grozny_frame.jpg"
      },
      {
       "q": "Картинка 8",
-      "a": "Николай II"
+      "a": "Николай II",
+      "img": "img/ruler-portrait/7.jpg",
+      "credit": "автор неизвестен, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Nicholas_II,_Russian_Emperor_(cropped_2).jpg"
      },
      {
       "q": "Картинка 9",
-      "a": "королева Виктория"
+      "a": "королева Виктория",
+      "img": "img/ruler-portrait/8.jpg",
+      "credit": "Alexander Bassano, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Queen_Victoria_by_Bassano.jpg"
      },
      {
       "q": "Картинка 10",
-      "a": "Александр Македонский"
+      "a": "Александр Македонский",
+      "img": "img/ruler-portrait/9.jpg",
+      "credit": "автор неизвестен, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Alexander_Mosaic_detail_of_Alexander_the_Great_(3x4_cropped).jpg"
      }
     ],
     "images": "Викисклад, живопись в общественном достоянии"
@@ -629,46 +691,81 @@ export const DAYS = [
     "section": "География",
     "engine": "reveal",
     "prompt": "Угадайте страну по фрагменту флага.",
+    "mode": "zoom",
     "items": [
      {
       "q": "Картинка 1",
-      "a": "Мозамбик"
+      "a": "Мозамбик",
+      "img": "img/flag-detail/0.jpg",
+      "credit": "Викисклад, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Mozambique.svg",
+      "focus": [
+       0.12,
+       0.5
+      ]
      },
      {
       "q": "Картинка 2",
-      "a": "Бутан"
+      "a": "Бутан",
+      "img": "img/flag-detail/1.jpg",
+      "credit": "Викисклад, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Bhutan.svg"
      },
      {
       "q": "Картинка 3",
-      "a": "Кипр"
+      "a": "Кипр",
+      "img": "img/flag-detail/2.jpg",
+      "credit": "Викисклад, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Cyprus.svg"
      },
      {
       "q": "Картинка 4",
-      "a": "Мексика"
+      "a": "Мексика",
+      "img": "img/flag-detail/3.jpg",
+      "credit": "Викисклад, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Mexico.svg"
      },
      {
       "q": "Картинка 5",
-      "a": "Шри-Ланка"
+      "a": "Шри-Ланка",
+      "img": "img/flag-detail/4.jpg",
+      "credit": "Викисклад, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Sri_Lanka.svg"
      },
      {
       "q": "Картинка 6",
-      "a": "Ливан"
+      "a": "Ливан",
+      "img": "img/flag-detail/5.jpg",
+      "credit": "Викисклад, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Lebanon.svg"
      },
      {
       "q": "Картинка 7",
-      "a": "Уганда"
+      "a": "Уганда",
+      "img": "img/flag-detail/6.jpg",
+      "credit": "Викисклад, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Uganda.svg"
      },
      {
       "q": "Картинка 8",
-      "a": "Португалия"
+      "a": "Португалия",
+      "img": "img/flag-detail/7.jpg",
+      "credit": "Викисклад, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Portugal.svg"
      },
      {
       "q": "Картинка 9",
-      "a": "Камбоджа"
+      "a": "Камбоджа",
+      "img": "img/flag-detail/8.jpg",
+      "credit": "Викисклад, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Cambodia.svg"
      },
      {
       "q": "Картинка 10",
-      "a": "Бразилия"
+      "a": "Бразилия",
+      "img": "img/flag-detail/9.jpg",
+      "credit": "Викисклад, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Brazil.svg"
      }
     ],
     "images": "Викисклад, флаги в общественном достоянии"
@@ -787,46 +884,89 @@ export const DAYS = [
     "section": "Музыка",
     "engine": "reveal",
     "prompt": "Угадайте альбом по фрагменту обложки.",
+    "mode": "zoom",
     "items": [
      {
       "q": "Картинка 1",
-      "a": "Nirvana — Nevermind"
+      "a": "Nirvana — Nevermind",
+      "img": "img/album-cover/0.jpg",
+      "credit": "обложка альбома; Википедия, несвободный файл, уменьшенная копия для цитирования",
+      "link": "https://en.wikipedia.org/wiki/File:NirvanaNevermindalbumcover.jpg"
      },
      {
       "q": "Картинка 2",
-      "a": "The Beatles — Abbey Road"
+      "a": "The Beatles — Abbey Road",
+      "img": "img/album-cover/1.jpg",
+      "credit": "обложка альбома; Википедия",
+      "link": "https://commons.wikimedia.org/wiki/File:The_Beatles_Abbey_Road_album_cover.jpg"
      },
      {
       "q": "Картинка 3",
-      "a": "Pink Floyd — The Dark Side of the Moon"
+      "a": "Pink Floyd — The Dark Side of the Moon",
+      "img": "img/album-cover/2.jpg",
+      "credit": "обложка альбома; Википедия",
+      "link": "https://en.wikipedia.org/wiki/File:The_Dark_Side_of_the_Moon_cover.jpeg"
      },
      {
       "q": "Картинка 4",
-      "a": "Michael Jackson — Thriller"
+      "a": "Michael Jackson — Thriller",
+      "img": "img/album-cover/3.jpg",
+      "credit": "обложка альбома; Википедия, несвободный файл, уменьшенная копия для цитирования",
+      "link": "https://en.wikipedia.org/wiki/File:Michael_Jackson_-_Thriller.png"
      },
      {
       "q": "Картинка 5",
-      "a": "The Velvet Underground & Nico"
+      "a": "The Velvet Underground & Nico",
+      "img": "img/album-cover/4.jpg",
+      "credit": "обложка альбома; Википедия, несвободный файл, уменьшенная копия для цитирования",
+      "link": "https://en.wikipedia.org/wiki/File:Velvet_Underground_and_Nico.jpg"
      },
      {
       "q": "Картинка 6",
-      "a": "Joy Division — Unknown Pleasures"
+      "a": "Joy Division — Unknown Pleasures",
+      "img": "img/album-cover/5.jpg",
+      "credit": "обложка альбома; Википедия, несвободный файл, уменьшенная копия для цитирования",
+      "link": "https://en.wikipedia.org/wiki/File:UnknownPleasuresVinyl.jpg"
      },
      {
       "q": "Картинка 7",
-      "a": "Кино — Группа крови"
+      "a": "Кино — Группа крови",
+      "img": "img/album-cover/6.jpg",
+      "credit": "обложка альбома; Википедия, несвободный файл, уменьшенная копия для цитирования",
+      "link": "https://ru.wikipedia.org/wiki/%D0%A4%D0%B0%D0%B9%D0%BB:%D0%9A%D0%B8%D0%BD%D0%BE._1988._%D0%93%D1%80%D1%83%D0%BF%D0%BF%D0%B0_%D0%BA%D1%80%D0%BE%D0%B2%D0%B8.jpg",
+      "focus": [
+       0.55,
+       0.6
+      ]
      },
      {
       "q": "Картинка 8",
-      "a": "Radiohead — OK Computer"
+      "a": "Radiohead — OK Computer",
+      "img": "img/album-cover/7.jpg",
+      "credit": "обложка альбома; Википедия, несвободный файл, уменьшенная копия для цитирования",
+      "link": "https://en.wikipedia.org/wiki/File:Radioheadokcomputer.png",
+      "focus": [
+       0.5,
+       0.8
+      ]
      },
      {
       "q": "Картинка 9",
-      "a": "Prince — Purple Rain"
+      "a": "Prince — Purple Rain",
+      "img": "img/album-cover/8.jpg",
+      "credit": "обложка альбома; Википедия, несвободный файл, уменьшенная копия для цитирования",
+      "link": "https://en.wikipedia.org/wiki/File:Princepurplerain.jpg"
      },
      {
       "q": "Картинка 10",
-      "a": "Земфира — Земфира"
+      "a": "Земфира — Земфира",
+      "img": "img/album-cover/9.jpg",
+      "credit": "обложка альбома; Википедия, несвободный файл, уменьшенная копия для цитирования",
+      "link": "https://ru.wikipedia.org/wiki/%D0%A4%D0%B0%D0%B9%D0%BB:%D0%94%D0%B5%D0%B1%D1%8E%D1%82%D0%BD%D1%8B%D0%B9_%D0%B0%D0%BB%D1%8C%D0%B1%D0%BE%D0%BC_%D0%97%D0%B5%D0%BC%D1%84%D0%B8%D1%80%D1%8B.jpg",
+      "focus": [
+       0.5,
+       0.7
+      ]
      }
     ],
     "images": "обложки, уменьшенные и обрезанные, с указанием источника"
@@ -1399,46 +1539,77 @@ export const DAYS = [
     "section": "Природа",
     "engine": "reveal",
     "prompt": "Угадайте породу кошки по фрагменту фото.",
+    "mode": "zoom",
     "items": [
      {
       "q": "Картинка 1",
-      "a": "сфинкс"
+      "a": "сфинкс",
+      "img": "img/cat-breeds/0.jpg",
+      "credit": "Dmitry Makeev, CC BY-SA 4.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Sphynx_-_cat._img_031.jpg"
      },
      {
       "q": "Картинка 2",
-      "a": "мейн-кун"
+      "a": "мейн-кун",
+      "img": "img/cat-breeds/1.jpg",
+      "credit": "CC BY-SA 4.0",
+      "link": "https://commons.wikimedia.org/wiki/File:M%C3%A2le_Black_Silver_Blotched_Tabby.jpeg"
      },
      {
       "q": "Картинка 3",
-      "a": "британская короткошёрстная"
+      "a": "британская короткошёрстная",
+      "img": "img/cat-breeds/2.jpg",
+      "credit": "BritishEmpire, CC BY-SA 3.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Mystica_from_British_Empire_Cattery.jpg"
      },
      {
       "q": "Картинка 4",
-      "a": "сиамская"
+      "a": "сиамская",
+      "img": "img/cat-breeds/3.jpg",
+      "credit": "Meekahoo, CC BY-SA 3.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Siamese_cat_Vaillante.JPG"
      },
      {
       "q": "Картинка 5",
-      "a": "персидская"
+      "a": "персидская",
+      "img": "img/cat-breeds/4.jpg",
+      "credit": "Lajoma (финская Википедия), CC BY-SA 3.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Persialainen.jpg"
      },
      {
       "q": "Картинка 6",
-      "a": "шотландская вислоухая"
+      "a": "шотландская вислоухая",
+      "img": "img/cat-breeds/5.jpg",
+      "credit": "Heikki Siltala, CC BY 3.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Scottish_Fold_-_CFF_cat_show_Heinola_2008-05-03_IMG_7882.JPG"
      },
      {
       "q": "Картинка 7",
-      "a": "бенгальская"
+      "a": "бенгальская",
+      "img": "img/cat-breeds/6.jpg",
+      "credit": "User:Lightburst, CC BY-SA 4.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Paintedcats_Red_Star_standing.jpg"
      },
      {
       "q": "Картинка 8",
-      "a": "абиссинская"
+      "a": "абиссинская",
+      "img": "img/cat-breeds/7.jpg",
+      "credit": "Karin Langner-Bahmann, CC BY-SA 3.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Gustav_chocolate.jpg"
      },
      {
       "q": "Картинка 9",
-      "a": "русская голубая"
+      "a": "русская голубая",
+      "img": "img/cat-breeds/8.jpg",
+      "credit": "Anna Utekhina http://kidsphoto.ru/, CC BY-SA 3.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Russian_blue_kitten_(cropped).jpg"
      },
      {
       "q": "Картинка 10",
-      "a": "сибирская"
+      "a": "сибирская",
+      "img": "img/cat-breeds/9.jpg",
+      "credit": "Floofymarshmallow, CC BY-SA 4.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Samiha%27s_Siberian_cat_Moon_Pie.jpg"
      }
     ],
     "images": "Викисклад"
@@ -1793,46 +1964,93 @@ export const DAYS = [
     "section": "Наука",
     "engine": "reveal",
     "prompt": "Угадайте учёного по фрагменту портрета.",
+    "mode": "zoom",
     "items": [
      {
       "q": "Картинка 1",
-      "a": "Дмитрий Менделеев"
+      "a": "Дмитрий Менделеев",
+      "img": "img/scientist-portrait/0.jpg",
+      "credit": "автор неизвестен, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Dmitri_Mendeleev.jpg"
      },
      {
       "q": "Картинка 2",
-      "a": "Мария Склодовская-Кюри"
+      "a": "Мария Склодовская-Кюри",
+      "img": "img/scientist-portrait/1.jpg",
+      "credit": "Henri Manuel, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Marie_Curie_c._1920s.jpg"
      },
      {
       "q": "Картинка 3",
-      "a": "Альберт Эйнштейн"
+      "a": "Альберт Эйнштейн",
+      "img": "img/scientist-portrait/2.jpg",
+      "credit": "Oren Jack Turner, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Albert_Einstein_Head_cleaned.jpg"
      },
      {
       "q": "Картинка 4",
-      "a": "Никола Тесла"
+      "a": "Никола Тесла",
+      "img": "img/scientist-portrait/3.jpg",
+      "credit": "Napoleon Sarony, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Tesla_circa_1890.jpeg"
      },
      {
       "q": "Картинка 5",
-      "a": "Чарльз Дарвин"
+      "a": "Чарльз Дарвин",
+      "img": "img/scientist-portrait/4.jpg",
+      "credit": "Henry Maull, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Charles_Darwin_seated_crop.jpg",
+      "focus": [
+       0.5,
+       0.1
+      ]
      },
      {
       "q": "Картинка 6",
-      "a": "Исаак Ньютон"
+      "a": "Исаак Ньютон",
+      "img": "img/scientist-portrait/5.jpg",
+      "credit": "Godfrey Kneller, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Portrait_of_Sir_Isaac_Newton,_1689_(brightened).jpg",
+      "focus": [
+       0.5,
+       0.25
+      ]
      },
      {
       "q": "Картинка 7",
-      "a": "Галилео Галилей"
+      "a": "Галилео Галилей",
+      "img": "img/scientist-portrait/6.jpg",
+      "credit": "Justus Sustermans, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Galileo_Galilei_(1564-1642)_RMG_BHC2700.tiff",
+      "focus": [
+       0.5,
+       0.2
+      ]
      },
      {
       "q": "Картинка 8",
-      "a": "Нильс Бор"
+      "a": "Нильс Бор",
+      "img": "img/scientist-portrait/7.jpg",
+      "credit": "AB Lagrelius & Westphal, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Niels_Bohr.jpg"
      },
      {
       "q": "Картинка 9",
-      "a": "Иван Павлов"
+      "a": "Иван Павлов",
+      "img": "img/scientist-portrait/8.jpg",
+      "credit": "автор неизвестен, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Ivan_Pavlov_NLM3.jpg"
      },
      {
       "q": "Картинка 10",
-      "a": "Ада Лавлейс"
+      "a": "Ада Лавлейс",
+      "img": "img/scientist-portrait/9.jpg",
+      "credit": "Antoine Claudet, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Ada_Lovelace_daguerreotype_by_Antoine_Claudet_1843_-_cropped.png",
+      "focus": [
+       0.5,
+       0.3
+      ]
      }
     ],
     "images": "Викисклад, фото в общественном достоянии"
@@ -2367,53 +2585,108 @@ export const DAYS = [
    },
    {
     "id": "film-still",
-    "title": "Кадр по кусочку",
+    "title": "Постер по кусочку",
     "section": "Масс-культура",
     "engine": "reveal",
-    "prompt": "Угадайте фильм по фрагменту кадра.",
+    "prompt": "Угадайте фильм по фрагменту постера.",
+    "mode": "zoom",
     "items": [
      {
       "q": "Картинка 1",
-      "a": "Унесённые призраками"
+      "a": "Унесённые призраками",
+      "img": "img/film-still/0.jpg",
+      "credit": "постер фильма; Википедия, несвободный файл, уменьшенная копия для цитирования",
+      "link": "https://en.wikipedia.org/wiki/File:Spirited_Away_Japanese_poster.png"
      },
      {
       "q": "Картинка 2",
-      "a": "Иван Васильевич меняет профессию"
+      "a": "Иван Васильевич меняет профессию",
+      "img": "img/film-still/1.jpg",
+      "credit": "постер фильма; Википедия, несвободный файл, уменьшенная копия для цитирования",
+      "link": "https://ru.wikipedia.org/wiki/%D0%A4%D0%B0%D0%B9%D0%BB:%D0%98%D0%B2%D0%B0%D0%BD_%D0%92%D0%B0%D1%81%D0%B8%D0%BB%D1%8C%D0%B5%D0%B2%D0%B8%D1%87_%D0%BC%D0%B5%D0%BD%D1%8F%D0%B5%D1%82_%D0%BF%D1%80%D0%BE%D1%84%D0%B5%D1%81%D1%81%D0%B8%D1%8E_(%D0%BF%D0%BE%D1%81%D1%82%D0%B5%D1%80).jpg",
+      "focus": [
+       0.6,
+       0.3
+      ]
      },
      {
       "q": "Картинка 3",
-      "a": "Криминальное чтиво"
+      "a": "Криминальное чтиво",
+      "img": "img/film-still/2.jpg",
+      "credit": "постер фильма; Википедия, несвободный файл, уменьшенная копия для цитирования",
+      "link": "https://en.wikipedia.org/wiki/File:Pulp_Fiction_(1994)_poster.jpg",
+      "focus": [
+       0.5,
+       0.5
+      ]
      },
      {
       "q": "Картинка 4",
-      "a": "Титаник"
+      "a": "Титаник",
+      "img": "img/film-still/3.jpg",
+      "credit": "постер фильма; Википедия, несвободный файл, уменьшенная копия для цитирования",
+      "link": "https://en.wikipedia.org/wiki/File:Titanic_(1997_film)_poster.png"
      },
      {
       "q": "Картинка 5",
-      "a": "Матрица"
+      "a": "Матрица",
+      "img": "img/film-still/4.jpg",
+      "credit": "постер фильма; Википедия, несвободный файл, уменьшенная копия для цитирования",
+      "link": "https://en.wikipedia.org/wiki/File:The_Matrix.png"
      },
      {
       "q": "Картинка 6",
-      "a": "Бриллиантовая рука"
+      "a": "Бриллиантовая рука",
+      "img": "img/film-still/5.jpg",
+      "credit": "постер фильма; Википедия, несвободный файл, уменьшенная копия для цитирования",
+      "link": "https://ru.wikipedia.org/wiki/%D0%A4%D0%B0%D0%B9%D0%BB:%D0%91%D1%80%D0%B8%D0%BB%D0%BB%D0%B8%D0%B0%D0%BD%D1%82%D0%BE%D0%B2%D0%B0%D1%8F_%D1%80%D1%83%D0%BA%D0%B0_Poster.jpg",
+      "focus": [
+       0.5,
+       0.35
+      ]
      },
      {
       "q": "Картинка 7",
-      "a": "Амели"
+      "a": "Амели",
+      "img": "img/film-still/6.jpg",
+      "credit": "постер фильма; Википедия, несвободный файл, уменьшенная копия для цитирования",
+      "link": "https://en.wikipedia.org/wiki/File:Amelie_poster.jpg"
      },
      {
       "q": "Картинка 8",
-      "a": "Король Лев"
+      "a": "Король Лев",
+      "img": "img/film-still/7.jpg",
+      "credit": "постер фильма; Википедия, несвободный файл, уменьшенная копия для цитирования",
+      "link": "https://en.wikipedia.org/wiki/File:The_Lion_King_poster.jpg",
+      "focus": [
+       0.65,
+       0.55
+      ]
      },
      {
       "q": "Картинка 9",
-      "a": "Брат"
+      "a": "Брат",
+      "img": "img/film-still/8.jpg",
+      "credit": "постер фильма; Википедия, несвободный файл, уменьшенная копия для цитирования",
+      "link": "https://en.wikipedia.org/wiki/File:BrotherPoster.jpg",
+      "focus": [
+       0.5,
+       0.2
+      ]
      },
      {
       "q": "Картинка 10",
-      "a": "Москва слезам не верит"
+      "a": "Москва слезам не верит",
+      "img": "img/film-still/9.jpg",
+      "credit": "постер фильма; Википедия, несвободный файл, уменьшенная копия для цитирования",
+      "link": "https://ru.wikipedia.org/wiki/%D0%A4%D0%B0%D0%B9%D0%BB:%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0_%D1%81%D0%BB%D0%B5%D0%B7%D0%B0%D0%BC_%D0%BD%D0%B5_%D0%B2%D0%B5%D1%80%D0%B8%D1%82.jpg",
+      "focus": [
+       0.5,
+       0.4
+      ]
      }
     ],
-    "images": "кадры, уменьшенные и обрезанные, с указанием источника"
+    "images": "постеры, уменьшенные и обрезанные, с указанием источника"
    },
    {
     "id": "cover-origin",
@@ -2888,46 +3161,77 @@ export const DAYS = [
     "section": "Природа",
     "engine": "reveal",
     "prompt": "Угадайте птицу по фрагменту фото.",
+    "mode": "zoom",
     "items": [
      {
       "q": "Картинка 1",
-      "a": "свиристель"
+      "a": "свиристель",
+      "img": "img/bird-reveal/0.jpg",
+      "credit": "Tatiana Bulyonkova from Novosibirsk, Russia, CC BY-SA 2.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Bombycilla_garrulus,_Novosibirsk_1.jpg"
      },
      {
       "q": "Картинка 2",
-      "a": "удод"
+      "a": "удод",
+      "img": "img/bird-reveal/1.jpg",
+      "credit": "Greg Schechter from San Francisco, USA, CC BY 2.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Israel._Eurasian_Hoopoe_(6497645007).jpg"
      },
      {
       "q": "Картинка 3",
-      "a": "снегирь"
+      "a": "снегирь",
+      "img": "img/bird-reveal/2.jpg",
+      "credit": "Francis Franklin, CC BY-SA 3.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Bullfinch_male.jpg"
      },
      {
       "q": "Картинка 4",
-      "a": "зимородок"
+      "a": "зимородок",
+      "img": "img/bird-reveal/3.jpg",
+      "credit": "Tony Wood, CC BY 2.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Alcedo_atthis_-England-8_(cropped).jpg"
      },
      {
       "q": "Картинка 5",
-      "a": "сойка"
+      "a": "сойка",
+      "img": "img/bird-reveal/4.jpg",
+      "credit": "Luc Viatour, CC BY-SA 3.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Garrulus_glandarius_1_Luc_Viatour.jpg"
      },
      {
       "q": "Картинка 6",
-      "a": "фламинго"
+      "a": "фламинго",
+      "img": "img/bird-reveal/5.jpg",
+      "credit": "Giles Laurent, CC BY-SA 4.0",
+      "link": "https://commons.wikimedia.org/wiki/File:010_Greater_flamingos_male_and_female_in_the_Camargue_during_mating_season_Photo_by_Giles_Laurent.jpg"
      },
      {
       "q": "Картинка 7",
-      "a": "тукан"
+      "a": "тукан",
+      "img": "img/bird-reveal/6.jpg",
+      "credit": "Giles Laurent, CC BY-SA 4.0",
+      "link": "https://commons.wikimedia.org/wiki/File:006_Toco_toucan_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent_(cropped).jpg"
      },
      {
       "q": "Картинка 8",
-      "a": "клёст"
+      "a": "клёст",
+      "img": "img/bird-reveal/7.jpg",
+      "credit": "Elaine R. Wilson, www.naturespicsonline.com, CC BY-SA 3.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Red_Crossbills_(Male).jpg"
      },
      {
       "q": "Картинка 9",
-      "a": "филин"
+      "a": "филин",
+      "img": "img/bird-reveal/8.jpg",
+      "credit": "Martin Mecnarowski (http://www.photomecan.eu/), CC BY-SA 3.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Bubo_bubo_3_(Martin_Mecnarowski).jpg"
      },
      {
       "q": "Картинка 10",
-      "a": "павлин"
+      "a": "павлин",
+      "img": "img/bird-reveal/9.jpg",
+      "credit": "Kandukuru Nagarjun from Bangalore, India, CC BY 2.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Peacock_on_tree_(52077240794).jpg"
      }
     ],
     "images": "Викисклад, CC BY / CC BY-SA"
@@ -2997,46 +3301,77 @@ export const DAYS = [
     "section": "География",
     "engine": "reveal",
     "prompt": "Угадайте страну по очертаниям.",
+    "mode": "full",
     "items": [
      {
       "q": "Картинка 1",
-      "a": "Мадагаскар"
+      "a": "Мадагаскар",
+      "img": "img/country-silhouette/0.png",
+      "credit": "Natural Earth, общественное достояние",
+      "link": "https://www.naturalearthdata.com/"
      },
      {
       "q": "Картинка 2",
-      "a": "Монголия"
+      "a": "Монголия",
+      "img": "img/country-silhouette/1.png",
+      "credit": "Natural Earth, общественное достояние",
+      "link": "https://www.naturalearthdata.com/"
      },
      {
       "q": "Картинка 3",
-      "a": "Норвегия"
+      "a": "Норвегия",
+      "img": "img/country-silhouette/2.png",
+      "credit": "Natural Earth, общественное достояние",
+      "link": "https://www.naturalearthdata.com/"
      },
      {
       "q": "Картинка 4",
-      "a": "Италия"
+      "a": "Италия",
+      "img": "img/country-silhouette/3.png",
+      "credit": "Natural Earth, общественное достояние",
+      "link": "https://www.naturalearthdata.com/"
      },
      {
       "q": "Картинка 5",
-      "a": "Чили"
+      "a": "Чили",
+      "img": "img/country-silhouette/4.png",
+      "credit": "Natural Earth, общественное достояние",
+      "link": "https://www.naturalearthdata.com/"
      },
      {
       "q": "Картинка 6",
-      "a": "Япония"
+      "a": "Япония",
+      "img": "img/country-silhouette/5.png",
+      "credit": "Natural Earth, общественное достояние",
+      "link": "https://www.naturalearthdata.com/"
      },
      {
       "q": "Картинка 7",
-      "a": "Индия"
+      "a": "Индия",
+      "img": "img/country-silhouette/6.png",
+      "credit": "Natural Earth, общественное достояние",
+      "link": "https://www.naturalearthdata.com/"
      },
      {
       "q": "Картинка 8",
-      "a": "Вьетнам"
+      "a": "Вьетнам",
+      "img": "img/country-silhouette/7.png",
+      "credit": "Natural Earth, общественное достояние",
+      "link": "https://www.naturalearthdata.com/"
      },
      {
       "q": "Картинка 9",
-      "a": "Новая Зеландия"
+      "a": "Новая Зеландия",
+      "img": "img/country-silhouette/8.png",
+      "credit": "Natural Earth, общественное достояние",
+      "link": "https://www.naturalearthdata.com/"
      },
      {
       "q": "Картинка 10",
-      "a": "Египет"
+      "a": "Египет",
+      "img": "img/country-silhouette/9.png",
+      "credit": "Natural Earth, общественное достояние",
+      "link": "https://www.naturalearthdata.com/"
      }
     ],
     "images": "Natural Earth, рендер скриптом"

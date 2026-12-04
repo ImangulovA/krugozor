@@ -33,7 +33,16 @@ def build(p, rng):
     elif e == "input":
         out["items"] = [{"q": q, "a": a} for q, a in p["items"]]
     elif e == "reveal":
-        out["items"] = [{"q": f"Картинка {i + 1}", "a": a} for i, a in enumerate(p["answers"])]
+        media = p.get("media") or [{} for _ in p["answers"]]
+        out["mode"] = p.get("mode", "zoom")
+        out["items"] = []
+        for i, (a, m) in enumerate(zip(p["answers"], media)):
+            it = {"q": f"Картинка {i + 1}", "a": a}
+            if m.get("src"):
+                it.update(img=m["src"], credit=m.get("credit", ""), link=m.get("link", ""))
+            if m.get("focus"):
+                it["focus"] = m["focus"]
+            out["items"].append(it)
         out["images"] = p.get("images", "")
     else:
         raise SystemExit(f"неизвестный движок {e} в {p['id']}")

@@ -232,7 +232,86 @@
    "Иван Павлов",
    "Ада Лавлейс"
   ],
-  "images": "Викисклад, фото в общественном достоянии"
+  "images": "Викисклад, фото в общественном достоянии",
+  "mode": "zoom",
+  "media": [
+   {
+    "src": "img/scientist-portrait/0.jpg",
+    "credit": "автор неизвестен, общественное достояние",
+    "link": "https://commons.wikimedia.org/wiki/File:Dmitri_Mendeleev.jpg",
+    "page": "https://en.wikipedia.org/wiki/Dmitri_Mendeleev"
+   },
+   {
+    "src": "img/scientist-portrait/1.jpg",
+    "credit": "Henri Manuel, общественное достояние",
+    "link": "https://commons.wikimedia.org/wiki/File:Marie_Curie_c._1920s.jpg",
+    "page": "https://en.wikipedia.org/wiki/Marie_Curie"
+   },
+   {
+    "src": "img/scientist-portrait/2.jpg",
+    "credit": "Oren Jack Turner, общественное достояние",
+    "link": "https://commons.wikimedia.org/wiki/File:Albert_Einstein_Head_cleaned.jpg",
+    "page": "https://en.wikipedia.org/wiki/Albert_Einstein"
+   },
+   {
+    "src": "img/scientist-portrait/3.jpg",
+    "credit": "Napoleon Sarony, общественное достояние",
+    "link": "https://commons.wikimedia.org/wiki/File:Tesla_circa_1890.jpeg",
+    "page": "https://en.wikipedia.org/wiki/Nikola_Tesla"
+   },
+   {
+    "src": "img/scientist-portrait/4.jpg",
+    "credit": "Henry Maull, общественное достояние",
+    "link": "https://commons.wikimedia.org/wiki/File:Charles_Darwin_seated_crop.jpg",
+    "page": "https://en.wikipedia.org/wiki/Charles_Darwin",
+    "focus": [
+     0.5,
+     0.1
+    ]
+   },
+   {
+    "src": "img/scientist-portrait/5.jpg",
+    "credit": "Godfrey Kneller, общественное достояние",
+    "link": "https://commons.wikimedia.org/wiki/File:Portrait_of_Sir_Isaac_Newton,_1689_(brightened).jpg",
+    "page": "https://en.wikipedia.org/wiki/Isaac_Newton",
+    "focus": [
+     0.5,
+     0.25
+    ]
+   },
+   {
+    "src": "img/scientist-portrait/6.jpg",
+    "credit": "Justus Sustermans, общественное достояние",
+    "link": "https://commons.wikimedia.org/wiki/File:Galileo_Galilei_(1564-1642)_RMG_BHC2700.tiff",
+    "page": "https://en.wikipedia.org/wiki/Galileo_Galilei",
+    "focus": [
+     0.5,
+     0.2
+    ]
+   },
+   {
+    "src": "img/scientist-portrait/7.jpg",
+    "credit": "AB Lagrelius & Westphal, общественное достояние",
+    "link": "https://commons.wikimedia.org/wiki/File:Niels_Bohr.jpg",
+    "page": "https://en.wikipedia.org/wiki/Niels_Bohr"
+   },
+   {
+    "src": "img/scientist-portrait/8.jpg",
+    "credit": "автор неизвестен, общественное достояние",
+    "link": "https://commons.wikimedia.org/wiki/File:Ivan_Pavlov_NLM3.jpg",
+    "page": "https://en.wikipedia.org/wiki/Ivan_Pavlov"
+   },
+   {
+    "src": "img/scientist-portrait/9.jpg",
+    "credit": "Antoine Claudet, общественное достояние",
+    "link": "https://commons.wikimedia.org/wiki/File:Ada_Lovelace_daguerreotype_by_Antoine_Claudet_1843_-_cropped.png",
+    "page": "https://en.wikipedia.org/wiki/Ada_Lovelace",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   }
+  ]
  },
  {
   "id": "element-symbol",
@@ -391,7 +470,70 @@
    "филин",
    "павлин"
   ],
-  "images": "Викисклад, CC BY / CC BY-SA"
+  "images": "Викисклад, CC BY / CC BY-SA",
+  "mode": "zoom",
+  "media": [
+   {
+    "src": "img/bird-reveal/0.jpg",
+    "credit": "Tatiana Bulyonkova from Novosibirsk, Russia, CC BY-SA 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Bombycilla_garrulus,_Novosibirsk_1.jpg",
+    "page": "https://en.wikipedia.org/wiki/Bohemian_waxwing"
+   },
+   {
+    "src": "img/bird-reveal/1.jpg",
+    "credit": "Greg Schechter from San Francisco, USA, CC BY 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Israel._Eurasian_Hoopoe_(6497645007).jpg",
+    "page": "https://en.wikipedia.org/wiki/Eurasian_hoopoe"
+   },
+   {
+    "src": "img/bird-reveal/2.jpg",
+    "credit": "Francis Franklin, CC BY-SA 3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Bullfinch_male.jpg",
+    "page": "https://en.wikipedia.org/wiki/Eurasian_bullfinch"
+   },
+   {
+    "src": "img/bird-reveal/3.jpg",
+    "credit": "Tony Wood, CC BY 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Alcedo_atthis_-England-8_(cropped).jpg",
+    "page": "https://en.wikipedia.org/wiki/Common_kingfisher"
+   },
+   {
+    "src": "img/bird-reveal/4.jpg",
+    "credit": "Luc Viatour, CC BY-SA 3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Garrulus_glandarius_1_Luc_Viatour.jpg",
+    "page": "https://en.wikipedia.org/wiki/Eurasian_jay"
+   },
+   {
+    "src": "img/bird-reveal/5.jpg",
+    "credit": "Giles Laurent, CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:010_Greater_flamingos_male_and_female_in_the_Camargue_during_mating_season_Photo_by_Giles_Laurent.jpg",
+    "page": "https://en.wikipedia.org/wiki/Greater_flamingo"
+   },
+   {
+    "src": "img/bird-reveal/6.jpg",
+    "credit": "Giles Laurent, CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:006_Toco_toucan_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent_(cropped).jpg",
+    "page": "https://en.wikipedia.org/wiki/Toco_toucan"
+   },
+   {
+    "src": "img/bird-reveal/7.jpg",
+    "credit": "Elaine R. Wilson, www.naturespicsonline.com, CC BY-SA 3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Red_Crossbills_(Male).jpg",
+    "page": "https://en.wikipedia.org/wiki/Red_crossbill"
+   },
+   {
+    "src": "img/bird-reveal/8.jpg",
+    "credit": "Martin Mecnarowski (http://www.photomecan.eu/), CC BY-SA 3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Bubo_bubo_3_(Martin_Mecnarowski).jpg",
+    "page": "https://en.wikipedia.org/wiki/Eurasian_eagle-owl"
+   },
+   {
+    "src": "img/bird-reveal/9.jpg",
+    "credit": "Kandukuru Nagarjun from Bangalore, India, CC BY 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Peacock_on_tree_(52077240794).jpg",
+    "page": "https://en.wikipedia.org/wiki/Indian_peafowl"
+   }
+  ]
  },
  {
   "id": "new-world-crops",
@@ -470,7 +612,70 @@
    "русская голубая",
    "сибирская"
   ],
-  "images": "Викисклад"
+  "images": "Викисклад",
+  "mode": "zoom",
+  "media": [
+   {
+    "src": "img/cat-breeds/0.jpg",
+    "credit": "Dmitry Makeev, CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Sphynx_-_cat._img_031.jpg",
+    "page": "https://en.wikipedia.org/wiki/Sphynx_cat"
+   },
+   {
+    "src": "img/cat-breeds/1.jpg",
+    "credit": "CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:M%C3%A2le_Black_Silver_Blotched_Tabby.jpeg",
+    "page": "https://en.wikipedia.org/wiki/Maine_Coon"
+   },
+   {
+    "src": "img/cat-breeds/2.jpg",
+    "credit": "BritishEmpire, CC BY-SA 3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Mystica_from_British_Empire_Cattery.jpg",
+    "page": "https://en.wikipedia.org/wiki/British_Shorthair"
+   },
+   {
+    "src": "img/cat-breeds/3.jpg",
+    "credit": "Meekahoo, CC BY-SA 3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Siamese_cat_Vaillante.JPG",
+    "page": "https://en.wikipedia.org/wiki/Siamese_cat"
+   },
+   {
+    "src": "img/cat-breeds/4.jpg",
+    "credit": "Lajoma (финская Википедия), CC BY-SA 3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Persialainen.jpg",
+    "page": "https://en.wikipedia.org/wiki/Persian_cat"
+   },
+   {
+    "src": "img/cat-breeds/5.jpg",
+    "credit": "Heikki Siltala, CC BY 3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Scottish_Fold_-_CFF_cat_show_Heinola_2008-05-03_IMG_7882.JPG",
+    "page": "https://en.wikipedia.org/wiki/Scottish_Fold"
+   },
+   {
+    "src": "img/cat-breeds/6.jpg",
+    "credit": "User:Lightburst, CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Paintedcats_Red_Star_standing.jpg",
+    "page": "https://en.wikipedia.org/wiki/Bengal_cat"
+   },
+   {
+    "src": "img/cat-breeds/7.jpg",
+    "credit": "Karin Langner-Bahmann, CC BY-SA 3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Gustav_chocolate.jpg",
+    "page": "https://en.wikipedia.org/wiki/Abyssinian_cat"
+   },
+   {
+    "src": "img/cat-breeds/8.jpg",
+    "credit": "Anna Utekhina http://kidsphoto.ru/, CC BY-SA 3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Russian_blue_kitten_(cropped).jpg",
+    "page": "https://en.wikipedia.org/wiki/Russian_Blue"
+   },
+   {
+    "src": "img/cat-breeds/9.jpg",
+    "credit": "Floofymarshmallow, CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Samiha%27s_Siberian_cat_Moon_Pie.jpg",
+    "page": "https://en.wikipedia.org/wiki/Siberian_cat"
+   }
+  ]
  },
  {
   "id": "common-neighbor",
@@ -597,7 +802,60 @@
    "Новая Зеландия",
    "Египет"
   ],
-  "images": "Natural Earth, рендер скриптом"
+  "images": "Natural Earth, рендер скриптом",
+  "mode": "full",
+  "media": [
+   {
+    "src": "img/country-silhouette/0.png",
+    "credit": "Natural Earth, общественное достояние",
+    "link": "https://www.naturalearthdata.com/"
+   },
+   {
+    "src": "img/country-silhouette/1.png",
+    "credit": "Natural Earth, общественное достояние",
+    "link": "https://www.naturalearthdata.com/"
+   },
+   {
+    "src": "img/country-silhouette/2.png",
+    "credit": "Natural Earth, общественное достояние",
+    "link": "https://www.naturalearthdata.com/"
+   },
+   {
+    "src": "img/country-silhouette/3.png",
+    "credit": "Natural Earth, общественное достояние",
+    "link": "https://www.naturalearthdata.com/"
+   },
+   {
+    "src": "img/country-silhouette/4.png",
+    "credit": "Natural Earth, общественное достояние",
+    "link": "https://www.naturalearthdata.com/"
+   },
+   {
+    "src": "img/country-silhouette/5.png",
+    "credit": "Natural Earth, общественное достояние",
+    "link": "https://www.naturalearthdata.com/"
+   },
+   {
+    "src": "img/country-silhouette/6.png",
+    "credit": "Natural Earth, общественное достояние",
+    "link": "https://www.naturalearthdata.com/"
+   },
+   {
+    "src": "img/country-silhouette/7.png",
+    "credit": "Natural Earth, общественное достояние",
+    "link": "https://www.naturalearthdata.com/"
+   },
+   {
+    "src": "img/country-silhouette/8.png",
+    "credit": "Natural Earth, общественное достояние",
+    "link": "https://www.naturalearthdata.com/"
+   },
+   {
+    "src": "img/country-silhouette/9.png",
+    "credit": "Natural Earth, общественное достояние",
+    "link": "https://www.naturalearthdata.com/"
+   }
+  ]
  },
  {
   "id": "capital-not-largest",
@@ -648,7 +906,74 @@
    "Камбоджа",
    "Бразилия"
   ],
-  "images": "Викисклад, флаги в общественном достоянии"
+  "images": "Викисклад, флаги в общественном достоянии",
+  "mode": "zoom",
+  "media": [
+   {
+    "src": "img/flag-detail/0.jpg",
+    "credit": "Викисклад, общественное достояние",
+    "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Mozambique.svg",
+    "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Mozambique.svg",
+    "focus": [
+     0.12,
+     0.5
+    ]
+   },
+   {
+    "src": "img/flag-detail/1.jpg",
+    "credit": "Викисклад, общественное достояние",
+    "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Bhutan.svg",
+    "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Bhutan.svg"
+   },
+   {
+    "src": "img/flag-detail/2.jpg",
+    "credit": "Викисклад, общественное достояние",
+    "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Cyprus.svg",
+    "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Cyprus.svg"
+   },
+   {
+    "src": "img/flag-detail/3.jpg",
+    "credit": "Викисклад, общественное достояние",
+    "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Mexico.svg",
+    "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Mexico.svg"
+   },
+   {
+    "src": "img/flag-detail/4.jpg",
+    "credit": "Викисклад, общественное достояние",
+    "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Sri_Lanka.svg",
+    "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Sri_Lanka.svg"
+   },
+   {
+    "src": "img/flag-detail/5.jpg",
+    "credit": "Викисклад, общественное достояние",
+    "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Lebanon.svg",
+    "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Lebanon.svg"
+   },
+   {
+    "src": "img/flag-detail/6.jpg",
+    "credit": "Викисклад, общественное достояние",
+    "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Uganda.svg",
+    "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Uganda.svg"
+   },
+   {
+    "src": "img/flag-detail/7.jpg",
+    "credit": "Викисклад, общественное достояние",
+    "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Portugal.svg",
+    "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Portugal.svg"
+   },
+   {
+    "src": "img/flag-detail/8.jpg",
+    "credit": "Викисклад, общественное достояние",
+    "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Cambodia.svg",
+    "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Cambodia.svg"
+   },
+   {
+    "src": "img/flag-detail/9.jpg",
+    "credit": "Викисклад, общественное достояние",
+    "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Brazil.svg",
+    "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Brazil.svg"
+   }
+  ]
  },
  {
   "id": "city-river",
@@ -912,7 +1237,70 @@
    "королева Виктория",
    "Александр Македонский"
   ],
-  "images": "Викисклад, живопись в общественном достоянии"
+  "images": "Викисклад, живопись в общественном достоянии",
+  "mode": "zoom",
+  "media": [
+   {
+    "src": "img/ruler-portrait/0.jpg",
+    "credit": "Attributed to Jean-Marc Nattier, общественное достояние",
+    "link": "https://commons.wikimedia.org/wiki/File:Inconnu_d%27apr%C3%A8s_J.-M._Nattier,_Portrait_de_Pierre_Ier_(mus%C3%A9e_de_l%E2%80%99Ermitage).jpg",
+    "page": "https://en.wikipedia.org/wiki/Peter_the_Great"
+   },
+   {
+    "src": "img/ruler-portrait/1.jpg",
+    "credit": "Unidentified painter, общественное достояние",
+    "link": "https://commons.wikimedia.org/wiki/File:Darnley_stage_3.jpg",
+    "page": "https://en.wikipedia.org/wiki/Elizabeth_I"
+   },
+   {
+    "src": "img/ruler-portrait/2.jpg",
+    "credit": "After Alexander Roslin, общественное достояние",
+    "link": "https://commons.wikimedia.org/wiki/File:Catherine_II_after_Roslin,_Rokotov_(1780s,_Kunsthistorisches_Museum).jpg",
+    "page": "https://en.wikipedia.org/wiki/Catherine_the_Great"
+   },
+   {
+    "src": "img/ruler-portrait/3.jpg",
+    "credit": "Jacques-Louis David, общественное достояние",
+    "link": "https://commons.wikimedia.org/wiki/File:Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg",
+    "page": "https://en.wikipedia.org/wiki/Napoleon"
+   },
+   {
+    "src": "img/ruler-portrait/4.jpg",
+    "credit": "Hyacinthe Rigaud, общественное достояние",
+    "link": "https://commons.wikimedia.org/wiki/File:Louis_XIV_of_France.jpg",
+    "page": "https://en.wikipedia.org/wiki/Louis_XIV"
+   },
+   {
+    "src": "img/ruler-portrait/5.jpg",
+    "credit": "Workshop of Hans Holbein the Younger, общественное достояние",
+    "link": "https://commons.wikimedia.org/wiki/File:After_Hans_Holbein_the_Younger_-_Portrait_of_Henry_VIII_-_Google_Art_Project.jpg",
+    "page": "https://en.wikipedia.org/wiki/Henry_VIII"
+   },
+   {
+    "src": "img/ruler-portrait/6.jpg",
+    "credit": "автор неизвестен, общественное достояние",
+    "link": "https://commons.wikimedia.org/wiki/File:Ivan_grozny_frame.jpg",
+    "page": "https://en.wikipedia.org/wiki/Ivan_the_Terrible"
+   },
+   {
+    "src": "img/ruler-portrait/7.jpg",
+    "credit": "автор неизвестен, общественное достояние",
+    "link": "https://commons.wikimedia.org/wiki/File:Nicholas_II,_Russian_Emperor_(cropped_2).jpg",
+    "page": "https://en.wikipedia.org/wiki/Nicholas_II"
+   },
+   {
+    "src": "img/ruler-portrait/8.jpg",
+    "credit": "Alexander Bassano, общественное достояние",
+    "link": "https://commons.wikimedia.org/wiki/File:Queen_Victoria_by_Bassano.jpg",
+    "page": "https://en.wikipedia.org/wiki/Queen_Victoria"
+   },
+   {
+    "src": "img/ruler-portrait/9.jpg",
+    "credit": "автор неизвестен, общественное достояние",
+    "link": "https://commons.wikimedia.org/wiki/File:Alexander_Mosaic_detail_of_Alexander_the_Great_(3x4_cropped).jpg",
+    "page": "https://en.wikipedia.org/wiki/Alexander_the_Great"
+   }
+  ]
  },
  {
   "id": "battle-year",
@@ -1549,13 +1937,13 @@
  },
  {
   "id": "film-still",
-  "title": "Кадр по кусочку",
+  "title": "Постер по кусочку",
   "section": "Масс-культура",
   "engine": "reveal",
   "visual": true,
   "era": "mixed",
   "difficulty": 2,
-  "prompt": "Угадайте фильм по фрагменту кадра.",
+  "prompt": "Угадайте фильм по фрагменту постера.",
   "answers": [
    "Унесённые призраками",
    "Иван Васильевич меняет профессию",
@@ -1568,7 +1956,94 @@
    "Брат",
    "Москва слезам не верит"
   ],
-  "images": "кадры, уменьшенные и обрезанные, с указанием источника"
+  "images": "постеры, уменьшенные и обрезанные, с указанием источника",
+  "mode": "zoom",
+  "media": [
+   {
+    "src": "img/film-still/0.jpg",
+    "credit": "постер фильма; Википедия, несвободный файл, уменьшенная копия для цитирования",
+    "link": "https://en.wikipedia.org/wiki/File:Spirited_Away_Japanese_poster.png",
+    "page": "https://en.wikipedia.org/wiki/Spirited_Away"
+   },
+   {
+    "src": "img/film-still/1.jpg",
+    "credit": "постер фильма; Википедия, несвободный файл, уменьшенная копия для цитирования",
+    "link": "https://ru.wikipedia.org/wiki/%D0%A4%D0%B0%D0%B9%D0%BB:%D0%98%D0%B2%D0%B0%D0%BD_%D0%92%D0%B0%D1%81%D0%B8%D0%BB%D1%8C%D0%B5%D0%B2%D0%B8%D1%87_%D0%BC%D0%B5%D0%BD%D1%8F%D0%B5%D1%82_%D0%BF%D1%80%D0%BE%D1%84%D0%B5%D1%81%D1%81%D0%B8%D1%8E_(%D0%BF%D0%BE%D1%81%D1%82%D0%B5%D1%80).jpg",
+    "page": "https://ru.wikipedia.org/wiki/Иван_Васильевич_меняет_профессию",
+    "focus": [
+     0.6,
+     0.3
+    ]
+   },
+   {
+    "src": "img/film-still/2.jpg",
+    "credit": "постер фильма; Википедия, несвободный файл, уменьшенная копия для цитирования",
+    "link": "https://en.wikipedia.org/wiki/File:Pulp_Fiction_(1994)_poster.jpg",
+    "page": "https://en.wikipedia.org/wiki/Pulp_Fiction",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "src": "img/film-still/3.jpg",
+    "credit": "постер фильма; Википедия, несвободный файл, уменьшенная копия для цитирования",
+    "link": "https://en.wikipedia.org/wiki/File:Titanic_(1997_film)_poster.png",
+    "page": "https://en.wikipedia.org/wiki/Titanic_(1997_film)"
+   },
+   {
+    "src": "img/film-still/4.jpg",
+    "credit": "постер фильма; Википедия, несвободный файл, уменьшенная копия для цитирования",
+    "link": "https://en.wikipedia.org/wiki/File:The_Matrix.png",
+    "page": "https://en.wikipedia.org/wiki/The_Matrix"
+   },
+   {
+    "src": "img/film-still/5.jpg",
+    "credit": "постер фильма; Википедия, несвободный файл, уменьшенная копия для цитирования",
+    "link": "https://ru.wikipedia.org/wiki/%D0%A4%D0%B0%D0%B9%D0%BB:%D0%91%D1%80%D0%B8%D0%BB%D0%BB%D0%B8%D0%B0%D0%BD%D1%82%D0%BE%D0%B2%D0%B0%D1%8F_%D1%80%D1%83%D0%BA%D0%B0_Poster.jpg",
+    "page": "https://ru.wikipedia.org/wiki/Бриллиантовая_рука",
+    "focus": [
+     0.5,
+     0.35
+    ]
+   },
+   {
+    "src": "img/film-still/6.jpg",
+    "credit": "постер фильма; Википедия, несвободный файл, уменьшенная копия для цитирования",
+    "link": "https://en.wikipedia.org/wiki/File:Amelie_poster.jpg",
+    "page": "https://en.wikipedia.org/wiki/Amélie"
+   },
+   {
+    "src": "img/film-still/7.jpg",
+    "credit": "постер фильма; Википедия, несвободный файл, уменьшенная копия для цитирования",
+    "link": "https://en.wikipedia.org/wiki/File:The_Lion_King_poster.jpg",
+    "page": "https://en.wikipedia.org/wiki/The_Lion_King",
+    "focus": [
+     0.65,
+     0.55
+    ]
+   },
+   {
+    "src": "img/film-still/8.jpg",
+    "credit": "постер фильма; Википедия, несвободный файл, уменьшенная копия для цитирования",
+    "link": "https://en.wikipedia.org/wiki/File:BrotherPoster.jpg",
+    "page": "https://en.wikipedia.org/wiki/Brother_(1997_film)",
+    "focus": [
+     0.5,
+     0.2
+    ]
+   },
+   {
+    "src": "img/film-still/9.jpg",
+    "credit": "постер фильма; Википедия, несвободный файл, уменьшенная копия для цитирования",
+    "link": "https://ru.wikipedia.org/wiki/%D0%A4%D0%B0%D0%B9%D0%BB:%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0_%D1%81%D0%BB%D0%B5%D0%B7%D0%B0%D0%BC_%D0%BD%D0%B5_%D0%B2%D0%B5%D1%80%D0%B8%D1%82.jpg",
+    "page": "https://ru.wikipedia.org/wiki/Москва_слезам_не_верит",
+    "focus": [
+     0.5,
+     0.4
+    ]
+   }
+  ]
  },
  {
   "id": "series-chars",
@@ -2094,7 +2569,82 @@
    "Prince — Purple Rain",
    "Земфира — Земфира"
   ],
-  "images": "обложки, уменьшенные и обрезанные, с указанием источника"
+  "images": "обложки, уменьшенные и обрезанные, с указанием источника",
+  "mode": "zoom",
+  "media": [
+   {
+    "src": "img/album-cover/0.jpg",
+    "credit": "обложка альбома; Википедия, несвободный файл, уменьшенная копия для цитирования",
+    "link": "https://en.wikipedia.org/wiki/File:NirvanaNevermindalbumcover.jpg",
+    "page": "https://en.wikipedia.org/wiki/Nevermind"
+   },
+   {
+    "src": "img/album-cover/1.jpg",
+    "credit": "обложка альбома; Википедия",
+    "link": "https://commons.wikimedia.org/wiki/File:The_Beatles_Abbey_Road_album_cover.jpg",
+    "page": "https://en.wikipedia.org/wiki/Abbey_Road"
+   },
+   {
+    "src": "img/album-cover/2.jpg",
+    "credit": "обложка альбома; Википедия",
+    "link": "https://en.wikipedia.org/wiki/File:The_Dark_Side_of_the_Moon_cover.jpeg",
+    "page": "https://en.wikipedia.org/wiki/The_Dark_Side_of_the_Moon"
+   },
+   {
+    "src": "img/album-cover/3.jpg",
+    "credit": "обложка альбома; Википедия, несвободный файл, уменьшенная копия для цитирования",
+    "link": "https://en.wikipedia.org/wiki/File:Michael_Jackson_-_Thriller.png",
+    "page": "https://en.wikipedia.org/wiki/Thriller_(album)"
+   },
+   {
+    "src": "img/album-cover/4.jpg",
+    "credit": "обложка альбома; Википедия, несвободный файл, уменьшенная копия для цитирования",
+    "link": "https://en.wikipedia.org/wiki/File:Velvet_Underground_and_Nico.jpg",
+    "page": "https://en.wikipedia.org/wiki/The_Velvet_Underground_&_Nico"
+   },
+   {
+    "src": "img/album-cover/5.jpg",
+    "credit": "обложка альбома; Википедия, несвободный файл, уменьшенная копия для цитирования",
+    "link": "https://en.wikipedia.org/wiki/File:UnknownPleasuresVinyl.jpg",
+    "page": "https://en.wikipedia.org/wiki/Unknown_Pleasures"
+   },
+   {
+    "src": "img/album-cover/6.jpg",
+    "credit": "обложка альбома; Википедия, несвободный файл, уменьшенная копия для цитирования",
+    "link": "https://ru.wikipedia.org/wiki/%D0%A4%D0%B0%D0%B9%D0%BB:%D0%9A%D0%B8%D0%BD%D0%BE._1988._%D0%93%D1%80%D1%83%D0%BF%D0%BF%D0%B0_%D0%BA%D1%80%D0%BE%D0%B2%D0%B8.jpg",
+    "page": "https://ru.wikipedia.org/wiki/Группа_крови_(альбом)",
+    "focus": [
+     0.55,
+     0.6
+    ]
+   },
+   {
+    "src": "img/album-cover/7.jpg",
+    "credit": "обложка альбома; Википедия, несвободный файл, уменьшенная копия для цитирования",
+    "link": "https://en.wikipedia.org/wiki/File:Radioheadokcomputer.png",
+    "page": "https://en.wikipedia.org/wiki/OK_Computer",
+    "focus": [
+     0.5,
+     0.8
+    ]
+   },
+   {
+    "src": "img/album-cover/8.jpg",
+    "credit": "обложка альбома; Википедия, несвободный файл, уменьшенная копия для цитирования",
+    "link": "https://en.wikipedia.org/wiki/File:Princepurplerain.jpg",
+    "page": "https://en.wikipedia.org/wiki/Purple_Rain_(album)"
+   },
+   {
+    "src": "img/album-cover/9.jpg",
+    "credit": "обложка альбома; Википедия, несвободный файл, уменьшенная копия для цитирования",
+    "link": "https://ru.wikipedia.org/wiki/%D0%A4%D0%B0%D0%B9%D0%BB:%D0%94%D0%B5%D0%B1%D1%8E%D1%82%D0%BD%D1%8B%D0%B9_%D0%B0%D0%BB%D1%8C%D0%B1%D0%BE%D0%BC_%D0%97%D0%B5%D0%BC%D1%84%D0%B8%D1%80%D1%8B.jpg",
+    "page": "https://ru.wikipedia.org/wiki/Земфира_(альбом)",
+    "focus": [
+     0.5,
+     0.7
+    ]
+   }
+  ]
  },
  {
   "id": "eurovision",
@@ -2277,7 +2827,70 @@
    "Охотники на привале",
    "Иван Грозный и сын его Иван"
   ],
-  "images": "Викисклад, общественное достояние; пикселизация скриптом"
+  "images": "Викисклад, общественное достояние; пикселизация скриптом",
+  "mode": "pixel",
+  "media": [
+   {
+    "src": "img/pixel-painting/0.jpg",
+    "credit": "Иван Иванович Шишкин / Константин Аполлонович Савицкий, общественное достояние",
+    "link": "https://commons.wikimedia.org/wiki/File:Shishkin,_Ivan_-_Morning_in_a_Pine_Forest.jpg",
+    "page": "https://ru.wikipedia.org/wiki/Утро_в_сосновом_лесу"
+   },
+   {
+    "src": "img/pixel-painting/1.jpg",
+    "credit": "Виктор Михайлович Васнецов, общественное достояние",
+    "link": "https://commons.wikimedia.org/wiki/File:Viktor_Vasnetsov_-_%D0%91%D0%BE%D0%B3%D0%B0%D1%82%D1%8B%D1%80%D0%B8_-_Google_Art_Project.jpg",
+    "page": "https://ru.wikipedia.org/wiki/Богатыри_(картина_Васнецова)"
+   },
+   {
+    "src": "img/pixel-painting/2.jpg",
+    "credit": "Hovhannes Aivazovsky, общественное достояние",
+    "link": "https://commons.wikimedia.org/wiki/File:Hovhannes_Aivazovsky_-_The_Ninth_Wave_-_Google_Art_Project.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Hovhannes_Aivazovsky_-_The_Ninth_Wave_-_Google_Art_Project.jpg"
+   },
+   {
+    "src": "img/pixel-painting/3.jpg",
+    "credit": "Илья Ефимович Репин, общественное достояние",
+    "link": "https://commons.wikimedia.org/wiki/File:Ilya_Repin_-_Barge_Haulers_on_the_Volga_-_Google_Art_Project.jpg",
+    "page": "https://ru.wikipedia.org/wiki/Бурлаки_на_Волге"
+   },
+   {
+    "src": "img/pixel-painting/4.jpg",
+    "credit": "Алексей Кондратьевич Саврасов, общественное достояние",
+    "link": "https://commons.wikimedia.org/wiki/File:RooksBackOfSavrasov.jpg",
+    "page": "https://ru.wikipedia.org/wiki/Грачи_прилетели"
+   },
+   {
+    "src": "img/pixel-painting/5.jpg",
+    "credit": "Казимир Малевич, общественное достояние",
+    "link": "https://commons.wikimedia.org/wiki/File:%D0%A7%D1%91%D1%80%D0%BD%D1%8B%D0%B9_%D1%81%D1%83%D0%BF%D1%80%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D0%B2%D0%B0%D0%B4%D1%80%D0%B0%D1%82._1915._%D0%93%D0%A2%D0%93.png",
+    "page": "https://ru.wikipedia.org/wiki/Чёрный_квадрат"
+   },
+   {
+    "src": "img/pixel-painting/6.jpg",
+    "credit": "Карл Павлович Брюллов, общественное достояние",
+    "link": "https://commons.wikimedia.org/wiki/File:Karl_Brullov_-_The_Last_Day_of_Pompeii_-_Google_Art_Project.jpg",
+    "page": "https://ru.wikipedia.org/wiki/Последний_день_Помпеи"
+   },
+   {
+    "src": "img/pixel-painting/7.jpg",
+    "credit": "Виктор Михайлович Васнецов, общественное достояние",
+    "link": "https://commons.wikimedia.org/wiki/File:Viktor_Vasnetsov_-_%D0%90%D0%BB%D0%B5%D0%BD%D1%83%D1%88%D0%BA%D0%B0_-_Google_Art_Project.jpg",
+    "page": "https://ru.wikipedia.org/wiki/Алёнушка"
+   },
+   {
+    "src": "img/pixel-painting/8.jpg",
+    "credit": "Василий Григорьевич Перов, общественное достояние",
+    "link": "https://commons.wikimedia.org/wiki/File:Wassili_Grigorjewitsch_Perow_-_Hunters_resting.jpg",
+    "page": "https://ru.wikipedia.org/wiki/Охотники_на_привале"
+   },
+   {
+    "src": "img/pixel-painting/9.jpg",
+    "credit": "Илья Ефимович Репин, общественное достояние",
+    "link": "https://commons.wikimedia.org/wiki/File:Iv%C3%A1n_el_Terrible_y_su_hijo,_por_Ili%C3%A1_Repin.jpg",
+    "page": "https://ru.wikipedia.org/wiki/Иван_Грозный_и_сын_его_Иван_16_ноября_1581_года"
+   }
+  ]
  },
  {
   "id": "art-style",

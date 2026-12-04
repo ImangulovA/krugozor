@@ -4,6 +4,7 @@
   import {
     HEARTS, WIN_ORBS, itemCount, orbsFor, correctCount, freshState, matches, maskHint
   } from './logic.js';
+  import { base } from '$app/paths';
 
   let { puzzle, dayIdx, saved = null, onstart, onprogress, onfinish, review = false } = $props();
 
@@ -23,6 +24,33 @@
   let flash = $state(null); // { key, kind:'bad'|'good' } short feedback
   let drafts = $state({}); // input text per item
   let confirmGiveUp = $state(false);
+
+  // reveal: how much of the picture is visible. Level 0 = first look, each miss on the item opens it wider.
+  const ZOOM = [3.2, 2, 1.35];
+  const PIX = [10, 20, 40]; // pixel mode: picture width in blocks
+  const lvl = (s, i) => (s.ok[i] || s.done ? 3 : Math.min(s.tries[i] || 0, 2));
+  const imgUrl = (src) => `${base}/${src}`;
+  const focusOf = (it) => (it.focus ? `${it.focus[0] * 100}% ${it.focus[1] * 100}%` : '50% 40%');
+
+  /** Svelte action: draws the image on a canvas at low resolution (blocks wide); blocks = 0 → full picture. */
+  function pixelate(node, params) {
+    let img;
+    function draw({ src, blocks }) {
+      img = new Image();
+      img.onload = () => {
+        const ctx = node.getContext('2d');
+        const w = blocks || img.width;
+        const h = Math.max(1, Math.round((img.height * w) / img.width));
+        node.width = w;
+        node.height = h;
+        ctx.imageSmoothingEnabled = true;
+        ctx.drawImage(img, 0, 0, w, h);
+      };
+      img.src = src;
+    }
+    draw(params);
+    return { update: draw };
+  }
 
   const orbsOf = (k) => orbsFor(correctCount(st.ps[k]), itemCount(P[k]));
   const totalOrbs = $derived(st.ps.reduce((s, _, k) => s + orbsOf(k), 0));
@@ -238,10 +266,25 @@
             {@const key = k + ':' + i}
             <div class="irow" class:good={s.ok[i]} class:shake={flash?.key === 'i' + i}>
               {#if p.engine === 'reveal'}
-                <div class="imgph" aria-hidden="true">
-                  <span>🖼</span>
-                  <small>фрагмент картинки появится в следующей версии</small>
-                </div>
+                {#if it.img}
+                  {@const L = lvl(s, i)}
+                  <div class="rimg" class:open={L === 3}>
+                    {#if p.mode === 'pixel'}
+                      <canvas use:pixelate={{ src: imgUrl(it.img), blocks: L === 3 ? 0 : PIX[L] }} aria-label="картинка {i + 1}"></canvas>
+                    {:else}
+                      <img src={imgUrl(it.img)} alt="картинка {i + 1}" loading="lazy" draggable="false"
+                        class:contain={p.mode === 'full'}
+                        style:transform-origin={focusOf(it)}
+                        style:object-position={L === 3 ? '50% 50%' : focusOf(it)}
+                        style:transform={p.mode === 'full' || L === 3 ? 'none' : `scale(${ZOOM[L]})`} />
+                    {/if}
+                  </div>
+                  {#if L === 3 && it.credit}
+                    <small class="credit">{#if it.link}<a href={it.link} target="_blank" rel="noopener">{it.credit}</a>{:else}{it.credit}{/if}</small>
+                  {/if}
+                {:else}
+                  <div class="imgph" aria-hidden="true"><span>🖼</span><small>картинки пока нет</small></div>
+                {/if}
               {/if}
               <div class="iq">{it.q}</div>
               {#if s.ok[i]}
@@ -341,6 +384,12 @@
     border: 2px dashed var(--c); color: var(--muted); text-align: center; padding: 0 8px;
   }
   .imgph span { font-size: 28px; }
+  .rimg { height: 220px; overflow: hidden; border: var(--border); background: #fff; position: relative; }
+  .rimg img, .rimg canvas { width: 100%; height: 100%; display: block; object-fit: cover; transition: transform 0.5s ease; user-select: none; }
+  .rimg canvas { object-fit: contain; image-rendering: pixelated; background: var(--surface-2); }
+  .rimg img.contain, .rimg.open img { object-fit: contain; }
+  .credit { font-size: 11px; color: var(--muted); }
+  .credit a { color: inherit; }
 
   .result { padding: 10px; border: var(--border); background: color-mix(in srgb, var(--c) 15%, transparent); display: flex; flex-direction: column; gap: 4px; }
   .note { color: var(--muted); font-size: 14px; }
