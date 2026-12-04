@@ -16,7 +16,8 @@
       ? saved
       : { open: null, ps: P.map(() => freshState()) }
   );
-  if (review) st.open = null;
+  // review (day finished): keep a puzzle open only if it is still being played for fun
+  if (review && !(st.open !== null && st.ps[st.open]?.free && !st.ps[st.open].freeEnd)) st.open = null;
   // older saves have no marks/guesses
   for (const s of st.ps) {
     s.marks ??= {};
@@ -31,14 +32,10 @@
   let confirmGiveUp = $state(false);
   let dup = $state(null); // key of an item whose repeated guess was ignored
 
-  // A puzzle is playable until done; after the hearts run out it can be finished "for fun" (free mode),
-  // where answers are recorded but the score (s.scored) is frozen.
+  // A puzzle is playable until done. When the hearts run out it silently switches to free mode:
+  // the score (s.scored) is frozen, answers are not shown, play goes on with ✓/✗ instead of orbs and hearts.
   const playable = (s) => !s.done || (s.free && !s.freeEnd);
   const showAns = (s) => s.done && !playable(s);
-  const canFree = (k) => {
-    const s = st.ps[k];
-    return s.done && !s.free && !s.gaveUp && s.hearts <= 0;
-  };
 
   // reveal: how much of the picture is visible. Level 0 = first look, each miss on the item opens it wider.
   const ZOOM = [3.2, 2, 1.35];
@@ -135,14 +132,20 @@
       if (all) s.freeEnd = true;
       return;
     }
-    if (s.hearts <= 0 || Object.values(s.ok).filter((v) => v === true).length === itemCount(P[k])) s.done = true;
+    if (s.hearts <= 0) {
+      s.done = true;
+      s.scored = correctCount(s);
+      s.free = true;
+      return;
+    }
+    if (Object.values(s.ok).filter((v) => v === true).length === itemCount(P[k])) s.done = true;
     if (P[k].engine === 'groups' && Object.keys(s.ok).length === P[k].cards.length) s.done = true;
   }
 
   /** Records a correct answer's mark: count after it (for the orb badge) or a free-play tag. */
   function hit(k, key) {
     const s = st.ps[k];
-    s.marks[key] = s.free ? { free: true } : { c: correctCount(s) };
+    s.marks[key] = s.free ? { free: true, good: true } : { c: correctCount(s) };
   }
 
   function miss(k, key) {
@@ -229,13 +232,6 @@
     save();
   }
 
-  function startFree(k) {
-    const s = st.ps[k];
-    s.scored = correctCount(s);
-    s.free = true;
-    save();
-  }
-
   function giveUp(k) {
     if (st.ps[k].free) {
       st.ps[k].freeEnd = true;
@@ -281,7 +277,7 @@
 
 {#snippet badge(m, k)}
   {#if m?.free}
-    <span class="badge free">не в зачёт</span>
+    <span class="badge free" class:ok={m.good} title="не в зачёт">{m.good ? '✓' : '✗'}</span>
   {:else if m?.lost}
     <span class="badge bad" title="потеряно сердец: {m.lost}">{'💔'.repeat(m.lost)}</span>
   {:else if m?.c}
@@ -448,11 +444,8 @@
       {#if s.done}
         <div class="result">
           <b>{orbsOf(k)} из 3 орбов.</b>
-          {#if s.free && !s.freeEnd}<span class="note">Играете на интерес: ответы не идут в зачёт.</span>{/if}
+          {#if s.free && !s.freeEnd}<span class="note">Сердца кончились, счёт записан. Можно доиграть на интерес — дальше не в зачёт.</span>{/if}
           {#if showAns(s) && p.note}<span class="note">{p.note}</span>{/if}
-          {#if canFree(k)}
-            <button class="chip small freebtn" onclick={() => startFree(k)}>Сердца кончились — доиграть на интерес</button>
-          {/if}
         </div>
       {/if}
       {#if s.free && !s.freeEnd}
@@ -475,7 +468,8 @@
   .orbsvg { display: block; flex: none; }
   .badge { margin-left: auto; display: inline-flex; align-items: center; gap: 3px; font-size: 13px; white-space: nowrap; flex: none; }
   .badge.good.won b { color: var(--c); font-family: var(--mono); }
-  .badge.free { color: var(--muted); font-family: var(--mono); font-size: 11px; }
+  .badge.free { color: var(--bad); font-weight: 800; font-size: 16px; }
+  .badge.free.ok { color: var(--good); }
   .badge.bad { font-size: 13px; letter-spacing: 1px; }
   .grow { flex: 1; }
   .tried { display: flex; flex-direction: column; gap: 4px; }
@@ -489,7 +483,6 @@
   .guess { display: flex; align-items: center; gap: 8px; color: var(--muted); font-size: 14px; }
   .guess s { text-decoration-color: var(--bad); }
   .dupmsg { color: var(--muted); }
-  .freebtn { align-self: flex-start; margin-top: 4px; }
   .ians.good { display: flex; align-items: center; gap: 8px; }
   .hearts { color: var(--c); letter-spacing: 2px; font-size: 16px; }
   .hearts .lost { opacity: 0.2; }
