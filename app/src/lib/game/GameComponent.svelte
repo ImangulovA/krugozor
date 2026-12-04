@@ -66,6 +66,12 @@
 
   const scoredOf = (s) => s.scored ?? correctCount(s);
   const orbsOf = (k) => orbsFor(scoredOf(st.ps[k]), itemCount(P[k]));
+  /** Correct answers still needed for the next orb in quiz k (0 once all 3 are earned). */
+  const toNextOrb = (k) => {
+    const c = scoredOf(st.ps[k]);
+    const next = thresholds(itemCount(P[k])).find((t) => t > c);
+    return next ? next - c : 0;
+  };
 
   /** Orb fill as [filled, parts] for each of the 3 orbs: the next orb shows halves/thirds/fifths of progress. */
   function orbParts(k) {
@@ -330,6 +336,10 @@
         </div>
         <div class="pmeta col">{@render orbRow(k, 22)}{@render hearts(k)}</div>
       </div>
+      {#if !s.done && !review && toNextOrb(k)}
+        {@const left = toNextOrb(k)}
+        <p class="tonext">До следующего орба: ещё {left} {left === 1 ? 'верный ответ' : left < 5 ? 'верных ответа' : 'верных ответов'}</p>
+      {/if}
 
       {#if p.engine === 'pairs'}
         {@const byTime = Object.keys(s.marks).filter((x) => x[0] === 'p').map((x) => +x.slice(1))}
@@ -560,4 +570,5 @@
   @keyframes shake { 25% { transform: translateX(-4px); } 75% { transform: translateX(4px); } }
   @keyframes pop { 50% { transform: scale(1.03); } }
   @media (max-width: 520px) { .cols { gap: 6px; } .chip { font-size: 14px; padding: 6px 8px; } }
+  .tonext { margin: 0 0 10px; font-size: 14px; color: var(--muted); }
 </style>
