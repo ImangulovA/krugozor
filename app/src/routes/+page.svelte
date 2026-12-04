@@ -108,6 +108,12 @@
     persist();
   }
 
+  // After the day is finished the game may still change its state (playing a puzzle "for fun"); score stays.
+  function handleReviewProgress(state) {
+    record.state = state;
+    persist();
+  }
+
   async function handleFinish(result) {
     const ms = timer.stop();
     record.finished = true;
@@ -287,7 +293,7 @@
       <p class="nextgame">Новая игра через {untilMidnight}</p>
     </div>
     <div class="card">
-      <GAME.component {puzzle} {dayIdx} saved={record.state} review={true} />
+      <GAME.component {puzzle} {dayIdx} saved={record.state} review={true} onprogress={handleReviewProgress} />
     </div>
   {/if}
 {/if}

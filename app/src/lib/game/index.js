@@ -21,10 +21,12 @@ export const GAME = {
   scoreOf: (result) => (result && typeof result.orbs === 'number' ? result.orbs : null),
 
   //   <url> #<day> -- 8/12 орбов[, время]
-  //   🟡🟡⚪ 🟡🟡🟡 🟡⚪⚪ 🟡🟡⚪
+  //   🟡🟡⚪ 🟢🟢🟢 🔵⚪⚪ 🟣🟣⚪
   shareLine(result, dayIdx, url) {
     const per = result?.per ?? [];
-    const row = per.map((n) => '🟡'.repeat(n) + '⚪'.repeat(3 - n)).join(' ');
+    // one colour per puzzle, as on screen: amber, green, blue, purple
+    const FULL = ['🟡', '🟢', '🔵', '🟣'];
+    const row = per.map((n, k) => FULL[k % 4].repeat(n) + '⚪'.repeat(3 - n)).join(' ');
     const verdict = (result?.orbs ?? 0) >= WIN_ORBS ? '🏆 ' : '';
     return `${url} #${dayIdx} -- ${verdict}${result?.orbs ?? 0}/12 орбов\n${row}`;
   }
