@@ -5,6 +5,7 @@
     HEARTS, WIN_ORBS, itemCount, orbsFor, thresholds, correctCount, freshState, matches, maskHint, norm
   } from './logic.js';
   import { base } from '$app/paths';
+  import { tick } from 'svelte';
 
   let { puzzle, dayIdx, saved = null, onstart, onprogress, onfinish, review = false } = $props();
 
@@ -173,6 +174,15 @@
     if (!review) onprogress?.($state.snapshot(st));
   }
 
+  // Switch quiz (or back to the list) and, if the player had scrolled down, bring the day bar back into view.
+  let rootEl;
+  async function go(k) {
+    open(k);
+    await tick();
+    const top = rootEl?.getBoundingClientRect().top ?? 0;
+    if (top < 0) window.scrollTo({ top: window.scrollY + top - 8 });
+  }
+
   // --- pairs ---------------------------------------------------------------
   function pick(k, side, i) {
     const s = st.ps[k];
@@ -299,7 +309,7 @@
   </span>
 {/snippet}
 
-<div class="kg">
+<div class="kg" bind:this={rootEl}>
   <div class="daybar">
     <div class="dayorbs">
       {#each P as _, k}{@render orbRow(k, 14)}{/each}
@@ -312,7 +322,7 @@
   {#if st.open === null}
     <div class="list">
       {#each P as p, k}
-        <button class="pcard" style="--c:{COLORS[k]}" onclick={() => open(k)}>
+        <button class="pcard" style="--c:{COLORS[k]}" onclick={() => go(k)}>
           <div class="ptop">
             <span class="ptitle">{p.title}</span>
             <span class="pmeta">{@render orbRow(k)}{@render hearts(k)}</span>
@@ -327,8 +337,14 @@
     {@const k = st.open}
     {@const p = P[k]}
     {@const s = st.ps[k]}
+    <nav class="tabs" aria-label="Викторины дня">
+      <button class="tab all" onclick={() => go(null)}>← Все</button>
+      {#each P as pj, j}
+        <button class="tab" class:on={j === k} style="--c:{COLORS[j]}" title={pj.title} aria-label={pj.title}
+          aria-current={j === k ? 'true' : undefined} onclick={() => go(j)}>{@render orbRow(j, 12)}</button>
+      {/each}
+    </nav>
     <div class="puzzle" style="--c:{COLORS[k]}">
-      <button class="back" onclick={() => open(null)}>← Все викторины</button>
       <div class="phead">
         <div>
           <h2>{p.title}</h2>
@@ -513,7 +529,20 @@
   .pfoot { display: flex; justify-content: space-between; font-size: 12px; color: var(--muted); font-family: var(--mono); }
 
   .puzzle { border-top: 6px solid var(--c); padding-top: 10px; display: flex; flex-direction: column; gap: 12px; }
-  .back { align-self: flex-start; background: none; border: none; color: var(--muted); font: inherit; cursor: pointer; padding: 0; }
+  /* quiz tabs: stay at the top of the screen while scrolling a long quiz */
+  .tabs {
+    position: sticky; top: 0; z-index: 5; display: flex; gap: 6px;
+    padding: 8px 0; margin-bottom: -6px; background: var(--surface);
+  }
+  .tab {
+    flex: 1; min-width: 0; min-height: 40px; display: flex; align-items: center; justify-content: center;
+    padding: 6px 4px; font: inherit; font-size: 14px; color: var(--ink); cursor: pointer;
+    background: var(--surface-2); border: var(--border); border-top: 5px solid var(--c);
+    box-shadow: 2px 2px 0 currentColor;
+  }
+  .tab.all { flex: none; padding: 6px 10px; border-top: var(--border); font-weight: 700; }
+  .tab.on { background: color-mix(in srgb, var(--c) 35%, var(--surface-2)); box-shadow: none; transform: translate(2px, 2px); }
+  @media (max-width: 360px) { .tab .orbs { gap: 2px; } .tab :global(.orbsvg) { width: 10px; height: 10px; } }
   .phead { display: flex; justify-content: space-between; gap: 12px; }
   .phead h2 { margin: 0 0 4px; font-size: 22px; }
   /* long one-word titles ("Достопримечательность по кусочку") must wrap, not push orbs off a phone screen */
