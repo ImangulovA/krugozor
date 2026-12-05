@@ -546,8 +546,11 @@ export const DAYS = [
       ]
      },
      {
-      "q": "«Картина маслом»",
-      "a": "Ликвидация"
+      "q": "«Вабба-лабба-дап-дап!»",
+      "a": "Рик и Морти",
+      "alt": [
+       "Rick and Morty"
+      ]
      },
      {
       "q": "«Вор должен сидеть в тюрьме!»",
@@ -635,7 +638,10 @@ export const DAYS = [
      },
      {
       "q": "Картинка 9",
-      "a": "королева Виктория",
+      "a": "Виктория",
+      "alt": [
+       "королева Виктория"
+      ],
       "img": "img/ruler-portrait/8.jpg",
       "credit": "Alexander Bassano, общественное достояние",
       "link": "https://commons.wikimedia.org/wiki/File:Queen_Victoria_by_Bassano.jpg"
@@ -742,7 +748,12 @@ export const DAYS = [
       "a": "Кипр",
       "img": "img/flag-detail/2.jpg",
       "credit": "Викисклад, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Cyprus.svg"
+      "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Cyprus.svg",
+      "zoom": [
+       2.2,
+       1.6,
+       1.2
+      ]
      },
      {
       "q": "Картинка 4",
@@ -763,7 +774,12 @@ export const DAYS = [
       ],
       "img": "img/flag-detail/4.jpg",
       "credit": "Flag design by Frederick Brownell, image by Wikimedia Commons users, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Flag_of_South_Africa.svg"
+      "link": "https://commons.wikimedia.org/wiki/File:Flag_of_South_Africa.svg",
+      "zoom": [
+       2,
+       1.5,
+       1.2
+      ]
      },
      {
       "q": "Картинка 6",

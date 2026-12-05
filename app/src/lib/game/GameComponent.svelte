@@ -39,7 +39,7 @@
   const showAns = (s) => s.done && !playable(s);
 
   // reveal: how much of the picture is visible. Level 0 = first look, each miss on the item opens it wider.
-  const ZOOM = [3.2, 2, 1.35];
+  const ZOOM = [3.2, 2, 1.35]; // an item may override with its own it.zoom
   const PIX = [10, 20, 40]; // pixel mode: picture width in blocks
   const lvl = (s, i) => (s.ok[i] || showAns(s) ? 3 : Math.min(s.tries[i] || 0, 2));
   const imgUrl = (src) => `${base}/${src}`;
@@ -437,7 +437,7 @@
                         class:contain={p.mode === 'full'}
                         style:transform-origin={focusOf(it)}
                         style:object-position={L === 3 ? '50% 50%' : focusOf(it)}
-                        style:transform={p.mode === 'full' || L === 3 ? 'none' : `scale(${ZOOM[L]})`} />
+                        style:transform={p.mode === 'full' || L === 3 ? 'none' : `scale(${(it.zoom || ZOOM)[L]})`} />
                     {/if}
                   </div>
                   {#if L === 3 && it.credit}

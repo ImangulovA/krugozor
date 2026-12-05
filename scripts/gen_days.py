@@ -51,6 +51,8 @@ def build(p, rng):
                 it.update(img=m["src"], credit=m.get("credit", ""), link=m.get("link", ""))
             if m.get("focus"):
                 it["focus"] = m["focus"]
+            if m.get("zoom"):
+                it["zoom"] = m["zoom"]  # свои 3 уровня масштаба вместо общих
             out["items"].append(it)
         out["images"] = p.get("images", "")
     else:

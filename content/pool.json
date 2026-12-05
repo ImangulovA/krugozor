@@ -1007,7 +1007,12 @@
     "src": "img/flag-detail/2.jpg",
     "credit": "Викисклад, общественное достояние",
     "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Cyprus.svg",
-    "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Cyprus.svg"
+    "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Cyprus.svg",
+    "zoom": [
+     2.2,
+     1.6,
+     1.2
+    ]
    },
    {
     "src": "img/flag-detail/3.jpg",
@@ -1019,7 +1024,12 @@
     "src": "img/flag-detail/4.jpg",
     "credit": "Flag design by Frederick Brownell, image by Wikimedia Commons users, общественное достояние",
     "link": "https://commons.wikimedia.org/wiki/File:Flag_of_South_Africa.svg",
-    "page": "https://commons.wikimedia.org/wiki/File:Flag_of_South_Africa.svg"
+    "page": "https://commons.wikimedia.org/wiki/File:Flag_of_South_Africa.svg",
+    "zoom": [
+     2,
+     1.5,
+     1.2
+    ]
    },
    {
     "src": "img/flag-detail/5.jpg",
@@ -1330,7 +1340,7 @@
    "Генрих VIII",
    "Иван Грозный",
    "Фридрих Великий|Фридрих II|Фридрих II Великий",
-   "королева Виктория",
+   "Виктория|королева Виктория",
    "Александр Македонский"
   ],
   "images": "Викисклад, живопись в общественном достоянии",
@@ -2383,8 +2393,8 @@
     "Футурама|Futurama"
    ],
    [
-    "«Картина маслом»",
-    "Ликвидация"
+    "«Вабба-лабба-дап-дап!»",
+    "Рик и Морти|Rick and Morty"
    ],
    [
     "«Вор должен сидеть в тюрьме!»",
@@ -2448,17 +2458,17 @@
    },
    {
     "item": [
-     "«Вабба-лабба-дап-дап!»",
-     "Рик и Морти|Rick and Morty"
+     "«Ланнистеры всегда платят свои долги»",
+     "Игра престолов|GoT"
     ],
     "why": "запас"
    },
    {
     "item": [
-     "«Ланнистеры всегда платят свои долги»",
-     "Игра престолов|GoT"
+     "«Картина маслом»",
+     "Ликвидация"
     ],
-    "why": "запас"
+    "why": "нужен западный сериал (пользователь, 05.12)"
    }
   ]
  },
