@@ -118,13 +118,25 @@
   nav {
     display: flex;
     align-items: center;
-    gap: 14px;
+    flex-wrap: wrap;
+    gap: 10px 14px;
   }
   nav a {
     color: var(--ink);
     text-decoration: none;
     font-weight: 600;
     font-size: 15px;
+    white-space: nowrap;
+  }
+  /* Phones: the full nav (hub, archive, results, stats, theme, sign-in) is ~410px wide;
+     tighten it so it fits one line at 375px and wraps cleanly below that. */
+  @media (max-width: 440px) {
+    nav {
+      gap: 8px 10px;
+    }
+    nav a {
+      font-size: 14px;
+    }
   }
   nav a:hover {
     text-decoration: underline;

@@ -516,6 +516,9 @@
   .back { align-self: flex-start; background: none; border: none; color: var(--muted); font: inherit; cursor: pointer; padding: 0; }
   .phead { display: flex; justify-content: space-between; gap: 12px; }
   .phead h2 { margin: 0 0 4px; font-size: 22px; }
+  /* long one-word titles ("Достопримечательность по кусочку") must wrap, not push orbs off a phone screen */
+  .phead > div:first-child { min-width: 0; }
+  .phead h2, .ptitle { overflow-wrap: break-word; hyphens: auto; }
 
   .chip {
     font: inherit; font-size: 15px; color: var(--ink); background: var(--surface-2); border: var(--border);
