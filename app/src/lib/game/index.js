@@ -29,6 +29,13 @@ export const GAME = {
   // Higher = better: orbs collected (0..12).
   scoreOf: (result) => (result && typeof result.orbs === 'number' ? result.orbs : null),
 
+  // Results table (platform/results.js; RANK 'krugozor-ru' in games-accounts: more orbs, then less time).
+  scoreLabel: 'Орбы',
+  // Orbs per quiz, e.g. «2·3·1·2».
+  resultCols: (result) => (Array.isArray(result?.per) ? { Викторины: result.per.join('·') } : null),
+  // Fewer than 6 orbs is a lost day, not a give-up: it still ranks by orbs.
+  outcomeOf: () => 'solved',
+
   //   <url> #<day> -- 8/12 орбов[, время]
   //   🟡🟡⚪ 🟢🟢🟢 🔵⚪⚪ 🟣🟣⚪
   shareLine(result, dayIdx, url) {
