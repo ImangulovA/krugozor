@@ -10,3 +10,6 @@ app/package
 # планы и тудулисты только локально / в Drive, не в публичном репо
 docs/plans/
 TODO.md
+
+# ручная оценка дней (REVIEW.md, marks.json), только локально
+review/
