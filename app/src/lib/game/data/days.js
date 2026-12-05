@@ -502,44 +502,66 @@ export const DAYS = [
     "prompt": "Назовите сериал по коронной фразе.",
     "items": [
      {
-      "q": "«Зима близко»",
-      "a": "Игра престолов"
+      "q": "«Совы не то, чем кажутся»",
+      "a": "Твин Пикс",
+      "alt": [
+       "Twin Peaks"
+      ]
      },
      {
-      "q": "«Назови моё имя»",
-      "a": "Во все тяжкие"
+      "q": "«Я не психопат, я высокоактивный социопат»",
+      "a": "Шерлок",
+      "alt": [
+       "Sherlock"
+      ]
      },
      {
-      "q": "«Базинга!»",
-      "a": "Теория большого взрыва"
-     },
-     {
-      "q": "«Как делишки?» (How you doin'?)",
-      "a": "Друзья"
+      "q": "«Таков путь»",
+      "a": "Мандалорец",
+      "alt": [
+       "The Mandalorian",
+       "Mandalorian"
+      ]
      },
      {
       "q": "«Д'оу!»",
       "a": "Симпсоны"
      },
      {
-      "q": "«Все врут»",
-      "a": "Доктор Хаус"
+      "q": "«Я — тот, кто стучит»",
+      "a": "Во все тяжкие",
+      "alt": [
+       "Breaking Bad"
+      ]
      },
      {
       "q": "«Легендарно!»",
       "a": "Как я встретил вашу маму"
      },
      {
-      "q": "«Вот что она сказала»",
-      "a": "Офис"
+      "q": "«Заткнись и возьми мои деньги!»",
+      "a": "Футурама",
+      "alt": [
+       "Futurama"
+      ]
      },
      {
-      "q": "«Истина где-то рядом»",
-      "a": "Секретные материалы"
+      "q": "«Картина маслом»",
+      "a": "Ликвидация"
+     },
+     {
+      "q": "«Вор должен сидеть в тюрьме!»",
+      "a": "Место встречи изменить нельзя",
+      "alt": [
+       "Место встречи"
+      ]
      },
      {
       "q": "«А вас, Штирлиц, я попрошу остаться»",
-      "a": "Семнадцать мгновений весны / 17 мгновений весны"
+      "a": "Семнадцать мгновений весны",
+      "alt": [
+       "17 мгновений весны"
+      ]
      }
     ]
    },
@@ -602,10 +624,14 @@ export const DAYS = [
      },
      {
       "q": "Картинка 8",
-      "a": "Николай II",
+      "a": "Фридрих Великий",
+      "alt": [
+       "Фридрих II",
+       "Фридрих II Великий"
+      ],
       "img": "img/ruler-portrait/7.jpg",
-      "credit": "автор неизвестен, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Nicholas_II,_Russian_Emperor_(cropped_2).jpg"
+      "credit": "Johann Georg Ziesenis, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Friedrich_der_Gro%C3%9Fe_-_Johann_Georg_Ziesenis_-_Google_Cultural_Institute_(cropped_2).jpg"
      },
      {
       "q": "Картинка 9",
@@ -706,10 +732,10 @@ export const DAYS = [
      },
      {
       "q": "Картинка 2",
-      "a": "Бутан",
+      "a": "Хорватия",
       "img": "img/flag-detail/1.jpg",
-      "credit": "Викисклад, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Bhutan.svg"
+      "credit": "Nightstallion, Elephantus, Neoneo13, Denelson83, Rainman, R-41, Minestrone, Lupo, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Croatia.svg"
      },
      {
       "q": "Картинка 3",
@@ -720,17 +746,24 @@ export const DAYS = [
      },
      {
       "q": "Картинка 4",
-      "a": "Мексика",
+      "a": "Северная Македония",
+      "alt": [
+       "Македония"
+      ],
       "img": "img/flag-detail/3.jpg",
-      "credit": "Викисклад, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Mexico.svg"
+      "credit": "User:SKopp, redrawn by User:Gabbe, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Flag_of_North_Macedonia.svg"
      },
      {
       "q": "Картинка 5",
-      "a": "Шри-Ланка",
+      "a": "ЮАР",
+      "alt": [
+       "Южная Африка",
+       "Южно-Африканская Республика"
+      ],
       "img": "img/flag-detail/4.jpg",
-      "credit": "Викисклад, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Sri_Lanka.svg"
+      "credit": "Flag design by Frederick Brownell, image by Wikimedia Commons users, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Flag_of_South_Africa.svg"
      },
      {
       "q": "Картинка 6",
@@ -762,10 +795,10 @@ export const DAYS = [
      },
      {
       "q": "Картинка 10",
-      "a": "Бразилия",
+      "a": "Эфиопия",
       "img": "img/flag-detail/9.jpg",
-      "credit": "Викисклад, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Brazil.svg"
+      "credit": "Drawn by User:SKopp, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Ethiopia.svg"
      }
     ],
     "images": "Викисклад, флаги в общественном достоянии"
@@ -781,28 +814,28 @@ export const DAYS = [
     "engine": "pairs",
     "prompt": "Сопоставьте музей с городом.",
     "left": [
-     "Прадо",
-     "Уффици",
      "Рейксмюсеум",
-     "Эрмитаж",
+     "Бельведер",
      "Метрополитен-музей",
-     "Музей Орсе",
+     "Галерея Боргезе",
      "Пергамский музей",
-     "Тейт Модерн",
+     "Музей Мунка",
      "Музей Гетти",
-     "Музеи Ватикана"
+     "Синий дом Фриды Кало",
+     "Кунсткамера",
+     "ГМИИ имени Пушкина"
     ],
     "right": [
-     "Мадрид",
-     "Флоренция",
      "Амстердам",
-     "Санкт-Петербург",
+     "Вена",
      "Нью-Йорк",
-     "Париж",
+     "Рим",
      "Берлин",
-     "Лондон",
+     "Осло",
      "Лос-Анджелес",
-     "Ватикан"
+     "Мехико",
+     "Санкт-Петербург",
+     "Москва"
     ],
     "lorder": [
      7,
@@ -888,24 +921,36 @@ export const DAYS = [
     "items": [
      {
       "q": "Картинка 1",
-      "a": "Nirvana — Nevermind",
+      "a": "Daft Punk — Random Access Memories",
+      "alt": [
+       "Random Access Memories",
+       "Daft Punk"
+      ],
       "img": "img/album-cover/0.jpg",
       "credit": "обложка альбома; Википедия, несвободный файл, уменьшенная копия для цитирования",
-      "link": "https://en.wikipedia.org/wiki/File:NirvanaNevermindalbumcover.jpg"
+      "link": "https://en.wikipedia.org/wiki/File:Daft_Punk_-_Random_Access_Memories.png"
      },
      {
       "q": "Картинка 2",
-      "a": "The Beatles — Abbey Road",
+      "a": "The Clash — London Calling",
+      "alt": [
+       "London Calling"
+      ],
       "img": "img/album-cover/1.jpg",
-      "credit": "обложка альбома; Википедия",
-      "link": "https://commons.wikimedia.org/wiki/File:The_Beatles_Abbey_Road_album_cover.jpg"
+      "credit": "обложка альбома; Википедия, несвободный файл, уменьшенная копия для цитирования",
+      "link": "https://en.wikipedia.org/wiki/File:TheClashLondonCallingalbumcover.jpg"
      },
      {
       "q": "Картинка 3",
-      "a": "Pink Floyd — The Dark Side of the Moon",
+      "a": "Bruce Springsteen — Born in the U.S.A.",
+      "alt": [
+       "Born in the U.S.A.",
+       "Born in the USA",
+       "Springsteen"
+      ],
       "img": "img/album-cover/2.jpg",
-      "credit": "обложка альбома; Википедия",
-      "link": "https://en.wikipedia.org/wiki/File:The_Dark_Side_of_the_Moon_cover.jpeg"
+      "credit": "обложка альбома; Википедия, несвободный файл, уменьшенная копия для цитирования",
+      "link": "https://en.wikipedia.org/wiki/File:BruceBorn1984.JPG"
      },
      {
       "q": "Картинка 4",
@@ -923,21 +968,25 @@ export const DAYS = [
      },
      {
       "q": "Картинка 6",
-      "a": "Joy Division — Unknown Pleasures",
+      "a": "Amy Winehouse — Back to Black",
+      "alt": [
+       "Back to Black",
+       "Эми Уайнхаус"
+      ],
       "img": "img/album-cover/5.jpg",
       "credit": "обложка альбома; Википедия, несвободный файл, уменьшенная копия для цитирования",
-      "link": "https://en.wikipedia.org/wiki/File:UnknownPleasuresVinyl.jpg"
+      "link": "https://en.wikipedia.org/wiki/File:Amy_Winehouse_-_Back_to_Black_(album).png"
      },
      {
       "q": "Картинка 7",
-      "a": "Кино — Группа крови",
+      "a": "Gorillaz — Demon Days",
+      "alt": [
+       "Demon Days",
+       "Gorillaz"
+      ],
       "img": "img/album-cover/6.jpg",
       "credit": "обложка альбома; Википедия, несвободный файл, уменьшенная копия для цитирования",
-      "link": "https://ru.wikipedia.org/wiki/%D0%A4%D0%B0%D0%B9%D0%BB:%D0%9A%D0%B8%D0%BD%D0%BE._1988._%D0%93%D1%80%D1%83%D0%BF%D0%BF%D0%B0_%D0%BA%D1%80%D0%BE%D0%B2%D0%B8.jpg",
-      "focus": [
-       0.55,
-       0.6
-      ]
+      "link": "https://en.wikipedia.org/wiki/File:Gorillaz_Demon_Days.PNG"
      },
      {
       "q": "Картинка 8",
@@ -962,11 +1011,7 @@ export const DAYS = [
       "a": "Земфира — Земфира",
       "img": "img/album-cover/9.jpg",
       "credit": "обложка альбома; Википедия, несвободный файл, уменьшенная копия для цитирования",
-      "link": "https://ru.wikipedia.org/wiki/%D0%A4%D0%B0%D0%B9%D0%BB:%D0%94%D0%B5%D0%B1%D1%8E%D1%82%D0%BD%D1%8B%D0%B9_%D0%B0%D0%BB%D1%8C%D0%B1%D0%BE%D0%BC_%D0%97%D0%B5%D0%BC%D1%84%D0%B8%D1%80%D1%8B.jpg",
-      "focus": [
-       0.5,
-       0.7
-      ]
+      "link": "https://ru.wikipedia.org/wiki/%D0%A4%D0%B0%D0%B9%D0%BB:%D0%94%D0%B5%D0%B1%D1%8E%D1%82%D0%BD%D1%8B%D0%B9_%D0%B0%D0%BB%D1%8C%D0%B1%D0%BE%D0%BC_%D0%97%D0%B5%D0%BC%D1%84%D0%B8%D1%80%D1%8B.jpg"
      }
     ],
     "images": "обложки, уменьшенные и обрезанные, с указанием источника"
@@ -979,27 +1024,27 @@ export const DAYS = [
     "prompt": "Сопоставьте сражение с годом.",
     "left": [
      "Гавгамелы",
+     "Марафон",
      "Гастингс",
-     "Ледовое побоище",
-     "Куликовская битва",
+     "Азенкур",
+     "Лепанто",
      "Полтава",
      "Чесма",
      "Трафальгар",
-     "Бородино",
-     "Ватерлоо",
-     "Сталинград"
+     "Геттисберг",
+     "Мидуэй"
     ],
     "right": [
      "331 до н. э.",
+     "490 до н. э.",
      "1066",
-     "1242",
-     "1380",
+     "1415",
+     "1571",
      "1709",
      "1770",
      "1805",
-     "1812",
-     "1815",
-     "1942–1943"
+     "1863",
+     "1942"
     ],
     "lorder": [
      3,
@@ -1037,28 +1082,28 @@ export const DAYS = [
     "engine": "pairs",
     "prompt": "Сопоставьте группу с городом, где она основана.",
     "left": [
-     "Аквариум",
+     "Rammstein",
+     "AC/DC",
+     "Arctic Monkeys",
+     "Scorpions",
+     "The Cranberries",
+     "Måneskin",
+     "Ramones",
      "Наутилус Помпилиус",
      "Мумий Тролль",
-     "Гражданская оборона",
-     "ДДТ",
-     "Би-2",
-     "Каста",
-     "Сектор Газа",
-     "Ляпис Трубецкой",
-     "Океан Ельзи"
+     "ДДТ"
     ],
     "right": [
-     "Ленинград",
+     "Берлин",
+     "Сидней",
+     "Шеффилд",
+     "Ганновер",
+     "Лимерик",
+     "Рим",
+     "Нью-Йорк",
      "Свердловск",
      "Владивосток",
-     "Омск",
-     "Уфа",
-     "Бобруйск",
-     "Ростов-на-Дону",
-     "Воронеж",
-     "Минск",
-     "Львов"
+     "Уфа"
     ],
     "lorder": [
      6,
@@ -1092,27 +1137,27 @@ export const DAYS = [
     "engine": "pairs",
     "prompt": "Сопоставьте персонажа с игровой серией.",
     "left": [
-     "Лара Крофт",
      "Мастер Чиф",
-     "Гордон Фримен",
-     "Геральт",
-     "Линк",
-     "Кратос",
+     "Агент 47",
+     "Нейтан Дрейк",
+     "Самус Аран",
      "Артур Морган",
-     "Меченый",
-     "Солид Снейк",
+     "Сэм Фишер",
+     "Клауд Страйф",
+     "Артём",
+     "Майор Нечаев",
      "Эцио Аудиторе"
     ],
     "right": [
-     "Tomb Raider",
      "Halo",
-     "Half-Life",
-     "Ведьмак",
-     "The Legend of Zelda",
-     "God of War",
+     "Hitman",
+     "Uncharted",
+     "Metroid",
      "Red Dead Redemption",
-     "S.T.A.L.K.E.R.",
-     "Metal Gear",
+     "Splinter Cell",
+     "Final Fantasy",
+     "Метро 2033",
+     "Atomic Heart",
      "Assassin's Creed"
     ],
     "lorder": [
@@ -1142,110 +1187,116 @@ export const DAYS = [
    },
    {
     "id": "element-symbol",
-    "title": "Элемент по символу",
+    "title": "Элемент по подсказке",
     "section": "Наука",
     "engine": "input",
-    "prompt": "Назовите элемент по химическому символу.",
+    "prompt": "Назовите химический элемент.",
     "items": [
      {
-      "q": "Hg",
-      "a": "ртуть"
+      "q": "Из него в основном сделаны олимпийские «золотые» медали",
+      "a": "серебро"
      },
      {
-      "q": "Sb",
-      "a": "сурьма"
+      "q": "Его нашли на Солнце раньше, чем на Земле",
+      "a": "гелий"
      },
      {
-      "q": "W",
-      "a": "вольфрам"
+      "q": "Назван в честь России",
+      "a": "рутений"
      },
      {
-      "q": "K",
-      "a": "калий"
+      "q": "Даёт салюту красный цвет",
+      "a": "стронций",
+      "alt": [
+       "литий"
+      ]
      },
      {
-      "q": "Sn",
-      "a": "олово"
+      "q": "Название по-гречески значит «зловоние»",
+      "a": "бром",
+      "alt": [
+       "осмий"
+      ]
      },
      {
-      "q": "Au",
-      "a": "золото"
-     },
-     {
-      "q": "Na",
-      "a": "натрий"
-     },
-     {
-      "q": "As",
-      "a": "мышьяк"
-     },
-     {
-      "q": "Si",
+      "q": "В его честь названа долина в Калифорнии",
       "a": "кремний"
      },
      {
-      "q": "Mn",
-      "a": "марганец"
+      "q": "Металл, который тает в ладони",
+      "a": "галлий"
+     },
+     {
+      "q": "Название по-гречески значит «ленивый»",
+      "a": "аргон"
+     },
+     {
+      "q": "Из него делали нить лампы накаливания",
+      "a": "вольфрам"
+     },
+     {
+      "q": "Назван в честь греческой богини Луны",
+      "a": "селен"
      }
     ]
    },
    {
     "id": "fish-or-not",
-    "title": "Рыба или нет?",
+    "title": "Переживёт Кальман?",
     "section": "Природа",
     "engine": "groups",
-    "prompt": "Кто из этих морских обитателей — рыба?",
+    "prompt": "Рекорд долголетия человека — 122 года (Жанна Кальман). Кто из животных может прожить дольше?",
     "labels": [
-     "Рыба",
-     "Не рыба"
+     "Дольше",
+     "Меньше"
     ],
     "cards": [
      {
-      "t": "латимерия",
+      "t": "озёрный осётр",
       "g": 0
      },
      {
-      "t": "акула",
+      "t": "сейшельская гигантская черепаха",
       "g": 0
      },
      {
-      "t": "морской конёк",
+      "t": "гренландская акула",
       "g": 0
      },
      {
-      "t": "медуза",
+      "t": "лошадь",
       "g": 1
      },
      {
-      "t": "морской чёрт",
+      "t": "алеутский морской окунь",
       "g": 0
      },
      {
-      "t": "угорь",
+      "t": "гренландский кит",
       "g": 0
      },
      {
-      "t": "скат",
+      "t": "исландская циприна (моллюск)",
       "g": 0
      },
      {
-      "t": "каракатица",
+      "t": "горилла",
       "g": 1
      },
      {
-      "t": "мечехвост",
+      "t": "кошка",
       "g": 1
      },
      {
-      "t": "кит",
+      "t": "африканский слон",
       "g": 1
      },
      {
-      "t": "морская звезда",
+      "t": "какаду",
       "g": 1
      },
      {
-      "t": "дельфин",
+      "t": "бегемот",
       "g": 1
      }
     ]

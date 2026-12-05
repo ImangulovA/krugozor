@@ -315,54 +315,105 @@
  },
  {
   "id": "element-symbol",
-  "title": "Элемент по символу",
+  "title": "Элемент по подсказке",
   "section": "Наука",
   "engine": "input",
   "visual": false,
   "era": "world",
   "difficulty": 2,
-  "prompt": "Назовите элемент по химическому символу.",
+  "prompt": "Назовите химический элемент.",
   "items": [
    [
-    "Hg",
-    "ртуть"
+    "Из него в основном сделаны олимпийские «золотые» медали",
+    "серебро"
    ],
    [
-    "Sb",
-    "сурьма"
+    "Его нашли на Солнце раньше, чем на Земле",
+    "гелий"
    ],
    [
-    "W",
-    "вольфрам"
+    "Назван в честь России",
+    "рутений"
    ],
    [
-    "K",
-    "калий"
+    "Даёт салюту красный цвет",
+    "стронций|литий"
    ],
    [
-    "Sn",
-    "олово"
+    "Название по-гречески значит «зловоние»",
+    "бром|осмий"
    ],
    [
-    "Au",
-    "золото"
-   ],
-   [
-    "Na",
-    "натрий"
-   ],
-   [
-    "As",
-    "мышьяк"
-   ],
-   [
-    "Si",
+    "В его честь названа долина в Калифорнии",
     "кремний"
    ],
    [
-    "Mn",
-    "марганец"
+    "Металл, который тает в ладони",
+    "галлий"
+   ],
+   [
+    "Название по-гречески значит «ленивый»",
+    "аргон"
+   ],
+   [
+    "Из него делали нить лампы накаливания",
+    "вольфрам"
+   ],
+   [
+    "Назван в честь греческой богини Луны",
+    "селен"
    ]
+  ],
+  "reserve": [
+   {
+    "item": {
+     "title": "Элемент по символу",
+     "prompt": "Назовите элемент по химическому символу.",
+     "items": [
+      [
+       "Hg",
+       "ртуть"
+      ],
+      [
+       "Sb",
+       "сурьма"
+      ],
+      [
+       "W",
+       "вольфрам"
+      ],
+      [
+       "K",
+       "калий"
+      ],
+      [
+       "Sn",
+       "олово"
+      ],
+      [
+       "Au",
+       "золото"
+      ],
+      [
+       "Na",
+       "натрий"
+      ],
+      [
+       "As",
+       "мышьяк"
+      ],
+      [
+       "Si",
+       "кремний"
+      ],
+      [
+       "Mn",
+       "марганец"
+      ]
+     ]
+    },
+    "why": "школьный формат, слишком просто"
+   }
   ]
  },
  {
@@ -423,31 +474,58 @@
  },
  {
   "id": "fish-or-not",
-  "title": "Рыба или нет?",
+  "title": "Переживёт Кальман?",
   "section": "Природа",
   "engine": "groups",
   "visual": false,
   "era": "world",
   "difficulty": 2,
-  "prompt": "Кто из этих морских обитателей — рыба?",
+  "prompt": "Рекорд долголетия человека — 122 года (Жанна Кальман). Кто из животных может прожить дольше?",
   "groups": {
-   "Рыба": [
-    "морской конёк",
-    "угорь",
-    "акула",
-    "скат",
-    "латимерия",
-    "морской чёрт"
+   "Дольше": [
+    "гренландская акула",
+    "гренландский кит",
+    "сейшельская гигантская черепаха",
+    "исландская циприна (моллюск)",
+    "озёрный осётр",
+    "алеутский морской окунь"
    ],
-   "Не рыба": [
-    "кит",
-    "морская звезда",
-    "медуза",
-    "каракатица",
-    "дельфин",
-    "мечехвост"
+   "Меньше": [
+    "африканский слон",
+    "какаду",
+    "лошадь",
+    "горилла",
+    "бегемот",
+    "кошка"
    ]
-  }
+  },
+  "reserve": [
+   {
+    "item": {
+     "title": "Рыба или нет?",
+     "prompt": "Кто из этих морских обитателей — рыба?",
+     "groups": {
+      "Рыба": [
+       "морской конёк",
+       "угорь",
+       "акула",
+       "скат",
+       "латимерия",
+       "морской чёрт"
+      ],
+      "Не рыба": [
+       "кит",
+       "морская звезда",
+       "медуза",
+       "каракатица",
+       "дельфин",
+       "мечехвост"
+      ]
+     }
+    },
+    "why": "школьный формат, слишком просто"
+   }
+  ]
  },
  {
   "id": "bird-reveal",
@@ -896,15 +974,15 @@
   "prompt": "Угадайте страну по фрагменту флага.",
   "answers": [
    "Мозамбик",
-   "Бутан",
+   "Хорватия",
    "Кипр",
-   "Мексика",
-   "Шри-Ланка",
+   "Северная Македония|Македония",
+   "ЮАР|Южная Африка|Южно-Африканская Республика",
    "Ливан",
    "Уганда",
    "Португалия",
    "Камбоджа",
-   "Бразилия"
+   "Эфиопия"
   ],
   "images": "Викисклад, флаги в общественном достоянии",
   "mode": "zoom",
@@ -921,9 +999,9 @@
    },
    {
     "src": "img/flag-detail/1.jpg",
-    "credit": "Викисклад, общественное достояние",
-    "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Bhutan.svg",
-    "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Bhutan.svg"
+    "credit": "Nightstallion, Elephantus, Neoneo13, Denelson83, Rainman, R-41, Minestrone, Lupo, общественное достояние",
+    "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Croatia.svg",
+    "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Croatia.svg"
    },
    {
     "src": "img/flag-detail/2.jpg",
@@ -933,15 +1011,15 @@
    },
    {
     "src": "img/flag-detail/3.jpg",
-    "credit": "Викисклад, общественное достояние",
-    "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Mexico.svg",
-    "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Mexico.svg"
+    "credit": "User:SKopp, redrawn by User:Gabbe, общественное достояние",
+    "link": "https://commons.wikimedia.org/wiki/File:Flag_of_North_Macedonia.svg",
+    "page": "https://commons.wikimedia.org/wiki/File:Flag_of_North_Macedonia.svg"
    },
    {
     "src": "img/flag-detail/4.jpg",
-    "credit": "Викисклад, общественное достояние",
-    "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Sri_Lanka.svg",
-    "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Sri_Lanka.svg"
+    "credit": "Flag design by Frederick Brownell, image by Wikimedia Commons users, общественное достояние",
+    "link": "https://commons.wikimedia.org/wiki/File:Flag_of_South_Africa.svg",
+    "page": "https://commons.wikimedia.org/wiki/File:Flag_of_South_Africa.svg"
    },
    {
     "src": "img/flag-detail/5.jpg",
@@ -969,9 +1047,27 @@
    },
    {
     "src": "img/flag-detail/9.jpg",
-    "credit": "Викисклад, общественное достояние",
-    "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Brazil.svg",
-    "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Brazil.svg"
+    "credit": "Drawn by User:SKopp, общественное достояние",
+    "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Ethiopia.svg",
+    "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Ethiopia.svg"
+   }
+  ],
+  "reserve": [
+   {
+    "item": "Бутан",
+    "why": "слишком просто (+)"
+   },
+   {
+    "item": "Мексика",
+    "why": "слишком просто (+)"
+   },
+   {
+    "item": "Шри-Ланка",
+    "why": "слишком просто (+)"
+   },
+   {
+    "item": "Бразилия",
+    "why": "слишком просто (+)"
    }
   ]
  },
@@ -1233,7 +1329,7 @@
    "Людовик XIV",
    "Генрих VIII",
    "Иван Грозный",
-   "Николай II",
+   "Фридрих Великий|Фридрих II|Фридрих II Великий",
    "королева Виктория",
    "Александр Македонский"
   ],
@@ -1284,9 +1380,9 @@
    },
    {
     "src": "img/ruler-portrait/7.jpg",
-    "credit": "автор неизвестен, общественное достояние",
-    "link": "https://commons.wikimedia.org/wiki/File:Nicholas_II,_Russian_Emperor_(cropped_2).jpg",
-    "page": "https://en.wikipedia.org/wiki/Nicholas_II"
+    "credit": "Johann Georg Ziesenis, общественное достояние",
+    "link": "https://commons.wikimedia.org/wiki/File:Friedrich_der_Gro%C3%9Fe_-_Johann_Georg_Ziesenis_-_Google_Cultural_Institute_(cropped_2).jpg",
+    "page": "https://en.wikipedia.org/wiki/Frederick_the_Great"
    },
    {
     "src": "img/ruler-portrait/8.jpg",
@@ -1300,6 +1396,40 @@
     "link": "https://commons.wikimedia.org/wiki/File:Alexander_Mosaic_detail_of_Alexander_the_Great_(3x4_cropped).jpg",
     "page": "https://en.wikipedia.org/wiki/Alexander_the_Great"
    }
+  ],
+  "reserve": [
+   {
+    "item": "Николай II",
+    "why": "русских больше трёх"
+   },
+   {
+    "item": "Карл Великий",
+    "why": "запас: иностранцы разных эпох"
+   },
+   {
+    "item": "Карл I (Англия)",
+    "why": "запас: иностранцы разных эпох"
+   },
+   {
+    "item": "Мария Терезия",
+    "why": "запас: иностранцы разных эпох"
+   },
+   {
+    "item": "Сулейман Великолепный",
+    "why": "запас: иностранцы разных эпох"
+   },
+   {
+    "item": "Филипп II (Испания)",
+    "why": "запас: иностранцы разных эпох"
+   },
+   {
+    "item": "Рамзес II",
+    "why": "запас: иностранцы разных эпох"
+   },
+   {
+    "item": "Цинь Шихуанди",
+    "why": "запас: иностранцы разных эпох"
+   }
   ]
  },
  {
@@ -1308,7 +1438,7 @@
   "section": "История",
   "engine": "pairs",
   "visual": false,
-  "era": "mixed",
+  "era": "world",
   "difficulty": 3,
   "prompt": "Сопоставьте сражение с годом.",
   "items": [
@@ -1317,16 +1447,20 @@
     "331 до н. э."
    ],
    [
+    "Марафон",
+    "490 до н. э."
+   ],
+   [
     "Гастингс",
     "1066"
    ],
    [
-    "Ледовое побоище",
-    "1242"
+    "Азенкур",
+    "1415"
    ],
    [
-    "Куликовская битва",
-    "1380"
+    "Лепанто",
+    "1571"
    ],
    [
     "Полтава",
@@ -1341,17 +1475,50 @@
     "1805"
    ],
    [
-    "Бородино",
-    "1812"
+    "Геттисберг",
+    "1863"
    ],
    [
-    "Ватерлоо",
-    "1815"
-   ],
-   [
-    "Сталинград",
-    "1942–1943"
+    "Мидуэй",
+    "1942"
    ]
+  ],
+  "reserve": [
+   {
+    "item": [
+     "Ледовое побоище",
+     "1242"
+    ],
+    "why": "слишком просто (+) / русский мир"
+   },
+   {
+    "item": [
+     "Куликовская битва",
+     "1380"
+    ],
+    "why": "слишком просто (+) / русский мир"
+   },
+   {
+    "item": [
+     "Бородино",
+     "1812"
+    ],
+    "why": "слишком просто (+) / русский мир"
+   },
+   {
+    "item": [
+     "Ватерлоо",
+     "1815"
+    ],
+    "why": "слишком просто (+) / русский мир"
+   },
+   {
+    "item": [
+     "Сталинград",
+     "1942–1943"
+    ],
+    "why": "слишком просто (+) / русский мир"
+   }
   ]
  },
  {
@@ -2184,51 +2351,116 @@
   "engine": "input",
   "visual": false,
   "era": "world",
-  "difficulty": 1,
+  "difficulty": 2,
   "prompt": "Назовите сериал по коронной фразе.",
   "items": [
    [
-    "«Зима близко»",
-    "Игра престолов"
+    "«Совы не то, чем кажутся»",
+    "Твин Пикс|Twin Peaks"
    ],
    [
-    "«Назови моё имя»",
-    "Во все тяжкие"
+    "«Я не психопат, я высокоактивный социопат»",
+    "Шерлок|Sherlock"
    ],
    [
-    "«Базинга!»",
-    "Теория большого взрыва"
-   ],
-   [
-    "«Как делишки?» (How you doin'?)",
-    "Друзья"
+    "«Таков путь»",
+    "Мандалорец|The Mandalorian|Mandalorian"
    ],
    [
     "«Д'оу!»",
     "Симпсоны"
    ],
    [
-    "«Все врут»",
-    "Доктор Хаус"
+    "«Я — тот, кто стучит»",
+    "Во все тяжкие|Breaking Bad"
    ],
    [
     "«Легендарно!»",
     "Как я встретил вашу маму"
    ],
    [
-    "«Вот что она сказала»",
-    "Офис"
+    "«Заткнись и возьми мои деньги!»",
+    "Футурама|Futurama"
    ],
    [
-    "«Истина где-то рядом»",
-    "Секретные материалы"
+    "«Картина маслом»",
+    "Ликвидация"
+   ],
+   [
+    "«Вор должен сидеть в тюрьме!»",
+    "Место встречи изменить нельзя|Место встречи"
    ],
    [
     "«А вас, Штирлиц, я попрошу остаться»",
-    "Семнадцать мгновений весны / 17 мгновений весны"
+    "Семнадцать мгновений весны|17 мгновений весны"
    ]
   ],
-  "accept": "принимать оригинальные названия и общепринятые сокращения (ТББВ, GoT)"
+  "accept": "принимать оригинальные названия и общепринятые сокращения (ТББВ, GoT)",
+  "reserve": [
+   {
+    "item": [
+     "«Зима близко»",
+     "Игра престолов"
+    ],
+    "why": "слишком просто (+)"
+   },
+   {
+    "item": [
+     "«Назови моё имя»",
+     "Во все тяжкие"
+    ],
+    "why": "слишком просто (+)"
+   },
+   {
+    "item": [
+     "«Базинга!»",
+     "Теория большого взрыва"
+    ],
+    "why": "слишком просто (+)"
+   },
+   {
+    "item": [
+     "«Все врут»",
+     "Доктор Хаус"
+    ],
+    "why": "слишком просто (+)"
+   },
+   {
+    "item": [
+     "«Истина где-то рядом»",
+     "Секретные материалы"
+    ],
+    "why": "слишком просто (+)"
+   },
+   {
+    "item": [
+     "«Как делишки?» (How you doin'?)",
+     "Друзья"
+    ],
+    "why": "слишком сложно (-): перевод фразы не узнаётся"
+   },
+   {
+    "item": [
+     "«Вот что она сказала»",
+     "Офис"
+    ],
+    "why": "слишком сложно (-): перевод фразы не узнаётся"
+   },
+   {
+    "item": [
+     "«Вабба-лабба-дап-дап!»",
+     "Рик и Морти|Rick and Morty"
+    ],
+    "why": "запас"
+   },
+   {
+    "item": [
+     "«Ланнистеры всегда платят свои долги»",
+     "Игра престолов|GoT"
+    ],
+    "why": "запас"
+   }
+  ]
  },
  {
   "id": "fictional-brands",
@@ -2293,47 +2525,98 @@
   "prompt": "Сопоставьте персонажа с игровой серией.",
   "items": [
    [
-    "Лара Крофт",
-    "Tomb Raider"
-   ],
-   [
     "Мастер Чиф",
     "Halo"
    ],
    [
-    "Гордон Фримен",
-    "Half-Life"
+    "Агент 47",
+    "Hitman"
    ],
    [
-    "Геральт",
-    "Ведьмак"
+    "Нейтан Дрейк",
+    "Uncharted"
    ],
    [
-    "Линк",
-    "The Legend of Zelda"
-   ],
-   [
-    "Кратос",
-    "God of War"
+    "Самус Аран",
+    "Metroid"
    ],
    [
     "Артур Морган",
     "Red Dead Redemption"
    ],
    [
-    "Меченый",
-    "S.T.A.L.K.E.R."
+    "Сэм Фишер",
+    "Splinter Cell"
    ],
    [
-    "Солид Снейк",
-    "Metal Gear"
+    "Клауд Страйф",
+    "Final Fantasy"
+   ],
+   [
+    "Артём",
+    "Метро 2033"
+   ],
+   [
+    "Майор Нечаев",
+    "Atomic Heart"
    ],
    [
     "Эцио Аудиторе",
     "Assassin's Creed"
    ]
   ],
-  "images": "портреты персонажей, уменьшенные, с указанием источника"
+  "images": "портреты персонажей, уменьшенные, с указанием источника",
+  "reserve": [
+   {
+    "item": [
+     "Лара Крофт",
+     "Tomb Raider"
+    ],
+    "why": "слишком просто (+)"
+   },
+   {
+    "item": [
+     "Гордон Фримен",
+     "Half-Life"
+    ],
+    "why": "слишком просто (+)"
+   },
+   {
+    "item": [
+     "Геральт",
+     "Ведьмак"
+    ],
+    "why": "слишком просто (+)"
+   },
+   {
+    "item": [
+     "Линк",
+     "The Legend of Zelda"
+    ],
+    "why": "слишком просто (+)"
+   },
+   {
+    "item": [
+     "Кратос",
+     "God of War"
+    ],
+    "why": "слишком просто (+)"
+   },
+   {
+    "item": [
+     "Меченый",
+     "S.T.A.L.K.E.R."
+    ],
+    "why": "слишком просто (+)"
+   },
+   {
+    "item": [
+     "Солид Снейк",
+     "Metal Gear"
+    ],
+    "why": "слишком просто (+)"
+   }
+  ]
  },
  {
   "id": "pokemon-or-pill",
@@ -2450,13 +2733,37 @@
   "section": "Музыка",
   "engine": "pairs",
   "visual": false,
-  "era": "ru",
+  "era": "mixed",
   "difficulty": 2,
   "prompt": "Сопоставьте группу с городом, где она основана.",
   "items": [
    [
-    "Аквариум",
-    "Ленинград"
+    "Rammstein",
+    "Берлин"
+   ],
+   [
+    "AC/DC",
+    "Сидней"
+   ],
+   [
+    "Arctic Monkeys",
+    "Шеффилд"
+   ],
+   [
+    "Scorpions",
+    "Ганновер"
+   ],
+   [
+    "The Cranberries",
+    "Лимерик"
+   ],
+   [
+    "Måneskin",
+    "Рим"
+   ],
+   [
+    "Ramones",
+    "Нью-Йорк"
    ],
    [
     "Наутилус Помпилиус",
@@ -2467,33 +2774,81 @@
     "Владивосток"
    ],
    [
-    "Гражданская оборона",
-    "Омск"
-   ],
-   [
     "ДДТ",
     "Уфа"
-   ],
-   [
-    "Би-2",
-    "Бобруйск"
-   ],
-   [
-    "Каста",
-    "Ростов-на-Дону"
-   ],
-   [
-    "Сектор Газа",
-    "Воронеж"
-   ],
-   [
-    "Ляпис Трубецкой",
-    "Минск"
-   ],
-   [
-    "Океан Ельзи",
-    "Львов"
    ]
+  ],
+  "reserve": [
+   {
+    "item": [
+     "Аквариум",
+     "Ленинград"
+    ],
+    "why": "меньше русского мира"
+   },
+   {
+    "item": [
+     "Гражданская оборона",
+     "Омск"
+    ],
+    "why": "меньше русского мира"
+   },
+   {
+    "item": [
+     "Би-2",
+     "Бобруйск"
+    ],
+    "why": "меньше русского мира"
+   },
+   {
+    "item": [
+     "Каста",
+     "Ростов-на-Дону"
+    ],
+    "why": "меньше русского мира"
+   },
+   {
+    "item": [
+     "Сектор Газа",
+     "Воронеж"
+    ],
+    "why": "меньше русского мира"
+   },
+   {
+    "item": [
+     "Ляпис Трубецкой",
+     "Минск"
+    ],
+    "why": "меньше русского мира"
+   },
+   {
+    "item": [
+     "Океан Ельзи",
+     "Львов"
+    ],
+    "why": "меньше русского мира"
+   },
+   {
+    "item": [
+     "Kraftwerk",
+     "Дюссельдорф"
+    ],
+    "why": "запас"
+   },
+   {
+    "item": [
+     "Oasis",
+     "Манчестер"
+    ],
+    "why": "запас"
+   },
+   {
+    "item": [
+     "Metallica",
+     "Лос-Анджелес"
+    ],
+    "why": "запас"
+   }
   ]
  },
  {
@@ -2558,13 +2913,13 @@
   "difficulty": 2,
   "prompt": "Угадайте альбом по фрагменту обложки.",
   "answers": [
-   "Nirvana — Nevermind",
-   "The Beatles — Abbey Road",
-   "Pink Floyd — The Dark Side of the Moon",
+   "Daft Punk — Random Access Memories|Random Access Memories|Daft Punk",
+   "The Clash — London Calling|London Calling",
+   "Bruce Springsteen — Born in the U.S.A.|Born in the U.S.A.|Born in the USA|Springsteen",
    "Michael Jackson — Thriller",
    "The Velvet Underground & Nico",
-   "Joy Division — Unknown Pleasures",
-   "Кино — Группа крови",
+   "Amy Winehouse — Back to Black|Back to Black|Эми Уайнхаус",
+   "Gorillaz — Demon Days|Demon Days|Gorillaz",
    "Radiohead — OK Computer",
    "Prince — Purple Rain",
    "Земфира — Земфира"
@@ -2575,20 +2930,20 @@
    {
     "src": "img/album-cover/0.jpg",
     "credit": "обложка альбома; Википедия, несвободный файл, уменьшенная копия для цитирования",
-    "link": "https://en.wikipedia.org/wiki/File:NirvanaNevermindalbumcover.jpg",
-    "page": "https://en.wikipedia.org/wiki/Nevermind"
+    "link": "https://en.wikipedia.org/wiki/File:Daft_Punk_-_Random_Access_Memories.png",
+    "page": "https://en.wikipedia.org/wiki/Random_Access_Memories"
    },
    {
     "src": "img/album-cover/1.jpg",
-    "credit": "обложка альбома; Википедия",
-    "link": "https://commons.wikimedia.org/wiki/File:The_Beatles_Abbey_Road_album_cover.jpg",
-    "page": "https://en.wikipedia.org/wiki/Abbey_Road"
+    "credit": "обложка альбома; Википедия, несвободный файл, уменьшенная копия для цитирования",
+    "link": "https://en.wikipedia.org/wiki/File:TheClashLondonCallingalbumcover.jpg",
+    "page": "https://en.wikipedia.org/wiki/London_Calling"
    },
    {
     "src": "img/album-cover/2.jpg",
-    "credit": "обложка альбома; Википедия",
-    "link": "https://en.wikipedia.org/wiki/File:The_Dark_Side_of_the_Moon_cover.jpeg",
-    "page": "https://en.wikipedia.org/wiki/The_Dark_Side_of_the_Moon"
+    "credit": "обложка альбома; Википедия, несвободный файл, уменьшенная копия для цитирования",
+    "link": "https://en.wikipedia.org/wiki/File:BruceBorn1984.JPG",
+    "page": "https://en.wikipedia.org/wiki/Born_in_the_U.S.A."
    },
    {
     "src": "img/album-cover/3.jpg",
@@ -2605,18 +2960,14 @@
    {
     "src": "img/album-cover/5.jpg",
     "credit": "обложка альбома; Википедия, несвободный файл, уменьшенная копия для цитирования",
-    "link": "https://en.wikipedia.org/wiki/File:UnknownPleasuresVinyl.jpg",
-    "page": "https://en.wikipedia.org/wiki/Unknown_Pleasures"
+    "link": "https://en.wikipedia.org/wiki/File:Amy_Winehouse_-_Back_to_Black_(album).png",
+    "page": "https://en.wikipedia.org/wiki/Back_to_Black"
    },
    {
     "src": "img/album-cover/6.jpg",
     "credit": "обложка альбома; Википедия, несвободный файл, уменьшенная копия для цитирования",
-    "link": "https://ru.wikipedia.org/wiki/%D0%A4%D0%B0%D0%B9%D0%BB:%D0%9A%D0%B8%D0%BD%D0%BE._1988._%D0%93%D1%80%D1%83%D0%BF%D0%BF%D0%B0_%D0%BA%D1%80%D0%BE%D0%B2%D0%B8.jpg",
-    "page": "https://ru.wikipedia.org/wiki/Группа_крови_(альбом)",
-    "focus": [
-     0.55,
-     0.6
-    ]
+    "link": "https://en.wikipedia.org/wiki/File:Gorillaz_Demon_Days.PNG",
+    "page": "https://en.wikipedia.org/wiki/Demon_Days"
    },
    {
     "src": "img/album-cover/7.jpg",
@@ -2638,11 +2989,33 @@
     "src": "img/album-cover/9.jpg",
     "credit": "обложка альбома; Википедия, несвободный файл, уменьшенная копия для цитирования",
     "link": "https://ru.wikipedia.org/wiki/%D0%A4%D0%B0%D0%B9%D0%BB:%D0%94%D0%B5%D0%B1%D1%8E%D1%82%D0%BD%D1%8B%D0%B9_%D0%B0%D0%BB%D1%8C%D0%B1%D0%BE%D0%BC_%D0%97%D0%B5%D0%BC%D1%84%D0%B8%D1%80%D1%8B.jpg",
-    "page": "https://ru.wikipedia.org/wiki/Земфира_(альбом)",
-    "focus": [
-     0.5,
-     0.7
-    ]
+    "page": "https://ru.wikipedia.org/wiki/Земфира_(альбом)"
+   }
+  ],
+  "reserve": [
+   {
+    "item": "Nirvana — Nevermind",
+    "why": "слишком просто (+)"
+   },
+   {
+    "item": "The Beatles — Abbey Road",
+    "why": "слишком просто (+)"
+   },
+   {
+    "item": "Pink Floyd — The Dark Side of the Moon",
+    "why": "слишком просто (+)"
+   },
+   {
+    "item": "Joy Division — Unknown Pleasures",
+    "why": "слишком просто (+)"
+   },
+   {
+    "item": "Кино — Группа крови",
+    "why": "слишком сложно (-)"
+   },
+   {
+    "item": "Pink Floyd — Wish You Were Here|Wish You Were Here",
+    "why": "запас"
    }
   ]
  },
@@ -3084,49 +3457,121 @@
   "engine": "pairs",
   "visual": false,
   "era": "world",
-  "difficulty": 1,
+  "difficulty": 2,
   "prompt": "Сопоставьте музей с городом.",
   "items": [
-   [
-    "Прадо",
-    "Мадрид"
-   ],
-   [
-    "Уффици",
-    "Флоренция"
-   ],
    [
     "Рейксмюсеум",
     "Амстердам"
    ],
    [
-    "Эрмитаж",
-    "Санкт-Петербург"
+    "Бельведер",
+    "Вена"
    ],
    [
     "Метрополитен-музей",
     "Нью-Йорк"
    ],
    [
-    "Музей Орсе",
-    "Париж"
+    "Галерея Боргезе",
+    "Рим"
    ],
    [
     "Пергамский музей",
     "Берлин"
    ],
    [
-    "Тейт Модерн",
-    "Лондон"
+    "Музей Мунка",
+    "Осло"
    ],
    [
     "Музей Гетти",
     "Лос-Анджелес"
    ],
    [
-    "Музеи Ватикана",
-    "Ватикан"
+    "Синий дом Фриды Кало",
+    "Мехико"
+   ],
+   [
+    "Кунсткамера",
+    "Санкт-Петербург"
+   ],
+   [
+    "ГМИИ имени Пушкина",
+    "Москва"
    ]
+  ],
+  "reserve": [
+   {
+    "item": [
+     "Прадо",
+     "Мадрид"
+    ],
+    "why": "слишком просто (+)"
+   },
+   {
+    "item": [
+     "Уффици",
+     "Флоренция"
+    ],
+    "why": "слишком просто (+)"
+   },
+   {
+    "item": [
+     "Эрмитаж",
+     "Санкт-Петербург"
+    ],
+    "why": "слишком просто (+)"
+   },
+   {
+    "item": [
+     "Музей Орсе",
+     "Париж"
+    ],
+    "why": "слишком просто (+)"
+   },
+   {
+    "item": [
+     "Тейт Модерн",
+     "Лондон"
+    ],
+    "why": "слишком просто (+)"
+   },
+   {
+    "item": [
+     "Музеи Ватикана",
+     "Ватикан"
+    ],
+    "why": "ответ в названии"
+   },
+   {
+    "item": [
+     "Цвингер",
+     "Дрезден"
+    ],
+    "why": "запас"
+   },
+   {
+    "item": [
+     "Альбертина",
+     "Вена"
+    ],
+    "why": "запас"
+   },
+   {
+    "item": [
+     "Каподимонте",
+     "Неаполь"
+    ],
+    "why": "запас"
+   },
+   {
+    "item": [
+     "Пинакотека Брера",
+     "Милан"
+    ],
+    "why": "запас"
+   }
   ]
  },
  {
