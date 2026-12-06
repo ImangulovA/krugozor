@@ -53,6 +53,8 @@ def build(p, rng):
                 it["focus"] = m["focus"]
             if m.get("zoom"):
                 it["zoom"] = m["zoom"]  # свои 3 уровня масштаба вместо общих
+            if m.get("crops"):
+                it["crops"] = m["crops"]  # готовые кадры <n>_z0..2.jpg (scripts/make_zoom_crops.py)
             out["items"].append(it)
         out["images"] = p.get("images", "")
     else:

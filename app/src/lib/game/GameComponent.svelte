@@ -39,7 +39,7 @@
   const showAns = (s) => s.done && !playable(s);
 
   // reveal: how much of the picture is visible. Level 0 = first look, each miss on the item opens it wider.
-  const ZOOM = [3.2, 2, 1.35]; // an item may override with its own it.zoom
+  const ZOOM = [2.4, 1.7, 1.25]; // fallback CSS zoom for items without pre-cut frames (it.crops); it.zoom overrides
   const PIX = [10, 20, 40]; // pixel mode: picture width in blocks
   const lvl = (s, i) => (s.ok[i] || showAns(s) ? 3 : Math.min(s.tries[i] || 0, 2));
   const imgUrl = (src) => `${base}/${src}`;
@@ -433,11 +433,17 @@
                     {#if p.mode === 'pixel'}
                       <canvas use:pixelate={{ src: imgUrl(it.img), blocks: L === 3 ? 0 : PIX[L] }} aria-label="картинка {i + 1}"></canvas>
                     {:else}
+                      {#if it.crops && p.mode !== 'full'}
+                      <!-- pre-cut frames from the full-res original: sharp at any zoom -->
+                      <img src={imgUrl(L === 3 ? it.img : it.img.replace(/\.jpg$/, `_z${L}.jpg`))} alt="картинка {i + 1}"
+                        loading="lazy" draggable="false" style:object-position={L === 3 ? '50% 50%' : focusOf(it)} />
+                    {:else}
                       <img src={imgUrl(it.img)} alt="картинка {i + 1}" loading="lazy" draggable="false"
                         class:contain={p.mode === 'full'}
                         style:transform-origin={focusOf(it)}
                         style:object-position={L === 3 ? '50% 50%' : focusOf(it)}
                         style:transform={p.mode === 'full' || L === 3 ? 'none' : `scale(${(it.zoom || ZOOM)[L]})`} />
+                    {/if}
                     {/if}
                   </div>
                   {#if L === 3 && it.credit}
