@@ -28,11 +28,41 @@ export function freshState() {
   return { hearts: HEARTS, ok: {}, tries: {}, done: false, gaveUp: false };
 }
 
+const ROMAN = /^m{0,3}(cm|cd|d?c{0,3})(xc|xl|l?x{0,3})(ix|iv|v?i{0,3})$/;
+const ROMAN_VAL = { i: 1, v: 5, x: 10, l: 50, c: 100, d: 500, m: 1000 };
+const ORD_STEMS = ['перв', 'втор', 'трет', 'четверт', 'пят', 'шест', 'седьм', 'восьм', 'девят', 'десят',
+  'одиннадцат', 'двенадцат', 'тринадцат', 'четырнадцат', 'пятнадцат', 'шестнадцат', 'семнадцат',
+  'восемнадцат', 'девятнадцат', 'двадцат'];
+const ORD = new RegExp(`^(${ORD_STEMS.join('|')})(ый|ий|ой|ая|ое|ые|ого|ому|ым|ом|ую|ых|ыми|ья|ье|ьи|ьего|ьему|ьим|ьем|ьей|ью|ьих|ьими)$`);
+
+function romanToInt(t) {
+  let n = 0;
+  for (let i = 0; i < t.length; i++) {
+    const v = ROMAN_VAL[t[i]], next = ROMAN_VAL[t[i + 1]] || 0;
+    n += v < next ? -v : v;
+  }
+  return n;
+}
+
+/** "Первый", "I" and "1" after a name are the same thing: turn the word into digits. */
+function numeral(t) {
+  const w = t.replace(/і/g, 'i'); // Ukrainian/Belarusian І typed instead of Latin I
+  if (ROMAN.test(w)) return String(romanToInt(w));
+  const m = t.match(ORD);
+  if (m) return String(ORD_STEMS.indexOf(m[1]) + 1);
+  return t;
+}
+
 export function norm(s) {
   return String(s)
     .toLowerCase()
     .replace(/ё/g, 'е')
-    .replace(/[«»"“”'’.,!?:;()\-–—\s]/g, '');
+    .replace(/[«»"“”'’.,!?:;()\-–—]/g, ' ')
+    .split(/\s+/)
+    .filter(Boolean)
+    // only after the first word: "Пётр I", but not "Первый канал" or "I, Robot"
+    .map((t, i) => (i > 0 ? numeral(t) : t))
+    .join('');
 }
 
 /** Every accepted spelling: the whole answer and each side of "→", "—", "/" or a parenthesis. */
@@ -55,8 +85,10 @@ function lev(a, b) {
 export function matches(guess, answer) {
   const g = norm(guess);
   if (!g) return false;
+  const digits = (x) => (x.match(/\d+/g) || []).join(',');
   return variants(answer).some((v) => {
     if (v === g) return true;
+    if (digits(v) !== digits(g)) return false; // a typo never turns "Пётр I" into "Пётр II"
     const tol = v.length >= 9 ? 2 : v.length >= 5 ? 1 : 0;
     return tol > 0 && lev(g, v) <= tol;
   });
