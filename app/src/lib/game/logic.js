@@ -60,8 +60,7 @@ export function norm(s) {
     .replace(/[«»"“”'’.,!?:;()\-–—]/g, ' ')
     .split(/\s+/)
     .filter(Boolean)
-    // only after the first word: "Пётр I", but not "Первый канал" or "I, Robot"
-    .map((t, i) => (i > 0 ? numeral(t) : t))
+    .map(numeral)
     .join('');
 }
 
