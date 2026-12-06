@@ -581,49 +581,84 @@ export const DAYS = [
       "a": "Пётр I",
       "img": "img/ruler-portrait/0.jpg",
       "credit": "Attributed to Jean-Marc Nattier, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Inconnu_d%27apr%C3%A8s_J.-M._Nattier,_Portrait_de_Pierre_Ier_(mus%C3%A9e_de_l%E2%80%99Ermitage).jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Inconnu_d%27apr%C3%A8s_J.-M._Nattier,_Portrait_de_Pierre_Ier_(mus%C3%A9e_de_l%E2%80%99Ermitage).jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 2",
       "a": "Елизавета I",
       "img": "img/ruler-portrait/1.jpg",
       "credit": "Unidentified painter, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Darnley_stage_3.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Darnley_stage_3.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 3",
       "a": "Екатерина II",
       "img": "img/ruler-portrait/2.jpg",
       "credit": "After Alexander Roslin, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Catherine_II_after_Roslin,_Rokotov_(1780s,_Kunsthistorisches_Museum).jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Catherine_II_after_Roslin,_Rokotov_(1780s,_Kunsthistorisches_Museum).jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 4",
       "a": "Наполеон",
       "img": "img/ruler-portrait/3.jpg",
       "credit": "Jacques-Louis David, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 5",
       "a": "Людовик XIV",
       "img": "img/ruler-portrait/4.jpg",
       "credit": "Hyacinthe Rigaud, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Louis_XIV_of_France.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Louis_XIV_of_France.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 6",
       "a": "Генрих VIII",
       "img": "img/ruler-portrait/5.jpg",
       "credit": "Workshop of Hans Holbein the Younger, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:After_Hans_Holbein_the_Younger_-_Portrait_of_Henry_VIII_-_Google_Art_Project.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:After_Hans_Holbein_the_Younger_-_Portrait_of_Henry_VIII_-_Google_Art_Project.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 7",
       "a": "Иван Грозный",
       "img": "img/ruler-portrait/6.jpg",
       "credit": "автор неизвестен, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Ivan_grozny_frame.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Ivan_grozny_frame.jpg",
+      "crops": [
+       1.67,
+       1.67,
+       1.25
+      ]
      },
      {
       "q": "Картинка 8",
@@ -634,7 +669,12 @@ export const DAYS = [
       ],
       "img": "img/ruler-portrait/7.jpg",
       "credit": "Johann Georg Ziesenis, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Friedrich_der_Gro%C3%9Fe_-_Johann_Georg_Ziesenis_-_Google_Cultural_Institute_(cropped_2).jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Friedrich_der_Gro%C3%9Fe_-_Johann_Georg_Ziesenis_-_Google_Cultural_Institute_(cropped_2).jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 9",
@@ -644,14 +684,24 @@ export const DAYS = [
       ],
       "img": "img/ruler-portrait/8.jpg",
       "credit": "Alexander Bassano, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Queen_Victoria_by_Bassano.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Queen_Victoria_by_Bassano.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 10",
       "a": "Александр Македонский",
       "img": "img/ruler-portrait/9.jpg",
       "credit": "автор неизвестен, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Alexander_Mosaic_detail_of_Alexander_the_Great_(3x4_cropped).jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Alexander_Mosaic_detail_of_Alexander_the_Great_(3x4_cropped).jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      }
     ],
     "images": "Викисклад, живопись в общественном достоянии"
@@ -734,6 +784,11 @@ export const DAYS = [
       "focus": [
        0.12,
        0.5
+      ],
+      "crops": [
+       2.4,
+       1.7,
+       1.25
       ]
      },
      {
@@ -741,7 +796,12 @@ export const DAYS = [
       "a": "Хорватия",
       "img": "img/flag-detail/1.jpg",
       "credit": "Nightstallion, Elephantus, Neoneo13, Denelson83, Rainman, R-41, Minestrone, Lupo, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Croatia.svg"
+      "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Croatia.svg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 3",
@@ -750,6 +810,11 @@ export const DAYS = [
       "credit": "Викисклад, общественное достояние",
       "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Cyprus.svg",
       "zoom": [
+       2.2,
+       1.6,
+       1.2
+      ],
+      "crops": [
        2.2,
        1.6,
        1.2
@@ -763,7 +828,12 @@ export const DAYS = [
       ],
       "img": "img/flag-detail/3.jpg",
       "credit": "User:SKopp, redrawn by User:Gabbe, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Flag_of_North_Macedonia.svg"
+      "link": "https://commons.wikimedia.org/wiki/File:Flag_of_North_Macedonia.svg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 5",
@@ -779,6 +849,11 @@ export const DAYS = [
        2,
        1.5,
        1.2
+      ],
+      "crops": [
+       2,
+       1.5,
+       1.2
       ]
      },
      {
@@ -786,35 +861,60 @@ export const DAYS = [
       "a": "Ливан",
       "img": "img/flag-detail/5.jpg",
       "credit": "Викисклад, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Lebanon.svg"
+      "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Lebanon.svg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 7",
       "a": "Уганда",
       "img": "img/flag-detail/6.jpg",
       "credit": "Викисклад, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Uganda.svg"
+      "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Uganda.svg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 8",
       "a": "Португалия",
       "img": "img/flag-detail/7.jpg",
       "credit": "Викисклад, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Portugal.svg"
+      "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Portugal.svg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 9",
       "a": "Камбоджа",
       "img": "img/flag-detail/8.jpg",
       "credit": "Викисклад, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Cambodia.svg"
+      "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Cambodia.svg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 10",
       "a": "Эфиопия",
       "img": "img/flag-detail/9.jpg",
       "credit": "Drawn by User:SKopp, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Ethiopia.svg"
+      "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Ethiopia.svg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      }
     ],
     "images": "Викисклад, флаги в общественном достоянии"
@@ -944,7 +1044,12 @@ export const DAYS = [
       ],
       "img": "img/album-cover/0.jpg",
       "credit": "обложка альбома; Википедия, несвободный файл, уменьшенная копия для цитирования",
-      "link": "https://en.wikipedia.org/wiki/File:Daft_Punk_-_Random_Access_Memories.png"
+      "link": "https://en.wikipedia.org/wiki/File:Daft_Punk_-_Random_Access_Memories.png",
+      "crops": [
+       1.16,
+       1.16,
+       1.16
+      ]
      },
      {
       "q": "Картинка 2",
@@ -954,7 +1059,12 @@ export const DAYS = [
       ],
       "img": "img/album-cover/1.jpg",
       "credit": "обложка альбома; Википедия, несвободный файл, уменьшенная копия для цитирования",
-      "link": "https://en.wikipedia.org/wiki/File:TheClashLondonCallingalbumcover.jpg"
+      "link": "https://en.wikipedia.org/wiki/File:TheClashLondonCallingalbumcover.jpg",
+      "crops": [
+       1.06,
+       1.06,
+       1.06
+      ]
      },
      {
       "q": "Картинка 3",
@@ -966,21 +1076,36 @@ export const DAYS = [
       ],
       "img": "img/album-cover/2.jpg",
       "credit": "обложка альбома; Википедия, несвободный файл, уменьшенная копия для цитирования",
-      "link": "https://en.wikipedia.org/wiki/File:BruceBorn1984.JPG"
+      "link": "https://en.wikipedia.org/wiki/File:BruceBorn1984.JPG",
+      "crops": [
+       1.36,
+       1.36,
+       1.25
+      ]
      },
      {
       "q": "Картинка 4",
       "a": "Michael Jackson — Thriller",
       "img": "img/album-cover/3.jpg",
       "credit": "обложка альбома; Википедия, несвободный файл, уменьшенная копия для цитирования",
-      "link": "https://en.wikipedia.org/wiki/File:Michael_Jackson_-_Thriller.png"
+      "link": "https://en.wikipedia.org/wiki/File:Michael_Jackson_-_Thriller.png",
+      "crops": [
+       1.0,
+       1.0,
+       1.0
+      ]
      },
      {
       "q": "Картинка 5",
       "a": "The Velvet Underground & Nico",
       "img": "img/album-cover/4.jpg",
       "credit": "обложка альбома; Википедия, несвободный файл, уменьшенная копия для цитирования",
-      "link": "https://en.wikipedia.org/wiki/File:Velvet_Underground_and_Nico.jpg"
+      "link": "https://en.wikipedia.org/wiki/File:Velvet_Underground_and_Nico.jpg",
+      "crops": [
+       1.36,
+       1.36,
+       1.25
+      ]
      },
      {
       "q": "Картинка 6",
@@ -991,7 +1116,12 @@ export const DAYS = [
       ],
       "img": "img/album-cover/5.jpg",
       "credit": "обложка альбома; Википедия, несвободный файл, уменьшенная копия для цитирования",
-      "link": "https://en.wikipedia.org/wiki/File:Amy_Winehouse_-_Back_to_Black_(album).png"
+      "link": "https://en.wikipedia.org/wiki/File:Amy_Winehouse_-_Back_to_Black_(album).png",
+      "crops": [
+       1.0,
+       1.0,
+       1.0
+      ]
      },
      {
       "q": "Картинка 7",
@@ -1002,7 +1132,12 @@ export const DAYS = [
       ],
       "img": "img/album-cover/6.jpg",
       "credit": "обложка альбома; Википедия, несвободный файл, уменьшенная копия для цитирования",
-      "link": "https://en.wikipedia.org/wiki/File:Gorillaz_Demon_Days.PNG"
+      "link": "https://en.wikipedia.org/wiki/File:Gorillaz_Demon_Days.PNG",
+      "crops": [
+       1.25,
+       1.25,
+       1.25
+      ]
      },
      {
       "q": "Картинка 8",
@@ -1013,6 +1148,11 @@ export const DAYS = [
       "focus": [
        0.5,
        0.8
+      ],
+      "crops": [
+       1.44,
+       1.44,
+       1.25
       ]
      },
      {
@@ -1020,14 +1160,24 @@ export const DAYS = [
       "a": "Prince — Purple Rain",
       "img": "img/album-cover/8.jpg",
       "credit": "обложка альбома; Википедия, несвободный файл, уменьшенная копия для цитирования",
-      "link": "https://en.wikipedia.org/wiki/File:Princepurplerain.jpg"
+      "link": "https://en.wikipedia.org/wiki/File:Princepurplerain.jpg",
+      "crops": [
+       1.23,
+       1.23,
+       1.23
+      ]
      },
      {
       "q": "Картинка 10",
       "a": "Земфира — Земфира",
       "img": "img/album-cover/9.jpg",
       "credit": "обложка альбома; Википедия, несвободный файл, уменьшенная копия для цитирования",
-      "link": "https://ru.wikipedia.org/wiki/%D0%A4%D0%B0%D0%B9%D0%BB:%D0%94%D0%B5%D0%B1%D1%8E%D1%82%D0%BD%D1%8B%D0%B9_%D0%B0%D0%BB%D1%8C%D0%B1%D0%BE%D0%BC_%D0%97%D0%B5%D0%BC%D1%84%D0%B8%D1%80%D1%8B.jpg"
+      "link": "https://ru.wikipedia.org/wiki/%D0%A4%D0%B0%D0%B9%D0%BB:%D0%94%D0%B5%D0%B1%D1%8E%D1%82%D0%BD%D1%8B%D0%B9_%D0%B0%D0%BB%D1%8C%D0%B1%D0%BE%D0%BC_%D0%97%D0%B5%D0%BC%D1%84%D0%B8%D1%80%D1%8B.jpg",
+      "crops": [
+       2.22,
+       1.7,
+       1.25
+      ]
      }
     ],
     "images": "обложки, уменьшенные и обрезанные, с указанием источника"
@@ -1330,24 +1480,24 @@ export const DAYS = [
     "left": [
      "Будапешт",
      "Багдад",
-     "Каир",
+     "Бордо",
      "Лиссабон",
      "Варшава",
      "Прага",
      "Флоренция",
-     "Лондон",
+     "Севилья",
      "Новосибирск",
      "Хабаровск"
     ],
     "right": [
      "Дунай",
      "Тигр",
-     "Нил",
+     "Гаронна",
      "Тежу",
      "Висла",
      "Влтава",
      "Арно",
-     "Темза",
+     "Гвадалквивир",
      "Обь",
      "Амур"
     ],
@@ -1383,7 +1533,7 @@ export const DAYS = [
     "engine": "pairs",
     "prompt": "Сопоставьте злодея с фильмом.",
     "left": [
-     "Ганнибал Лектер",
+     "Энни Уилкс",
      "Ганс Грубер",
      "Антон Чигур",
      "Норман Бейтс",
@@ -1392,10 +1542,10 @@ export const DAYS = [
      "Джек Торранс",
      "агент Смит",
      "Ганс Ланда",
-     "Джокер (Хит Леджер)"
+     "Билл Мясник"
     ],
     "right": [
-     "Молчание ягнят",
+     "Мизери",
      "Крепкий орешек",
      "Старикам тут не место",
      "Психо",
@@ -1404,7 +1554,7 @@ export const DAYS = [
      "Сияние",
      "Матрица",
      "Бесславные ублюдки",
-     "Тёмный рыцарь"
+     "Банды Нью-Йорка"
     ],
     "lorder": [
      7,
@@ -1496,11 +1646,11 @@ export const DAYS = [
       "g": 1
      },
      {
-      "t": "Ледовое побоище",
+      "t": "взятие Константинополя крестоносцами",
       "g": 1
      },
      {
-      "t": "битва на Калке",
+      "t": "Саладин отвоёвывает Иерусалим",
       "g": 1
      },
      {
@@ -1552,8 +1702,8 @@ export const DAYS = [
     "engine": "pairs",
     "prompt": "Сопоставьте песню с фильмом.",
     "left": [
-     "My Heart Will Go On",
-     "Skyfall",
+     "Stayin' Alive",
+     "(I've Had) The Time of My Life",
      "Let It Go",
      "Eye of the Tiger",
      "I Will Always Love You",
@@ -1564,8 +1714,8 @@ export const DAYS = [
      "«Мне нравится, что вы больны не мной»"
     ],
     "right": [
-     "Титаник",
-     "007: Координаты «Скайфолл»",
+     "Лихорадка субботнего вечера",
+     "Грязные танцы",
      "Холодное сердце",
      "Рокки 3",
      "Телохранитель",
@@ -1611,72 +1761,133 @@ export const DAYS = [
      {
       "q": "Картинка 1",
       "a": "сфинкс",
+      "alt": [
+       "канадский сфинкс"
+      ],
       "img": "img/cat-breeds/0.jpg",
       "credit": "Dmitry Makeev, CC BY-SA 4.0",
-      "link": "https://commons.wikimedia.org/wiki/File:Sphynx_-_cat._img_031.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Sphynx_-_cat._img_031.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 2",
       "a": "мейн-кун",
       "img": "img/cat-breeds/1.jpg",
       "credit": "CC BY-SA 4.0",
-      "link": "https://commons.wikimedia.org/wiki/File:M%C3%A2le_Black_Silver_Blotched_Tabby.jpeg"
+      "link": "https://commons.wikimedia.org/wiki/File:M%C3%A2le_Black_Silver_Blotched_Tabby.jpeg",
+      "crops": [
+       1.67,
+       1.67,
+       1.25
+      ]
      },
      {
       "q": "Картинка 3",
       "a": "британская короткошёрстная",
+      "alt": [
+       "британская",
+       "британец"
+      ],
       "img": "img/cat-breeds/2.jpg",
       "credit": "BritishEmpire, CC BY-SA 3.0",
-      "link": "https://commons.wikimedia.org/wiki/File:Mystica_from_British_Empire_Cattery.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Mystica_from_British_Empire_Cattery.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 4",
       "a": "сиамская",
       "img": "img/cat-breeds/3.jpg",
       "credit": "Meekahoo, CC BY-SA 3.0",
-      "link": "https://commons.wikimedia.org/wiki/File:Siamese_cat_Vaillante.JPG"
+      "link": "https://commons.wikimedia.org/wiki/File:Siamese_cat_Vaillante.JPG",
+      "crops": [
+       1.67,
+       1.67,
+       1.25
+      ]
      },
      {
       "q": "Картинка 5",
       "a": "персидская",
       "img": "img/cat-breeds/4.jpg",
       "credit": "Lajoma (финская Википедия), CC BY-SA 3.0",
-      "link": "https://commons.wikimedia.org/wiki/File:Persialainen.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Persialainen.jpg",
+      "crops": [
+       1.62,
+       1.62,
+       1.25
+      ]
      },
      {
       "q": "Картинка 6",
       "a": "шотландская вислоухая",
+      "alt": [
+       "вислоухая",
+       "скоттиш-фолд"
+      ],
       "img": "img/cat-breeds/5.jpg",
       "credit": "Heikki Siltala, CC BY 3.0",
-      "link": "https://commons.wikimedia.org/wiki/File:Scottish_Fold_-_CFF_cat_show_Heinola_2008-05-03_IMG_7882.JPG"
+      "link": "https://commons.wikimedia.org/wiki/File:Scottish_Fold_-_CFF_cat_show_Heinola_2008-05-03_IMG_7882.JPG",
+      "crops": [
+       1.67,
+       1.67,
+       1.25
+      ]
      },
      {
       "q": "Картинка 7",
       "a": "бенгальская",
       "img": "img/cat-breeds/6.jpg",
       "credit": "User:Lightburst, CC BY-SA 4.0",
-      "link": "https://commons.wikimedia.org/wiki/File:Paintedcats_Red_Star_standing.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Paintedcats_Red_Star_standing.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 8",
       "a": "абиссинская",
       "img": "img/cat-breeds/7.jpg",
       "credit": "Karin Langner-Bahmann, CC BY-SA 3.0",
-      "link": "https://commons.wikimedia.org/wiki/File:Gustav_chocolate.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Gustav_chocolate.jpg",
+      "crops": [
+       2.22,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 9",
       "a": "русская голубая",
       "img": "img/cat-breeds/8.jpg",
       "credit": "Anna Utekhina http://kidsphoto.ru/, CC BY-SA 3.0",
-      "link": "https://commons.wikimedia.org/wiki/File:Russian_blue_kitten_(cropped).jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Russian_blue_kitten_(cropped).jpg",
+      "crops": [
+       1.67,
+       1.67,
+       1.25
+      ]
      },
      {
       "q": "Картинка 10",
       "a": "сибирская",
       "img": "img/cat-breeds/9.jpg",
       "credit": "Floofymarshmallow, CC BY-SA 4.0",
-      "link": "https://commons.wikimedia.org/wiki/File:Samiha%27s_Siberian_cat_Moon_Pie.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Samiha%27s_Siberian_cat_Moon_Pie.jpg",
+      "crops": [
+       2.1,
+       1.7,
+       1.25
+      ]
      }
     ],
     "images": "Викисклад"
@@ -1809,8 +2020,8 @@ export const DAYS = [
     "prompt": "Сопоставьте трёх героев с сериалом.",
     "left": [
      "Уолтер, Джесси, Сол",
-     "Росс, Рэйчел, Чендлер",
-     "Тирион, Серсея, Джейме",
+     "Кендалл, Шивон, Роман",
+     "Тед, Робин, Барни",
      "Шелдон, Леонард, Пенни",
      "Дон, Пегги, Роджер",
      "Тони, Кармела, Поли",
@@ -1821,8 +2032,8 @@ export const DAYS = [
     ],
     "right": [
      "Во все тяжкие",
-     "Друзья",
-     "Игра престолов",
+     "Наследники",
+     "Как я встретил вашу маму",
      "Теория большого взрыва",
      "Безумцы",
      "Клан Сопрано",
@@ -1930,9 +2141,9 @@ export const DAYS = [
      "Исаакиевский собор",
      "Пирамида Лувра",
      "Музей Гуггенхайма в Бильбао",
-     "Шуховская башня",
+     "Купол Флорентийского собора",
      "Зимний дворец",
-     "Храм Христа Спасителя",
+     "Собор Святого Павла в Лондоне",
      "Музей Гуггенхайма в Нью-Йорке"
     ],
     "right": [
@@ -1942,9 +2153,9 @@ export const DAYS = [
      "Огюст Монферран",
      "Бэй Юймин",
      "Фрэнк Гери",
-     "Владимир Шухов",
+     "Филиппо Брунеллески",
      "Франческо Растрелли",
-     "Константин Тон",
+     "Кристофер Рен",
      "Фрэнк Ллойд Райт"
     ],
     "lorder": [
@@ -2017,7 +2228,11 @@ export const DAYS = [
      },
      {
       "q": "Эсватини + Мозамбик",
-      "a": "ЮАР"
+      "a": "ЮАР",
+      "alt": [
+       "Южная Африка",
+       "Южно-Африканская Республика"
+      ]
      }
     ]
    }
@@ -2036,87 +2251,171 @@ export const DAYS = [
      {
       "q": "Картинка 1",
       "a": "Дмитрий Менделеев",
+      "alt": [
+       "Менделеев"
+      ],
       "img": "img/scientist-portrait/0.jpg",
       "credit": "автор неизвестен, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Dmitri_Mendeleev.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Dmitri_Mendeleev.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 2",
       "a": "Мария Склодовская-Кюри",
+      "alt": [
+       "Мария Кюри",
+       "Склодовская-Кюри",
+       "Склодовская",
+       "Кюри"
+      ],
       "img": "img/scientist-portrait/1.jpg",
       "credit": "Henri Manuel, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Marie_Curie_c._1920s.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Marie_Curie_c._1920s.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 3",
       "a": "Альберт Эйнштейн",
+      "alt": [
+       "Эйнштейн"
+      ],
       "img": "img/scientist-portrait/2.jpg",
       "credit": "Oren Jack Turner, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Albert_Einstein_Head_cleaned.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Albert_Einstein_Head_cleaned.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 4",
       "a": "Никола Тесла",
+      "alt": [
+       "Тесла"
+      ],
       "img": "img/scientist-portrait/3.jpg",
       "credit": "Napoleon Sarony, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Tesla_circa_1890.jpeg"
+      "link": "https://commons.wikimedia.org/wiki/File:Tesla_circa_1890.jpeg",
+      "crops": [
+       2.09,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 5",
       "a": "Чарльз Дарвин",
+      "alt": [
+       "Дарвин"
+      ],
       "img": "img/scientist-portrait/4.jpg",
       "credit": "Henry Maull, общественное достояние",
       "link": "https://commons.wikimedia.org/wiki/File:Charles_Darwin_seated_crop.jpg",
       "focus": [
        0.5,
        0.1
+      ],
+      "crops": [
+       2.4,
+       1.7,
+       1.25
       ]
      },
      {
       "q": "Картинка 6",
       "a": "Исаак Ньютон",
+      "alt": [
+       "Ньютон"
+      ],
       "img": "img/scientist-portrait/5.jpg",
       "credit": "Godfrey Kneller, общественное достояние",
       "link": "https://commons.wikimedia.org/wiki/File:Portrait_of_Sir_Isaac_Newton,_1689_(brightened).jpg",
       "focus": [
        0.5,
        0.25
+      ],
+      "crops": [
+       2.4,
+       1.7,
+       1.25
       ]
      },
      {
       "q": "Картинка 7",
       "a": "Галилео Галилей",
+      "alt": [
+       "Галилей",
+       "Галилео"
+      ],
       "img": "img/scientist-portrait/6.jpg",
       "credit": "Justus Sustermans, общественное достояние",
       "link": "https://commons.wikimedia.org/wiki/File:Galileo_Galilei_(1564-1642)_RMG_BHC2700.tiff",
       "focus": [
        0.5,
        0.2
+      ],
+      "crops": [
+       2.4,
+       1.7,
+       1.25
       ]
      },
      {
       "q": "Картинка 8",
       "a": "Нильс Бор",
+      "alt": [
+       "Бор"
+      ],
       "img": "img/scientist-portrait/7.jpg",
       "credit": "AB Lagrelius & Westphal, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Niels_Bohr.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Niels_Bohr.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 9",
       "a": "Иван Павлов",
+      "alt": [
+       "Павлов"
+      ],
       "img": "img/scientist-portrait/8.jpg",
       "credit": "автор неизвестен, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Ivan_Pavlov_NLM3.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Ivan_Pavlov_NLM3.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 10",
       "a": "Ада Лавлейс",
+      "alt": [
+       "Лавлейс"
+      ],
       "img": "img/scientist-portrait/9.jpg",
       "credit": "Antoine Claudet, общественное достояние",
       "link": "https://commons.wikimedia.org/wiki/File:Ada_Lovelace_daguerreotype_by_Antoine_Claudet_1843_-_cropped.png",
       "focus": [
        0.5,
        0.3
+      ],
+      "crops": [
+       2.13,
+       1.7,
+       1.25
       ]
      }
     ],
@@ -2197,7 +2496,7 @@ export const DAYS = [
      "Боно",
      "Бруно Марс",
      "Тимати",
-     "Шура",
+     "Элис Купер",
      "Дима Билан",
      "Монеточка"
     ],
@@ -2209,7 +2508,7 @@ export const DAYS = [
      "Пол Хьюсон",
      "Питер Эрнандес",
      "Тимур Юнусов",
-     "Александр Медведев",
+     "Винсент Фурнье",
      "Виктор Белан",
      "Елизавета Гырдымова"
     ],
@@ -2536,61 +2835,62 @@ export const DAYS = [
   "puzzles": [
    {
     "id": "how-many-legs",
-    "title": "Шесть или восемь?",
+    "title": "Старше динозавров?",
     "section": "Природа",
     "engine": "groups",
-    "prompt": "У кого из этих членистоногих шесть ног, а у кого восемь?",
+    "prompt": "Первые динозавры появились около 230 млн лет назад. Кто появился раньше?",
+    "note": "Подвохи: акулы старше деревьев; птицы -- потомки динозавров, поэтому моложе первых из них.",
     "labels": [
-     "Шесть ног",
-     "Восемь ног"
+     "Раньше динозавров",
+     "Позже динозавров"
     ],
     "cards": [
      {
-      "t": "богомол",
+      "t": "мечехвосты",
       "g": 0
      },
      {
-      "t": "таракан",
+      "t": "папоротники",
       "g": 0
      },
      {
-      "t": "муравей",
+      "t": "акулы",
       "g": 0
      },
      {
-      "t": "клещ",
+      "t": "пчёлы",
       "g": 1
      },
      {
-      "t": "блоха",
+      "t": "деревья",
       "g": 0
      },
      {
-      "t": "паук",
+      "t": "муравьи",
       "g": 1
      },
      {
-      "t": "лжескорпион",
+      "t": "злаки",
       "g": 1
      },
      {
-      "t": "клоп",
+      "t": "скорпионы",
       "g": 0
      },
      {
-      "t": "скорпион",
+      "t": "змеи",
       "g": 1
      },
      {
-      "t": "стрекоза",
+      "t": "многоножки",
       "g": 0
      },
      {
-      "t": "сенокосец",
+      "t": "птицы",
       "g": 1
      },
      {
-      "t": "сольпуга",
+      "t": "цветковые растения",
       "g": 1
      }
     ]
@@ -2663,17 +2963,30 @@ export const DAYS = [
       "a": "Унесённые призраками",
       "img": "img/film-still/0.jpg",
       "credit": "постер фильма; Википедия, несвободный файл, уменьшенная копия для цитирования",
-      "link": "https://en.wikipedia.org/wiki/File:Spirited_Away_Japanese_poster.png"
+      "link": "https://en.wikipedia.org/wiki/File:Spirited_Away_Japanese_poster.png",
+      "crops": [
+       1.2,
+       1.2,
+       1.2
+      ]
      },
      {
       "q": "Картинка 2",
       "a": "Иван Васильевич меняет профессию",
+      "alt": [
+       "Иван Васильевич"
+      ],
       "img": "img/film-still/1.jpg",
       "credit": "постер фильма; Википедия, несвободный файл, уменьшенная копия для цитирования",
       "link": "https://ru.wikipedia.org/wiki/%D0%A4%D0%B0%D0%B9%D0%BB:%D0%98%D0%B2%D0%B0%D0%BD_%D0%92%D0%B0%D1%81%D0%B8%D0%BB%D1%8C%D0%B5%D0%B2%D0%B8%D1%87_%D0%BC%D0%B5%D0%BD%D1%8F%D0%B5%D1%82_%D0%BF%D1%80%D0%BE%D1%84%D0%B5%D1%81%D1%81%D0%B8%D1%8E_(%D0%BF%D0%BE%D1%81%D1%82%D0%B5%D1%80).jpg",
       "focus": [
        0.6,
        0.3
+      ],
+      "crops": [
+       2.4,
+       1.7,
+       1.25
       ]
      },
      {
@@ -2685,6 +2998,11 @@ export const DAYS = [
       "focus": [
        0.5,
        0.5
+      ],
+      "crops": [
+       1.0,
+       1.0,
+       1.0
       ]
      },
      {
@@ -2692,14 +3010,24 @@ export const DAYS = [
       "a": "Титаник",
       "img": "img/film-still/3.jpg",
       "credit": "постер фильма; Википедия, несвободный файл, уменьшенная копия для цитирования",
-      "link": "https://en.wikipedia.org/wiki/File:Titanic_(1997_film)_poster.png"
+      "link": "https://en.wikipedia.org/wiki/File:Titanic_(1997_film)_poster.png",
+      "crops": [
+       1.18,
+       1.18,
+       1.18
+      ]
      },
      {
       "q": "Картинка 5",
       "a": "Матрица",
       "img": "img/film-still/4.jpg",
       "credit": "постер фильма; Википедия, несвободный файл, уменьшенная копия для цитирования",
-      "link": "https://en.wikipedia.org/wiki/File:The_Matrix.png"
+      "link": "https://en.wikipedia.org/wiki/File:The_Matrix.png",
+      "crops": [
+       1.18,
+       1.18,
+       1.18
+      ]
      },
      {
       "q": "Картинка 6",
@@ -2710,6 +3038,11 @@ export const DAYS = [
       "focus": [
        0.5,
        0.35
+      ],
+      "crops": [
+       1.67,
+       1.67,
+       1.25
       ]
      },
      {
@@ -2717,7 +3050,12 @@ export const DAYS = [
       "a": "Амели",
       "img": "img/film-still/6.jpg",
       "credit": "постер фильма; Википедия, несвободный файл, уменьшенная копия для цитирования",
-      "link": "https://en.wikipedia.org/wiki/File:Amelie_poster.jpg"
+      "link": "https://en.wikipedia.org/wiki/File:Amelie_poster.jpg",
+      "crops": [
+       1.14,
+       1.14,
+       1.14
+      ]
      },
      {
       "q": "Картинка 8",
@@ -2728,6 +3066,11 @@ export const DAYS = [
       "focus": [
        0.65,
        0.55
+      ],
+      "crops": [
+       1.13,
+       1.13,
+       1.13
       ]
      },
      {
@@ -2739,17 +3082,27 @@ export const DAYS = [
       "focus": [
        0.5,
        0.2
+      ],
+      "crops": [
+       1.16,
+       1.16,
+       1.16
       ]
      },
      {
       "q": "Картинка 10",
-      "a": "Москва слезам не верит",
+      "a": "Отель «Гранд Будапешт»",
+      "alt": [
+       "Гранд Будапешт",
+       "The Grand Budapest Hotel"
+      ],
       "img": "img/film-still/9.jpg",
       "credit": "постер фильма; Википедия, несвободный файл, уменьшенная копия для цитирования",
-      "link": "https://ru.wikipedia.org/wiki/%D0%A4%D0%B0%D0%B9%D0%BB:%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0_%D1%81%D0%BB%D0%B5%D0%B7%D0%B0%D0%BC_%D0%BD%D0%B5_%D0%B2%D0%B5%D1%80%D0%B8%D1%82.jpg",
-      "focus": [
-       0.5,
-       0.4
+      "link": "https://en.wikipedia.org/wiki/File:The_Grand_Budapest_Hotel.png",
+      "crops": [
+       1.0,
+       1.0,
+       1.0
       ]
      }
     ],
@@ -2881,7 +3234,7 @@ export const DAYS = [
      "«Превед, медвед!»",
      "«Я календарь переверну»",
      "«Карл!»",
-     "«Это Спарта!»",
+     "пёс в горящей комнате («This is fine»)",
      "лягушонок Пепе",
      "Doge",
      "Гарольд, скрывающий боль",
@@ -2893,7 +3246,7 @@ export const DAYS = [
      "картина Джона Лури",
      "Шуфутинский, «3 сентября»",
      "«Ходячие мертвецы»",
-     "«300 спартанцев»",
+     "веб-комикс К. С. Грина, 2013",
      "комикс Мэтта Фьюри",
      "сиба-ину Кабосу",
      "стоковые фото Андраша Арато",
@@ -3067,11 +3420,11 @@ export const DAYS = [
       "g": 1
      },
      {
-      "t": "Let It Be",
+      "t": "Revolution",
       "g": 0
      },
      {
-      "t": "Satisfaction",
+      "t": "Ruby Tuesday",
       "g": 1
      },
      {
@@ -3083,7 +3436,7 @@ export const DAYS = [
       "g": 1
      },
      {
-      "t": "Yesterday",
+      "t": "Helter Skelter",
       "g": 0
      },
      {
@@ -3091,7 +3444,7 @@ export const DAYS = [
       "g": 0
      },
      {
-      "t": "Hey Jude",
+      "t": "Get Back",
       "g": 0
      },
      {
@@ -3177,7 +3530,7 @@ export const DAYS = [
      "Рубикон",
      "Березина",
      "Калка",
-     "Непрядва",
+     "Янцзы",
      "Делавэр",
      "Сомма",
      "Угра",
@@ -3189,7 +3542,7 @@ export const DAYS = [
      "Цезарь начинает гражданскую войну",
      "переправа отступающего Наполеона",
      "первая битва Руси с монголами",
-     "Куликовская битва",
+     "72-летний Мао Цзэдун переплывает реку",
      "рождественская переправа Вашингтона",
      "первые танки в бою",
      "конец ордынского ига",
@@ -3235,70 +3588,120 @@ export const DAYS = [
       "a": "свиристель",
       "img": "img/bird-reveal/0.jpg",
       "credit": "Tatiana Bulyonkova from Novosibirsk, Russia, CC BY-SA 2.0",
-      "link": "https://commons.wikimedia.org/wiki/File:Bombycilla_garrulus,_Novosibirsk_1.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Bombycilla_garrulus,_Novosibirsk_1.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 2",
       "a": "удод",
       "img": "img/bird-reveal/1.jpg",
       "credit": "Greg Schechter from San Francisco, USA, CC BY 2.0",
-      "link": "https://commons.wikimedia.org/wiki/File:Israel._Eurasian_Hoopoe_(6497645007).jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Israel._Eurasian_Hoopoe_(6497645007).jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 3",
       "a": "снегирь",
       "img": "img/bird-reveal/2.jpg",
       "credit": "Francis Franklin, CC BY-SA 3.0",
-      "link": "https://commons.wikimedia.org/wiki/File:Bullfinch_male.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Bullfinch_male.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 4",
       "a": "зимородок",
       "img": "img/bird-reveal/3.jpg",
       "credit": "Tony Wood, CC BY 2.0",
-      "link": "https://commons.wikimedia.org/wiki/File:Alcedo_atthis_-England-8_(cropped).jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Alcedo_atthis_-England-8_(cropped).jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 5",
       "a": "сойка",
       "img": "img/bird-reveal/4.jpg",
       "credit": "Luc Viatour, CC BY-SA 3.0",
-      "link": "https://commons.wikimedia.org/wiki/File:Garrulus_glandarius_1_Luc_Viatour.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Garrulus_glandarius_1_Luc_Viatour.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 6",
       "a": "фламинго",
       "img": "img/bird-reveal/5.jpg",
       "credit": "Giles Laurent, CC BY-SA 4.0",
-      "link": "https://commons.wikimedia.org/wiki/File:010_Greater_flamingos_male_and_female_in_the_Camargue_during_mating_season_Photo_by_Giles_Laurent.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:010_Greater_flamingos_male_and_female_in_the_Camargue_during_mating_season_Photo_by_Giles_Laurent.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 7",
       "a": "тукан",
       "img": "img/bird-reveal/6.jpg",
       "credit": "Giles Laurent, CC BY-SA 4.0",
-      "link": "https://commons.wikimedia.org/wiki/File:006_Toco_toucan_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent_(cropped).jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:006_Toco_toucan_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent_(cropped).jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 8",
       "a": "клёст",
       "img": "img/bird-reveal/7.jpg",
       "credit": "Elaine R. Wilson, www.naturespicsonline.com, CC BY-SA 3.0",
-      "link": "https://commons.wikimedia.org/wiki/File:Red_Crossbills_(Male).jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Red_Crossbills_(Male).jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 9",
       "a": "филин",
       "img": "img/bird-reveal/8.jpg",
       "credit": "Martin Mecnarowski (http://www.photomecan.eu/), CC BY-SA 3.0",
-      "link": "https://commons.wikimedia.org/wiki/File:Bubo_bubo_3_(Martin_Mecnarowski).jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Bubo_bubo_3_(Martin_Mecnarowski).jpg",
+      "crops": [
+       1.89,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 10",
       "a": "павлин",
       "img": "img/bird-reveal/9.jpg",
       "credit": "Kandukuru Nagarjun from Bangalore, India, CC BY 2.0",
-      "link": "https://commons.wikimedia.org/wiki/File:Peacock_on_tree_(52077240794).jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Peacock_on_tree_(52077240794).jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      }
     ],
     "images": "Викисклад, CC BY / CC BY-SA"
@@ -3648,7 +4051,12 @@ export const DAYS = [
       ],
       "img": "img/writer-portrait/0.jpg",
       "credit": "Sergei Prokudin-Gorskii, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Leo_Tolstoy_1908_Portrait_(3x4_cropped).jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Leo_Tolstoy_1908_Portrait_(3x4_cropped).jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 2",
@@ -3658,7 +4066,12 @@ export const DAYS = [
       ],
       "img": "img/writer-portrait/1.jpg",
       "credit": "Vasily Perov, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Vasily_Perov_-_%D0%9F%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82_%D0%A4.%D0%9C.%D0%94%D0%BE%D1%81%D1%82%D0%BE%D0%B5%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_-_Google_Art_Project.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Vasily_Perov_-_%D0%9F%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82_%D0%A4.%D0%9C.%D0%94%D0%BE%D1%81%D1%82%D0%BE%D0%B5%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_-_Google_Art_Project.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 3",
@@ -3668,27 +4081,42 @@ export const DAYS = [
       ],
       "img": "img/writer-portrait/2.jpg",
       "credit": "V. Chekhovskii, Moscow, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Anton_Chekhov_1889.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Anton_Chekhov_1889.jpg",
+      "crops": [
+       2.25,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 4",
-      "a": "Александр Пушкин",
+      "a": "Жюль Верн",
       "alt": [
-       "Пушкин"
+       "Верн"
       ],
       "img": "img/writer-portrait/3.jpg",
-      "credit": "Orest Kiprensky, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Orest_Kiprensky_-_%D0%9F%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82_%D0%BF%D0%BE%D1%8D%D1%82%D0%B0_%D0%90.%D0%A1.%D0%9F%D1%83%D1%88%D0%BA%D0%B8%D0%BD%D0%B0_-_Google_Art_Project.jpg"
+      "credit": "Étienne Carjat / Adam Cuerden, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Jules_Verne_by_%C3%89tienne_Carjat.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 5",
-      "a": "Николай Гоголь",
+      "a": "Франц Кафка",
       "alt": [
-       "Гоголь"
+       "Кафка"
       ],
       "img": "img/writer-portrait/4.jpg",
-      "credit": "Sergey Lvovich Levitsky, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:NV_Gogol.png"
+      "credit": "Unknown photographer, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Franz_Kafka,_1923.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 6",
@@ -3698,7 +4126,12 @@ export const DAYS = [
       ],
       "img": "img/writer-portrait/5.jpg",
       "credit": "Attributed to John Taylor, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:William_Shakespeare_by_John_Taylor,_edited.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:William_Shakespeare_by_John_Taylor,_edited.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 7",
@@ -3708,7 +4141,12 @@ export const DAYS = [
       ],
       "img": "img/writer-portrait/6.jpg",
       "credit": "A.F. Bradley, New York, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Mark_Twain_by_AF_Bradley_(cropped_2).jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Mark_Twain_by_AF_Bradley_(cropped_2).jpg",
+      "crops": [
+       1.67,
+       1.67,
+       1.25
+      ]
      },
      {
       "q": "Картинка 8",
@@ -3718,7 +4156,12 @@ export const DAYS = [
       ],
       "img": "img/writer-portrait/7.jpg",
       "credit": "Lloyd Arnold, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:ErnestHemingway.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:ErnestHemingway.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 9",
@@ -3728,7 +4171,12 @@ export const DAYS = [
       ],
       "img": "img/writer-portrait/8.jpg",
       "credit": "Napoleon Sarony / Adam Cuerden, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Oscar_Wilde_by_Napoleon_Sarony._Three-quarter-length_photograph,_seated_(cropped).jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Oscar_Wilde_by_Napoleon_Sarony._Three-quarter-length_photograph,_seated_(cropped).jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 10",
@@ -3738,7 +4186,12 @@ export const DAYS = [
       ],
       "img": "img/writer-portrait/9.jpg",
       "credit": "Jeremiah Gurney, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Dickens_Gurney_head.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Dickens_Gurney_head.jpg",
+      "crops": [
+       1.81,
+       1.7,
+       1.25
+      ]
      }
     ],
     "images": "Википедия/Викисклад, свободные лицензии"
@@ -3813,10 +4266,10 @@ export const DAYS = [
     "prompt": "Кто изображён на этой банкноте?",
     "items": [
      {
-      "q": "1 доллар США",
-      "a": "Джордж Вашингтон",
+      "q": "20 шведских крон",
+      "a": "Астрид Линдгрен",
       "alt": [
-       "Вашингтон"
+       "Линдгрен"
       ]
      },
      {
@@ -3848,10 +4301,11 @@ export const DAYS = [
       ]
      },
      {
-      "q": "100 долларов США",
-      "a": "Бенджамин Франклин",
+      "q": "500 индийских рупий",
+      "a": "Ганди",
       "alt": [
-       "Франклин"
+       "Махатма Ганди",
+       "Мохандас Ганди"
       ]
      },
      {
@@ -4021,9 +4475,9 @@ export const DAYS = [
      "Les Intouchables",
      "The Hangover",
      "Knocked Up",
-     "Superbad",
-     "Ocean's Eleven",
-     "Lost in Translation",
+     "Hot Fuzz",
+     "Wedding Crashers",
+     "Forgetting Sarah Marshall",
      "The Fast and the Furious",
      "Lock, Stock and Two Smoking Barrels"
     ],
@@ -4033,9 +4487,9 @@ export const DAYS = [
      "1+1",
      "Мальчишник в Вегасе",
      "Немножко беременна",
-     "SuperПерцы",
-     "Одиннадцать друзей Оушена",
-     "Трудности перевода",
+     "Типа крутые легавые",
+     "Незваные гости",
+     "В пролёте",
      "Форсаж",
      "Карты, деньги, два ствола"
     ],
@@ -4077,21 +4531,36 @@ export const DAYS = [
       "a": "Кения",
       "img": "img/flag-detail-2/0.jpg",
       "credit": "User:Pumbaa80, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Kenya.svg"
+      "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Kenya.svg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 2",
       "a": "Албания",
       "img": "img/flag-detail-2/1.jpg",
       "credit": "Sadik Kaceli, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Albania.svg"
+      "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Albania.svg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 3",
       "a": "Аргентина",
       "img": "img/flag-detail-2/2.jpg",
       "credit": "Manuel Belgrano, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Argentina.svg"
+      "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Argentina.svg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 4",
@@ -4101,35 +4570,63 @@ export const DAYS = [
       ],
       "img": "img/flag-detail-2/3.jpg",
       "credit": "Original: Government of the Republic of Korea Vector: Great Brightstar, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Flag_of_South_Korea.svg"
+      "link": "https://commons.wikimedia.org/wiki/File:Flag_of_South_Korea.svg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 5",
-      "a": "Канада",
+      "a": "Мальта",
       "img": "img/flag-detail-2/4.jpg",
-      "credit": "Original: George F. G. Stanley Modified by: The original uploader was Illegitima, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Canada_(Pantone).svg"
+      "credit": "Викисклад, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Malta.svg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 6",
       "a": "Казахстан",
       "img": "img/flag-detail-2/5.jpg",
       "credit": "Shaken Niyazbekop, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Kazakhstan.svg"
+      "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Kazakhstan.svg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 7",
-      "a": "Непал",
+      "a": "Сейшелы",
+      "alt": [
+       "Сейшельские острова"
+      ],
       "img": "img/flag-detail-2/6.jpg",
-      "credit": "Drawn by Pumbaa80, Achim1999, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Nepal.svg"
+      "credit": "User:Vxb83, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Seychelles.svg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 8",
       "a": "Барбадос",
       "img": "img/flag-detail-2/7.jpg",
       "credit": "User:Denelson83, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Barbados.svg"
+      "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Barbados.svg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 9",
@@ -4139,7 +4636,12 @@ export const DAYS = [
       ],
       "img": "img/flag-detail-2/8.jpg",
       "credit": "User:Nightstallion, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Papua_New_Guinea.svg"
+      "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Papua_New_Guinea.svg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 10",
@@ -4149,7 +4651,12 @@ export const DAYS = [
       ],
       "img": "img/flag-detail-2/9.jpg",
       "credit": "Shakiev N.T., Primov U.B., общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Kyrgyzstan.svg"
+      "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Kyrgyzstan.svg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      }
     ],
     "images": "Википедия/Викисклад, свободные лицензии"
@@ -4212,19 +4719,19 @@ export const DAYS = [
     "title": "Нобелевский лауреат?",
     "section": "Искусство и спорт",
     "engine": "groups",
-    "prompt": "Кто из писателей получил Нобелевскую премию по литературе?",
-    "note": "Толстого номинировали несколько раз, но премию так и не дали. Пастернак от премии был вынужден отказаться.",
+    "prompt": "Кто из них получил Нобелевскую премию по литературе?",
+    "note": "Толстого номинировали несколько раз, но премию так и не дали. Пастернак от премии был вынужден отказаться. Черчилль получил премию по литературе (1953), а не премию мира. Боб Дилан получил её в 2016-м.",
     "labels": [
      "Получил",
      "Не получил"
     ],
     "cards": [
      {
-      "t": "Александр Солженицын",
+      "t": "Боб Дилан",
       "g": 0
      },
      {
-      "t": "Иосиф Бродский",
+      "t": "Кадзуо Исигуро",
       "g": 0
      },
      {
@@ -4232,7 +4739,7 @@ export const DAYS = [
       "g": 0
      },
      {
-      "t": "Антон Чехов",
+      "t": "Марк Твен",
       "g": 1
      },
      {
@@ -4248,11 +4755,11 @@ export const DAYS = [
       "g": 1
      },
      {
-      "t": "Михаил Шолохов",
+      "t": "Уинстон Черчилль",
       "g": 0
      },
      {
-      "t": "Владимир Маяковский",
+      "t": "Марсель Пруст",
       "g": 1
      },
      {
@@ -4279,23 +4786,33 @@ export const DAYS = [
     "items": [
      {
       "q": "Картинка 1",
-      "a": "Вольфганг Амадей Моцарт",
+      "a": "Ференц Лист",
       "alt": [
-       "Моцарт"
+       "Лист"
       ],
       "img": "img/composer-portrait/0.jpg",
-      "credit": "Johann Nepomuk della Croce, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:The_Mozart_Family_-_Wolfgang_Amadeus_Mozart_headshot.jpg"
+      "credit": "Herman Biow, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Franz_Liszt_by_Herman_Biow-_1843.png",
+      "crops": [
+       1.67,
+       1.67,
+       1.25
+      ]
      },
      {
       "q": "Картинка 2",
-      "a": "Людвиг ван Бетховен",
+      "a": "Эдвард Григ",
       "alt": [
-       "Бетховен"
+       "Григ"
       ],
       "img": "img/composer-portrait/1.jpg",
-      "credit": "Joseph Karl Stieler, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Joseph_Karl_Stieler%27s_Beethoven_mit_dem_Manuskript_der_Missa_solemnis.jpg"
+      "credit": "Bergen Public Library Norway from Bergen, Norway, No restrictions",
+      "link": "https://commons.wikimedia.org/wiki/File:Edvard_Grieg_portrait_(cropped).jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 3",
@@ -4305,7 +4822,12 @@ export const DAYS = [
       ],
       "img": "img/composer-portrait/2.jpg",
       "credit": "Elias Gottlob Haussmann, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Johann_Sebastian_Bach.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Johann_Sebastian_Bach.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 4",
@@ -4315,7 +4837,12 @@ export const DAYS = [
       ],
       "img": "img/composer-portrait/3.jpg",
       "credit": "Émile Reutlinger, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Tchaikovsky_by_Reutlinger_(cropped).jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Tchaikovsky_by_Reutlinger_(cropped).jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 5",
@@ -4325,7 +4852,12 @@ export const DAYS = [
       ],
       "img": "img/composer-portrait/4.jpg",
       "credit": "Louis-Auguste Bisson, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Frederic_Chopin_photo.jpeg"
+      "link": "https://commons.wikimedia.org/wiki/File:Frederic_Chopin_photo.jpeg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 6",
@@ -4335,7 +4867,12 @@ export const DAYS = [
       ],
       "img": "img/composer-portrait/5.jpg",
       "credit": "Unidentified painter, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Vivaldi.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Vivaldi.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 7",
@@ -4345,7 +4882,12 @@ export const DAYS = [
       ],
       "img": "img/composer-portrait/6.jpg",
       "credit": "Kubey-Rembrandt Studios, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Sergei_Rachmaninoff,_pianist_(SAYRE_1608)_(restored).jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Sergei_Rachmaninoff,_pianist_(SAYRE_1608)_(restored).jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 8",
@@ -4355,7 +4897,12 @@ export const DAYS = [
       ],
       "img": "img/composer-portrait/7.jpg",
       "credit": "Ferdinand Mulnier, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Giuseppe_Verdi_by_Ferdinand_Mulnier_BW.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Giuseppe_Verdi_by_Ferdinand_Mulnier_BW.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 9",
@@ -4365,7 +4912,12 @@ export const DAYS = [
       ],
       "img": "img/composer-portrait/8.jpg",
       "credit": "Franz Hanfstaengl, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:RichardWagner.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:RichardWagner.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 10",
@@ -4375,7 +4927,12 @@ export const DAYS = [
       ],
       "img": "img/composer-portrait/9.jpg",
       "credit": "Fritz Luckhardt / Adam Cuerden, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Johann_Strauss_II_by_Fritz_Luckhardt_3-4_crop.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Johann_Strauss_II_by_Fritz_Luckhardt_3-4_crop.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      }
     ],
     "images": "Википедия/Викисклад, свободные лицензии"
@@ -4607,6 +5164,11 @@ export const DAYS = [
       "focus": [
        0.78,
        0.5
+      ],
+      "crops": [
+       2.4,
+       1.7,
+       1.25
       ]
      },
      {
@@ -4614,21 +5176,36 @@ export const DAYS = [
       "a": "киви",
       "img": "img/fruit-zoom/1.jpg",
       "credit": "André Karwath aka Aka, CC BY-SA 2.5",
-      "link": "https://commons.wikimedia.org/wiki/File:Kiwi_aka.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Kiwi_aka.jpg",
+      "crops": [
+       2.22,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 3",
       "a": "гранат",
       "img": "img/fruit-zoom/2.jpg",
       "credit": "Augustus Binu : flickr, CC BY-SA 3.0",
-      "link": "https://commons.wikimedia.org/wiki/File:Pomegranate_Juice_(2019).jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Pomegranate_Juice_(2019).jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 4",
       "a": "дуриан",
       "img": "img/fruit-zoom/3.jpg",
       "credit": "مانفی, CC BY-SA 4.0",
-      "link": "https://commons.wikimedia.org/wiki/File:Durian_in_black.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Durian_in_black.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 5",
@@ -4639,6 +5216,11 @@ export const DAYS = [
       "focus": [
        0.3,
        0.5
+      ],
+      "crops": [
+       2.4,
+       1.7,
+       1.25
       ]
      },
      {
@@ -4646,35 +5228,60 @@ export const DAYS = [
       "a": "карамбола",
       "img": "img/fruit-zoom/5.jpg",
       "credit": "общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Averrhoa_carambola_ARS_k5735-7.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Averrhoa_carambola_ARS_k5735-7.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 7",
       "a": "личи",
       "img": "img/fruit-zoom/6.jpg",
       "credit": "B.navez, CC BY-SA 3.0",
-      "link": "https://commons.wikimedia.org/wiki/File:Litchi_chinensis_fruits.JPG"
+      "link": "https://commons.wikimedia.org/wiki/File:Litchi_chinensis_fruits.JPG",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 8",
       "a": "мангостин",
       "img": "img/fruit-zoom/7.jpg",
       "credit": "Berthe Hoola van Nooten (1817-1892), Pieter De Pannemaeker (lithographer), общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Berthe_Hoola_van_Nooten48.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Berthe_Hoola_van_Nooten48.jpg",
+      "crops": [
+       1.74,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 9",
       "a": "ананас",
       "img": "img/fruit-zoom/8.jpg",
       "credit": "Suniltg at Malayalam Wikipedia, CC BY 3.0",
-      "link": "https://commons.wikimedia.org/wiki/File:%E0%B4%95%E0%B5%88%E0%B4%A4%E0%B4%9A%E0%B5%8D%E0%B4%9A%E0%B4%95%E0%B5%8D%E0%B4%95.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:%E0%B4%95%E0%B5%88%E0%B4%A4%E0%B4%9A%E0%B5%8D%E0%B4%9A%E0%B4%95%E0%B5%8D%E0%B4%95.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 10",
       "a": "физалис",
       "img": "img/fruit-zoom/9.jpg",
       "credit": "No machine-readable author provided. JuanseG~commonswiki assumed, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Uchuva_2005.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Uchuva_2005.jpg",
+      "crops": [
+       1.59,
+       1.59,
+       1.25
+      ]
      }
     ],
     "images": "Википедия/Викисклад, свободные лицензии"
@@ -4775,10 +5382,10 @@ export const DAYS = [
     "engine": "pairs",
     "prompt": "Сопоставьте открытие с учёным.",
     "left": [
-     "пенициллин",
+     "микроорганизмы",
      "радиоактивность",
      "электрон",
-     "закон всемирного тяготения",
+     "Плутон",
      "периодический закон",
      "X-лучи",
      "условный рефлекс",
@@ -4787,10 +5394,10 @@ export const DAYS = [
      "вакцина от бешенства"
     ],
     "right": [
-     "Александр Флеминг",
+     "Антони ван Левенгук",
      "Анри Беккерель",
      "Джозеф Джон Томсон",
-     "Исаак Ньютон",
+     "Клайд Томбо",
      "Дмитрий Менделеев",
      "Вильгельм Рентген",
      "Иван Павлов",
@@ -4894,44 +5501,70 @@ export const DAYS = [
       ],
       "img": "img/politician-portrait/0.jpg",
       "credit": "Ángel M. Felicísimo from Mérida, España, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Retrato_de_Julio_C%C3%A9sar_(26724093101)_(cropped).jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Retrato_de_Julio_C%C3%A9sar_(26724093101)_(cropped).jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 2",
-      "a": "Джордж Вашингтон",
+      "a": "Симон Боливар",
       "alt": [
-       "Вашингтон"
+       "Боливар"
       ],
       "img": "img/politician-portrait/1.jpg",
-      "credit": "Gilbert Stuart, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Gilbert_Stuart_Williamstown_Portrait_of_George_Washington.jpg"
+      "credit": "Luis Enrique Toro Moreno (1897-1933), общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Sim%C3%B3n_Bol%C3%ADvar._Toro_Moreno,_Luis._1922,_Legislative_Palace,_La_Paz.png",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 3",
-      "a": "Авраам Линкольн",
+      "a": "Нельсон Мандела",
       "alt": [
-       "Линкольн"
+       "Мандела"
       ],
       "img": "img/politician-portrait/2.jpg",
-      "credit": "Alexander Gardner, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Abraham_Lincoln_O-77_matte_collodion_print.jpg"
+      "credit": "Kingkongphoto & www.celebrity-photos.com from Laurel, CC BY-SA 2.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Nelson_Mandela_1994.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 4",
-      "a": "Уинстон Черчилль",
+      "a": "Мустафа Кемаль Ататюрк",
       "alt": [
-       "Черчилль"
+       "Ататюрк",
+       "Кемаль Ататюрк"
       ],
       "img": "img/politician-portrait/3.jpg",
-      "credit": "общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Sir_Winston_Churchill_-_19086236948_(restored).jpg"
+      "credit": "автор неизвестен, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Ataturk1930s.jpg",
+      "crops": [
+       1.67,
+       1.67,
+       1.25
+      ]
      },
      {
       "q": "Картинка 5",
       "a": "Чингисхан",
       "img": "img/politician-portrait/4.jpg",
       "credit": "автор неизвестен, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:YuanEmperorAlbumGenghisPortrait.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:YuanEmperorAlbumGenghisPortrait.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 6",
@@ -4941,7 +5574,12 @@ export const DAYS = [
       ],
       "img": "img/politician-portrait/5.jpg",
       "credit": "Unknown, presumably official, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Lenin_in_1920_(cropped).jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Lenin_in_1920_(cropped).jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 7",
@@ -4951,7 +5589,12 @@ export const DAYS = [
       ],
       "img": "img/politician-portrait/6.jpg",
       "credit": "Elliott & Fry, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Mahatma-Gandhi,_studio,_1931.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Mahatma-Gandhi,_studio,_1931.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 8",
@@ -4961,24 +5604,39 @@ export const DAYS = [
       ],
       "img": "img/politician-portrait/7.jpg",
       "credit": "Office of War Information, Overseas Picture Division., общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:De_Gaulle-OWI_(cropped)_(c)(2).jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:De_Gaulle-OWI_(cropped)_(c)(2).jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 9",
       "a": "Елизавета II",
       "img": "img/politician-portrait/8.jpg",
       "credit": "Donald McKague, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Queen_Elizabeth_II_official_portrait_for_1959_tour_(retouched)_(cropped)_(3-to-4_aspect_ratio).jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Queen_Elizabeth_II_official_portrait_for_1959_tour_(retouched)_(cropped)_(3-to-4_aspect_ratio).jpg",
+      "crops": [
+       1.67,
+       1.67,
+       1.25
+      ]
      },
      {
       "q": "Картинка 10",
-      "a": "Наполеон Бонапарт",
+      "a": "Отто фон Бисмарк",
       "alt": [
-       "Наполеон"
+       "Бисмарк"
       ],
       "img": "img/politician-portrait/9.jpg",
-      "credit": "Jacques-Louis David, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg"
+      "credit": "автор неизвестен, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Otto_von_Bismarck_1885_(cropped).jpg",
+      "crops": [
+       1.67,
+       1.67,
+       1.25
+      ]
      }
     ],
     "images": "Википедия/Викисклад, свободные лицензии"
@@ -5043,9 +5701,9 @@ export const DAYS = [
     "engine": "pairs",
     "prompt": "Сопоставьте злодея с мультфильмом.",
     "left": [
-     "Урсула",
-     "Шрам",
-     "Джафар",
+     "Фролло",
+     "Ханс",
+     "Рэтклифф",
      "Круэлла де Виль",
      "Малефисента",
      "Капитан Крюк",
@@ -5055,9 +5713,9 @@ export const DAYS = [
      "Шерхан"
     ],
     "right": [
-     "«Русалочка»",
-     "«Король Лев»",
-     "«Аладдин»",
+     "«Горбун из Нотр-Дама»",
+     "«Холодное сердце»",
+     "«Покахонтас»",
      "«101 далматинец»",
      "«Спящая красавица»",
      "«Питер Пэн»",
@@ -5162,7 +5820,12 @@ export const DAYS = [
       ],
       "img": "img/mushroom-zoom/0.jpg",
       "credit": "Kieran Roy Powell, CC BY 4.0",
-      "link": "https://commons.wikimedia.org/wiki/File:Amanita_muscaria_Aberystwyth_2023.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Amanita_muscaria_Aberystwyth_2023.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 2",
@@ -5172,56 +5835,96 @@ export const DAYS = [
       ],
       "img": "img/mushroom-zoom/1.jpg",
       "credit": "ReddishClover, CC BY-SA 4.0",
-      "link": "https://commons.wikimedia.org/wiki/File:Boletus_edulis_IT.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Boletus_edulis_IT.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 3",
       "a": "лисичка",
       "img": "img/mushroom-zoom/2.jpg",
       "credit": "CC BY-SA 3.0",
-      "link": "https://commons.wikimedia.org/wiki/File:Chanterelle_Cantharellus_cibarius.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Chanterelle_Cantharellus_cibarius.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 4",
       "a": "сморчок",
       "img": "img/mushroom-zoom/3.jpg",
       "credit": "Beentree, CC BY-SA 4.0",
-      "link": "https://commons.wikimedia.org/wiki/File:Morchella_conica_1_beentree.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Morchella_conica_1_beentree.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 5",
       "a": "шампиньон",
       "img": "img/mushroom-zoom/4.jpg",
       "credit": "chris_73, CC BY-SA 3.0",
-      "link": "https://commons.wikimedia.org/wiki/File:ChampignonMushroom.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:ChampignonMushroom.jpg",
+      "crops": [
+       1.78,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 6",
       "a": "вешенка",
       "img": "img/mushroom-zoom/5.jpg",
       "credit": "voir ci-dessous / see below, CC BY 3.0",
-      "link": "https://commons.wikimedia.org/wiki/File:Pleurotus_ostreatus_JPG7.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Pleurotus_ostreatus_JPG7.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 7",
       "a": "бледная поганка",
       "img": "img/mushroom-zoom/6.jpg",
       "credit": "Archenzo, CC BY-SA 3.0",
-      "link": "https://commons.wikimedia.org/wiki/File:Amanita_phalloides_1.JPG"
+      "link": "https://commons.wikimedia.org/wiki/File:Amanita_phalloides_1.JPG",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 8",
       "a": "подберёзовик",
       "img": "img/mushroom-zoom/7.jpg",
       "credit": "CC BY-SA 3.0",
-      "link": "https://commons.wikimedia.org/wiki/File:Birkenpilz01.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Birkenpilz01.jpg",
+      "crops": [
+       1.67,
+       1.67,
+       1.25
+      ]
      },
      {
       "q": "Картинка 9",
       "a": "сыроежка",
       "img": "img/mushroom-zoom/8.jpg",
       "credit": "Alan Rockefeller, CC BY-SA 4.0",
-      "link": "https://commons.wikimedia.org/wiki/File:Russulamexicana.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Russulamexicana.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 10",
@@ -5231,7 +5934,12 @@ export const DAYS = [
       ],
       "img": "img/mushroom-zoom/9.jpg",
       "credit": "Bigredwine1, CC BY-SA 4.0",
-      "link": "https://commons.wikimedia.org/wiki/File:Coprinus_comatus,_the_shaggy_ink_cap,_lawyer%27s_wig,_or_shaggy_mane_mushroom.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Coprinus_comatus,_the_shaggy_ink_cap,_lawyer%27s_wig,_or_shaggy_mane_mushroom.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      }
     ],
     "images": "Википедия/Викисклад, свободные лицензии"
@@ -5309,10 +6017,10 @@ export const DAYS = [
     "prompt": "Сопоставьте группу со страной.",
     "left": [
      "ABBA",
-     "AC/DC",
+     "Men at Work",
      "U2",
-     "Rammstein",
-     "Måneskin",
+     "Tokio Hotel",
+     "Eiffel 65",
      "Nightwish",
      "a-ha",
      "BTS",
@@ -5424,35 +6132,60 @@ export const DAYS = [
       "a": "Юпитер",
       "img": "img/space-zoom/0.jpg",
       "credit": "NASA/STSCI (S.T.A.R.S), общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Jupiter_OPAL_2024.png"
+      "link": "https://commons.wikimedia.org/wiki/File:Jupiter_OPAL_2024.png",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 2",
       "a": "Сатурн",
       "img": "img/space-zoom/1.jpg",
       "credit": "NASA / JPL-Caltech / SSI / color composite by Gordan Ugarkovic, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Saturn_global_view_from_Cassini,_rings_open_Better_Colour.png"
+      "link": "https://commons.wikimedia.org/wiki/File:Saturn_global_view_from_Cassini,_rings_open_Better_Colour.png",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 3",
       "a": "Марс",
       "img": "img/space-zoom/2.jpg",
       "credit": "Kevin Gill from Los Angeles, CA, United States, CC BY 2.0",
-      "link": "https://commons.wikimedia.org/wiki/File:Mars_-_August_30_2021_-_Flickr_-_Kevin_M._Gill.png"
+      "link": "https://commons.wikimedia.org/wiki/File:Mars_-_August_30_2021_-_Flickr_-_Kevin_M._Gill.png",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 4",
       "a": "Луна",
       "img": "img/space-zoom/3.jpg",
       "credit": "Gregory H. Revera, CC BY-SA 3.0",
-      "link": "https://commons.wikimedia.org/wiki/File:FullMoon2010.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:FullMoon2010.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 5",
       "a": "Земля",
       "img": "img/space-zoom/4.jpg",
       "credit": "EUMETSAT, Attribution",
-      "link": "https://commons.wikimedia.org/wiki/File:Meteosat-12-fci-march-equinox-2025-noon.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Meteosat-12-fci-march-equinox-2025-noon.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 6",
@@ -5463,21 +6196,36 @@ export const DAYS = [
       ],
       "img": "img/space-zoom/5.jpg",
       "credit": "Lviatour, CC BY-SA 2.5",
-      "link": "https://commons.wikimedia.org/wiki/File:M31-Andromede-16-09-2023-Hamois.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:M31-Andromede-16-09-2023-Hamois.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 7",
       "a": "Крабовидная туманность",
       "img": "img/space-zoom/6.jpg",
       "credit": "NASA, ESA, J. Hester and A. Loll (Arizona State University), общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Crab_Nebula.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Crab_Nebula.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 8",
       "a": "Столпы творения",
       "img": "img/space-zoom/7.jpg",
       "credit": "Credit: NASA, Jeff Hester, and Paul Scowen (Arizona State University), общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Eagle_nebula_pillars.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Eagle_nebula_pillars.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 9",
@@ -5487,14 +6235,24 @@ export const DAYS = [
       ],
       "img": "img/space-zoom/8.jpg",
       "credit": "NASA, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:The_station_pictured_from_the_SpaceX_Crew_Dragon_5.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:The_station_pictured_from_the_SpaceX_Crew_Dragon_5.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 10",
       "a": "Венера",
       "img": "img/space-zoom/9.jpg",
       "credit": "NASA/JPL-Caltech, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Venus_from_Mariner_10.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Venus_from_Mariner_10.jpg",
+      "crops": [
+       2.22,
+       1.7,
+       1.25
+      ]
      }
     ],
     "images": "Википедия/Викисклад, свободные лицензии"
@@ -5640,49 +6398,84 @@ export const DAYS = [
       "a": "зебра",
       "img": "img/animal-fur/0.jpg",
       "credit": "Yathin S Krishnappa, CC BY-SA 3.0",
-      "link": "https://commons.wikimedia.org/wiki/File:Equus_quagga_burchellii_-_Etosha,_2014.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Equus_quagga_burchellii_-_Etosha,_2014.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 2",
       "a": "жираф",
       "img": "img/animal-fur/1.jpg",
       "credit": "Muhammad Mahdi Karim Facebook The making of this document was supported by Wikim, GFDL 1.2",
-      "link": "https://commons.wikimedia.org/wiki/File:Giraffe_Mikumi_National_Park.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Giraffe_Mikumi_National_Park.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 3",
       "a": "леопард",
       "img": "img/animal-fur/2.jpg",
       "credit": "Sumeet Moghe, CC BY-SA 4.0",
-      "link": "https://commons.wikimedia.org/wiki/File:African_leopard_male_(cropped).jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:African_leopard_male_(cropped).jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 4",
       "a": "тигр",
       "img": "img/animal-fur/3.jpg",
       "credit": "Charles J. Sharp, CC BY-SA 4.0",
-      "link": "https://commons.wikimedia.org/wiki/File:Bengal_tiger_(Panthera_tigris_tigris)_female_3_crop.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Bengal_tiger_(Panthera_tigris_tigris)_female_3_crop.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 5",
       "a": "гепард",
       "img": "img/animal-fur/4.jpg",
       "credit": "AfricanConservation, CC BY-SA 4.0",
-      "link": "https://commons.wikimedia.org/wiki/File:Male_cheetah_facing_left_in_South_Africa.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Male_cheetah_facing_left_in_South_Africa.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 6",
       "a": "ягуар",
       "img": "img/animal-fur/5.jpg",
       "credit": "USFWS, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Standing_jaguar.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Standing_jaguar.jpg",
+      "crops": [
+       1.67,
+       1.67,
+       1.25
+      ]
      },
      {
       "q": "Картинка 7",
       "a": "окапи",
       "img": "img/animal-fur/6.jpg",
       "credit": "Daniel Jolivet, CC BY 2.0",
-      "link": "https://commons.wikimedia.org/wiki/File:Saint-Aignan_(Loir-et-Cher)._Okapi.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Saint-Aignan_(Loir-et-Cher)._Okapi.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 8",
@@ -5692,25 +6485,40 @@ export const DAYS = [
       ],
       "img": "img/animal-fur/7.jpg",
       "credit": "Irbis1983, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Irbis4.JPG"
+      "link": "https://commons.wikimedia.org/wiki/File:Irbis4.JPG",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 9",
       "a": "оцелот",
       "img": "img/animal-fur/8.jpg",
       "credit": "Giles Laurent, CC BY-SA 4.0",
-      "link": "https://commons.wikimedia.org/wiki/File:016_Ocelot_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:016_Ocelot_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 10",
-      "a": "чепрачный тапир",
+      "a": "тапир",
       "alt": [
-       "малайский тапир",
-       "тапир"
+       "чепрачный тапир",
+       "малайский тапир"
       ],
       "img": "img/animal-fur/9.jpg",
       "credit": "Rufus46, CC BY-SA 3.0",
-      "link": "https://commons.wikimedia.org/wiki/File:Schabrackentapir_Tapirus_indicus_Tiergarten-Nuernberg-1.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Schabrackentapir_Tapirus_indicus_Tiergarten-Nuernberg-1.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      }
     ],
     "images": "Википедия/Викисклад, свободные лицензии"
@@ -5731,7 +6539,7 @@ export const DAYS = [
      "«Ангел»",
      "«Шоу Кливленда»",
      "«Дарья»",
-     "«Пингвины из Мадагаскара»"
+     "«Миньоны»"
     ],
     "right": [
      "«Во все тяжкие»",
@@ -5743,7 +6551,7 @@ export const DAYS = [
      "«Баффи — истребительница вампиров»",
      "«Гриффины»",
      "«Бивис и Батт-Хед»",
-     "«Мадагаскар»"
+     "«Гадкий я»"
     ],
     "lorder": [
      5,
@@ -5839,27 +6647,31 @@ export const DAYS = [
     "items": [
      {
       "q": "Картинка 1",
-      "a": "Мона Лиза",
-      "alt": [
-       "Джоконда"
-      ],
+      "a": "Поцелуй",
       "img": "img/pixel-painting-2/0.jpg",
-      "credit": "Leonardo da Vinci, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_retouched.jpg"
+      "credit": "Gustav Klimt, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:The_Kiss_-_Gustav_Klimt_-_Google_Cultural_Institute.jpg"
      },
      {
       "q": "Картинка 2",
-      "a": "Звёздная ночь",
+      "a": "Странник над морем тумана",
+      "alt": [
+       "Странник"
+      ],
       "img": "img/pixel-painting-2/1.jpg",
-      "credit": "Vincent van Gogh, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_Starry_Night.jpg"
+      "credit": "Caspar David Friedrich, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Wanderer_above_the_Sea_of_Fog.jpeg"
      },
      {
       "q": "Картинка 3",
-      "a": "Крик",
+      "a": "Свобода, ведущая народ",
+      "alt": [
+       "Свобода на баррикадах",
+       "Свобода"
+      ],
       "img": "img/pixel-painting-2/2.jpg",
-      "credit": "Edvard Munch, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Edvard_Munch,_1893,_The_Scream,_oil,_tempera_and_pastel_on_cardboard,_91_x_73_cm,_National_Gallery_of_Norway.jpg"
+      "credit": "Eugène Delacroix, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:La_Libert%C3%A9_guidant_le_peuple_-_Eug%C3%A8ne_Delacroix_-_Mus%C3%A9e_du_Louvre_Peintures_RF_129_-_apr%C3%A8s_restauration_2024.jpg"
      },
      {
       "q": "Картинка 4",
@@ -6105,70 +6917,120 @@ export const DAYS = [
       "a": "скрипка",
       "img": "img/instrument-zoom/0.jpg",
       "credit": "Just plain Bill, CC0",
-      "link": "https://commons.wikimedia.org/wiki/File:Violin_VL100.png"
+      "link": "https://commons.wikimedia.org/wiki/File:Violin_VL100.png",
+      "crops": [
+       1.67,
+       1.67,
+       1.25
+      ]
      },
      {
       "q": "Картинка 2",
       "a": "саксофон",
       "img": "img/instrument-zoom/1.jpg",
       "credit": "Jonathanischoice, CC BY 4.0",
-      "link": "https://commons.wikimedia.org/wiki/File:Eight_saxophone_sizes_smaller.png"
+      "link": "https://commons.wikimedia.org/wiki/File:Eight_saxophone_sizes_smaller.png",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 3",
       "a": "аккордеон",
       "img": "img/instrument-zoom/2.jpg",
       "credit": "Necz0r, CC BY-SA 3.0",
-      "link": "https://commons.wikimedia.org/wiki/File:A_converter_free-bass_piano-accordion_and_a_Russian_bayan.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:A_converter_free-bass_piano-accordion_and_a_Russian_bayan.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 4",
       "a": "арфа",
       "img": "img/instrument-zoom/3.jpg",
       "credit": "общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Harp.png"
+      "link": "https://commons.wikimedia.org/wiki/File:Harp.png",
+      "crops": [
+       1.67,
+       1.67,
+       1.25
+      ]
      },
      {
       "q": "Картинка 5",
       "a": "балалайка",
       "img": "img/instrument-zoom/4.jpg",
       "credit": "User:MaGz96, CC BY-SA 3.0",
-      "link": "https://commons.wikimedia.org/wiki/File:3_string_prim_balalaika.png"
+      "link": "https://commons.wikimedia.org/wiki/File:3_string_prim_balalaika.png",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 6",
       "a": "волынка",
       "img": "img/instrument-zoom/5.jpg",
       "credit": "Lucas Kendall, CC BY-SA 4.0",
-      "link": "https://commons.wikimedia.org/wiki/File:Scotland_Independence_March,_28_March_2026_(32).jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Scotland_Independence_March,_28_March_2026_(32).jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 7",
       "a": "ситар",
       "img": "img/instrument-zoom/6.jpg",
       "credit": "unknown, MET museum, CC0",
-      "link": "https://commons.wikimedia.org/wiki/File:Sitar,_late_19th_Century.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Sitar,_late_19th_Century.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 8",
       "a": "банджо",
       "img": "img/instrument-zoom/7.jpg",
       "credit": "Arent, CC BY-SA 4.0",
-      "link": "https://commons.wikimedia.org/wiki/File:Bluegrass_banjo.png"
+      "link": "https://commons.wikimedia.org/wiki/File:Bluegrass_banjo.png",
+      "crops": [
+       1.67,
+       1.67,
+       1.25
+      ]
      },
      {
       "q": "Картинка 9",
       "a": "диджериду",
       "img": "img/instrument-zoom/8.jpg",
       "credit": "Hmarin, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Australiandidgeridoos.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Australiandidgeridoos.jpg",
+      "crops": [
+       2.28,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 10",
       "a": "терменвокс",
       "img": "img/instrument-zoom/9.jpg",
       "credit": "Hutschi, CC BY-SA 3.0",
-      "link": "https://commons.wikimedia.org/wiki/File:Etherwave_Theremin_Kit.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Etherwave_Theremin_Kit.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      }
     ],
     "images": "Википедия/Викисклад, свободные лицензии"
@@ -6243,26 +7105,26 @@ export const DAYS = [
     "left": [
      "Всеволод",
      "Пипин",
-     "Ричард",
+     "Харальд I",
      "Ярослав",
      "Филипп IV",
      "Вильгельм",
      "Василий II",
-     "Юрий",
-     "Иван IV",
-     "Карл"
+     "Фридрих I",
+     "Иоанн",
+     "Эйрик"
     ],
     "right": [
      "Большое Гнездо",
      "Короткий",
-     "Львиное Сердце",
+     "Синезубый",
      "Мудрый",
      "Красивый",
      "Завоеватель",
      "Тёмный",
-     "Долгорукий",
-     "Грозный",
-     "Великий"
+     "Барбаросса",
+     "Безземельный",
+     "Кровавая Секира"
     ],
     "lorder": [
      6,
@@ -6356,72 +7218,81 @@ export const DAYS = [
   "puzzles": [
    {
     "id": "chem-formula",
-    "title": "Формула → вещество",
+    "title": "Формула из быта",
     "section": "Наука",
     "engine": "input",
-    "prompt": "Назовите вещество по формуле.",
+    "prompt": "Назовите вещество по формуле и подсказке.",
     "items": [
      {
-      "q": "H₂O",
-      "a": "вода"
-     },
-     {
-      "q": "NaCl",
-      "a": "поваренная соль",
+      "q": "C₁₂H₂₂O₁₁ — кладут в чай",
+      "a": "сахар",
       "alt": [
-       "соль",
-       "хлорид натрия"
+       "сахароза"
       ]
      },
      {
-      "q": "CO₂",
-      "a": "углекислый газ",
+      "q": "CH₃COOH — без него не сделать маринад",
+      "a": "уксус",
       "alt": [
-       "диоксид углерода",
-       "углекислота"
+       "уксусная кислота"
       ]
      },
      {
-      "q": "C₂H₅OH",
-      "a": "этанол",
+      "q": "H₂O₂ — обесцвечивает волосы и шипит на ссадине",
+      "a": "перекись водорода",
       "alt": [
-       "этиловый спирт",
-       "спирт"
+       "перекись",
+       "пероксид водорода"
       ]
      },
      {
-      "q": "H₂SO₄",
-      "a": "серная кислота"
-     },
-     {
-      "q": "NH₃",
-      "a": "аммиак"
-     },
-     {
-      "q": "O₃",
-      "a": "озон"
-     },
-     {
-      "q": "CH₄",
-      "a": "метан"
-     },
-     {
-      "q": "NaHCO₃",
-      "a": "пищевая сода",
+      "q": "NaHCO₃ — в тесто и от изжоги",
+      "a": "сода",
       "alt": [
-       "сода",
+       "пищевая сода",
        "гидрокарбонат натрия",
        "бикарбонат натрия"
       ]
      },
      {
-      "q": "CaCO₃",
-      "a": "карбонат кальция",
+      "q": "C₈H₁₀N₄O₂ — бодрит по утрам",
+      "a": "кофеин"
+     },
+     {
+      "q": "N₂O — в баллончике для взбитых сливок",
+      "a": "веселящий газ",
       "alt": [
-       "мел",
-       "известняк",
-       "мрамор"
+       "закись азота",
+       "оксид азота(I)"
       ]
+     },
+     {
+      "q": "SiO₂ — его полно на пляже",
+      "a": "песок",
+      "alt": [
+       "кварц",
+       "кремнезём",
+       "диоксид кремния"
+      ]
+     },
+     {
+      "q": "Fe₂O₃·nH₂O — на старом велосипеде",
+      "a": "ржавчина",
+      "alt": [
+       "оксид железа"
+      ]
+     },
+     {
+      "q": "CaCO₃ — из него белые скалы Дувра",
+      "a": "мел",
+      "alt": [
+       "известняк",
+       "карбонат кальция"
+      ]
+     },
+     {
+      "q": "Твёрдый CO₂ — дым на концертах",
+      "a": "сухой лёд"
      }
     ]
    },
@@ -6505,7 +7376,12 @@ export const DAYS = [
       ],
       "img": "img/car-zoom/0.jpg",
       "credit": "Vwexport1300, CC BY-SA 3.0",
-      "link": "https://commons.wikimedia.org/wiki/File:VW_K%C3%A4fer_Baujahr_1966.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:VW_K%C3%A4fer_Baujahr_1966.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 2",
@@ -6516,7 +7392,12 @@ export const DAYS = [
       ],
       "img": "img/car-zoom/1.jpg",
       "credit": "Forrexp, CC BY-SA 4.0",
-      "link": "https://commons.wikimedia.org/wiki/File:1980_-_VAZ_2101.JPG"
+      "link": "https://commons.wikimedia.org/wiki/File:1980_-_VAZ_2101.JPG",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 3",
@@ -6526,7 +7407,12 @@ export const DAYS = [
       ],
       "img": "img/car-zoom/2.jpg",
       "credit": "Andrey Butko, CC BY-SA 4.0",
-      "link": "https://commons.wikimedia.org/wiki/File:2018-08-26._%D0%90%D0%B2%D1%82%D0%BE-%D0%BC%D0%BE%D1%82%D0%BE_%D1%8D%D0%BA%D0%B7%D0%BE%D1%82%D0%B8%D0%BA%D0%B0_20.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:2018-08-26._%D0%90%D0%B2%D1%82%D0%BE-%D0%BC%D0%BE%D1%82%D0%BE_%D1%8D%D0%BA%D0%B7%D0%BE%D1%82%D0%B8%D0%BA%D0%B0_20.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 4",
@@ -6536,7 +7422,12 @@ export const DAYS = [
       ],
       "img": "img/car-zoom/3.jpg",
       "credit": "DeFacto, CC BY-SA 2.5",
-      "link": "https://commons.wikimedia.org/wiki/File:Morris_Mini-Minor_1959_(621_AOK).jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Morris_Mini-Minor_1959_(621_AOK).jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 5",
@@ -6546,7 +7437,12 @@ export const DAYS = [
       ],
       "img": "img/car-zoom/4.jpg",
       "credit": "IFCAR, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:1970_Fiat_500_L_--_2011_DC_1.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:1970_Fiat_500_L_--_2011_DC_1.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 6",
@@ -6557,7 +7453,12 @@ export const DAYS = [
       ],
       "img": "img/car-zoom/5.jpg",
       "credit": "Alexander Migl, CC BY-SA 4.0",
-      "link": "https://commons.wikimedia.org/wiki/File:Citroen_2CV_1X7A7979.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Citroen_2CV_1X7A7979.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 7",
@@ -6568,7 +7469,12 @@ export const DAYS = [
       ],
       "img": "img/car-zoom/6.jpg",
       "credit": "ModelTMitch, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:1925_Ford_Model_T_touring.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:1925_Ford_Model_T_touring.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 8",
@@ -6578,7 +7484,12 @@ export const DAYS = [
       ],
       "img": "img/car-zoom/7.jpg",
       "credit": "Kevin Abato, www.grenexmedia.com, CC BY-SA 3.0",
-      "link": "https://commons.wikimedia.org/wiki/File:Delorean_DMC-12_side.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Delorean_DMC-12_side.jpg",
+      "crops": [
+       1.78,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 9",
@@ -6588,7 +7499,12 @@ export const DAYS = [
       ],
       "img": "img/car-zoom/8.jpg",
       "credit": "Matti Blume, CC BY-SA 4.0",
-      "link": "https://commons.wikimedia.org/wiki/File:Porsche_911_No_1000000,_70_Years_Porsche_Sports_Car,_Berlin_(1X7A3888).jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Porsche_911_No_1000000,_70_Years_Porsche_Sports_Car,_Berlin_(1X7A3888).jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 10",
@@ -6599,7 +7515,12 @@ export const DAYS = [
       ],
       "img": "img/car-zoom/9.jpg",
       "credit": "Mr.choppers, CC BY-SA 3.0",
-      "link": "https://commons.wikimedia.org/wiki/File:2024_Tesla_Cybertruck_Foundation_Series,_front_left_(Greenwich).jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:2024_Tesla_Cybertruck_Foundation_Series,_front_left_(Greenwich).jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      }
     ],
     "images": "Википедия/Викисклад, свободные лицензии"
@@ -6611,7 +7532,7 @@ export const DAYS = [
     "engine": "pairs",
     "prompt": "Сопоставьте первую строку с автором.",
     "left": [
-     "«Все счастливые семьи похожи друг на друга…»",
+     "«Проснувшись однажды утром после беспокойного сна, Грегор Замза обнаружил…»",
      "«Мой дядя самых честных правил…»",
      "«Зовите меня Измаил»",
      "«В начале июля, в чрезвычайно жаркое время…»",
@@ -6623,7 +7544,7 @@ export const DAYS = [
      "«Был холодный ясный апрельский день, и часы пробили тринадцать»"
     ],
     "right": [
-     "Лев Толстой",
+     "Франц Кафка",
      "Александр Пушкин",
      "Герман Мелвилл",
      "Фёдор Достоевский",
@@ -6731,7 +7652,12 @@ export const DAYS = [
       "a": "такса",
       "img": "img/dog-breeds/0.jpg",
       "credit": "Katemil94, CC BY-SA 4.0",
-      "link": "https://commons.wikimedia.org/wiki/File:%EB%8B%A5%EC%8A%A4%ED%9B%88%ED%8A%B8(%EB%8B%A8%EB%AA%A8%EC%A2%85)_(Dachshund_(Short)).jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:%EB%8B%A5%EC%8A%A4%ED%9B%88%ED%8A%B8(%EB%8B%A8%EB%AA%A8%EC%A2%85)_(Dachshund_(Short)).jpg",
+      "crops": [
+       2.22,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 2",
@@ -6741,14 +7667,24 @@ export const DAYS = [
       ],
       "img": "img/dog-breeds/1.jpg",
       "credit": "Bradlien, CC BY-SA 4.0",
-      "link": "https://commons.wikimedia.org/wiki/File:Sun_Dog_Dalmatian.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Sun_Dog_Dalmatian.jpg",
+      "crops": [
+       1.71,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 3",
       "a": "мопс",
       "img": "img/dog-breeds/2.jpg",
       "credit": "Dagur Brynjólfsson from Hafnarfjordur, Iceland; derivative work: Anka Friedrich, CC BY-SA 2.0",
-      "link": "https://commons.wikimedia.org/wiki/File:Mops_oct09_cropped2.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Mops_oct09_cropped2.jpg",
+      "crops": [
+       2.3,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 4",
@@ -6758,7 +7694,12 @@ export const DAYS = [
       ],
       "img": "img/dog-breeds/3.jpg",
       "credit": "Dog breed facts, CC BY-SA 4.0",
-      "link": "https://commons.wikimedia.org/wiki/File:Welsh_Pembroke_Corgi.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Welsh_Pembroke_Corgi.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 5",
@@ -6768,7 +7709,12 @@ export const DAYS = [
       ],
       "img": "img/dog-breeds/4.jpg",
       "credit": "xJaM (talk · contribs), CC BY-SA 3.0",
-      "link": "https://commons.wikimedia.org/wiki/File:Husky_L.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Husky_L.jpg",
+      "crops": [
+       1.78,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 6",
@@ -6779,7 +7725,12 @@ export const DAYS = [
       ],
       "img": "img/dog-breeds/5.jpg",
       "credit": "Takashiba at English Wikipedia, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Taka_Shiba.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Taka_Shiba.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 7",
@@ -6789,21 +7740,36 @@ export const DAYS = [
       ],
       "img": "img/dog-breeds/6.jpg",
       "credit": "Av3553 at English Wikipedia., GFDL",
-      "link": "https://commons.wikimedia.org/wiki/File:Whitebulldog.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Whitebulldog.jpg",
+      "crops": [
+       1.67,
+       1.67,
+       1.25
+      ]
      },
      {
       "q": "Картинка 8",
       "a": "чихуахуа",
       "img": "img/dog-breeds/7.jpg",
       "credit": "Bonnie van den Born, http://www.bonfoto.nl. The original uploader was Cwazi at D, CC BY-SA 3.0",
-      "link": "https://commons.wikimedia.org/wiki/File:Chihuahua1_bvdb.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Chihuahua1_bvdb.jpg",
+      "crops": [
+       1.67,
+       1.67,
+       1.25
+      ]
      },
      {
       "q": "Картинка 9",
       "a": "сенбернар",
       "img": "img/dog-breeds/8.jpg",
       "credit": "Blanky, CC BY-SA 3.0",
-      "link": "https://commons.wikimedia.org/wiki/File:Hummel_Vedor_vd_Robandahoeve.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Hummel_Vedor_vd_Robandahoeve.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 10",
@@ -6813,7 +7779,12 @@ export const DAYS = [
       ],
       "img": "img/dog-breeds/9.jpg",
       "credit": "Pleple2000, CC BY-SA 4.0",
-      "link": "https://commons.wikimedia.org/wiki/File:Chart_rosyjski_borzoj_rybnik-kamien_pl.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Chart_rosyjski_borzoj_rybnik-kamien_pl.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      }
     ],
     "images": "Википедия/Викисклад, свободные лицензии"
@@ -6954,7 +7925,7 @@ export const DAYS = [
      "Колумб доплыл до Америки",
      "взятие Бастилии",
      "крещение Руси",
-     "Куликовская битва",
+     "открыли гробницу Тутанхамона",
      "гибель «Титаника»"
     ],
     "right": [
@@ -6966,7 +7937,7 @@ export const DAYS = [
      "1492",
      "1789",
      "988",
-     "1380",
+     "1922",
      "1912"
     ],
     "lorder": [
@@ -7007,28 +7978,48 @@ export const DAYS = [
       "a": "футбол",
       "img": "img/ball-zoom/0.jpg",
       "credit": "OhanaUnitedTalk page, CC BY-SA 4.0",
-      "link": "https://commons.wikimedia.org/wiki/File:Adidas_Trionda_ball.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Adidas_Trionda_ball.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 2",
       "a": "баскетбол",
       "img": "img/ball-zoom/1.jpg",
       "credit": "Reisio, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Basketball.png"
+      "link": "https://commons.wikimedia.org/wiki/File:Basketball.png",
+      "crops": [
+       1.55,
+       1.55,
+       1.25
+      ]
      },
      {
       "q": "Картинка 3",
       "a": "волейбол",
       "img": "img/ball-zoom/2.jpg",
       "credit": "Petar Milošević, CC BY-SA 4.0",
-      "link": "https://commons.wikimedia.org/wiki/File:Mikasa_VLS300_official_beach_volleyball.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Mikasa_VLS300_official_beach_volleyball.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 4",
       "a": "регби",
       "img": "img/ball-zoom/3.jpg",
       "credit": "CC BY-SA 3.0",
-      "link": "https://commons.wikimedia.org/wiki/File:Lions_signed_ball.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Lions_signed_ball.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 5",
@@ -7038,28 +8029,48 @@ export const DAYS = [
       ],
       "img": "img/ball-zoom/4.jpg",
       "credit": "Miscellaneous contributor, CC0",
-      "link": "https://commons.wikimedia.org/wiki/File:Closeup_of_a_tennis_ball_(2).jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Closeup_of_a_tennis_ball_(2).jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 6",
       "a": "бадминтон",
       "img": "img/ball-zoom/5.jpg",
       "credit": "Arne Nordmann (user:norro), Germany, CC BY-SA 3.0",
-      "link": "https://commons.wikimedia.org/wiki/File:Shuttlecocks_Yonex_Aerosensa_20.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Shuttlecocks_Yonex_Aerosensa_20.jpg",
+      "crops": [
+       1.67,
+       1.67,
+       1.25
+      ]
      },
      {
       "q": "Картинка 7",
       "a": "крикет",
       "img": "img/ball-zoom/6.jpg",
       "credit": "CC BY 2.0",
-      "link": "https://commons.wikimedia.org/wiki/File:Cricket-ball-red-madeinaustralia.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Cricket-ball-red-madeinaustralia.jpg",
+      "crops": [
+       2.28,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 8",
       "a": "гольф",
       "img": "img/ball-zoom/7.jpg",
       "credit": "Lotus Head from Johannesburg, Gauteng, South Africa, CC BY-SA 3.0",
-      "link": "https://commons.wikimedia.org/wiki/File:Golfball.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Golfball.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 9",
@@ -7069,14 +8080,24 @@ export const DAYS = [
       ],
       "img": "img/ball-zoom/8.jpg",
       "credit": "Matt Boulton derivative work: MrPanyGoff, CC BY-SA 2.0",
-      "link": "https://commons.wikimedia.org/wiki/File:Ice_hockey_puck_-_2.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Ice_hockey_puck_-_2.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 10",
       "a": "бейсбол",
       "img": "img/ball-zoom/9.jpg",
       "credit": "Own work, CC BY-SA 3.0",
-      "link": "https://commons.wikimedia.org/wiki/File:Baseball-2.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Baseball-2.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      }
     ],
     "images": "Википедия/Викисклад, свободные лицензии"
@@ -7088,28 +8109,28 @@ export const DAYS = [
     "engine": "pairs",
     "prompt": "Сопоставьте реку с тем, куда она впадает.",
     "left": [
-     "Волга",
+     "Ганг",
      "Дунай",
      "Нил",
      "Енисей",
      "Амур",
      "Рейн",
-     "Дон",
+     "Янцзы",
      "Лена",
      "Миссисипи",
-     "Нева"
+     "Амазонка"
     ],
     "right": [
-     "Каспийское море",
+     "Бенгальский залив",
      "Чёрное море",
      "Средиземное море",
      "Карское море",
      "Охотское море (Амурский лиман)",
      "Северное море",
-     "Азовское море",
+     "Восточно-Китайское море",
      "море Лаптевых",
      "Мексиканский залив",
-     "Финский залив"
+     "Атлантический океан"
     ],
     "lorder": [
      4,
@@ -7204,17 +8225,54 @@ export const DAYS = [
   "puzzles": [
    {
     "id": "mammal-or-not",
-    "title": "Млекопитающее?",
+    "title": "Родня слона?",
     "section": "Природа",
     "engine": "groups",
-    "prompt": "Кто здесь млекопитающее?",
+    "prompt": "Кто здесь ближайшая родня слона (афротерии), а кто только похож на родню?",
+    "note": "Афротерии — надотряд млекопитающих африканского происхождения: слоны, даманы, сирены (ламантины, дюгонь), трубкозуб, златокроты, прыгунчики, тенреки. Носорог и бегемот — копытные, морж — хищный, муравьед — неполнозубый, крот и ёж — насекомоядные.",
     "labels": [
-     "Млекопитающее",
-     "Нет"
+     "Родня слона",
+     "Не родня"
     ],
     "cards": [
      {
-      "t": "пингвин",
+      "t": "носорог",
+      "g": 1
+     },
+     {
+      "t": "прыгунчик",
+      "g": 0
+     },
+     {
+      "t": "дюгонь",
+      "g": 0
+     },
+     {
+      "t": "трубкозуб",
+      "g": 0
+     },
+     {
+      "t": "златокрот",
+      "g": 0
+     },
+     {
+      "t": "ёж",
+      "g": 1
+     },
+     {
+      "t": "муравьед",
+      "g": 1
+     },
+     {
+      "t": "бегемот",
+      "g": 1
+     },
+     {
+      "t": "морж",
+      "g": 1
+     },
+     {
+      "t": "крот",
       "g": 1
      },
      {
@@ -7222,43 +8280,7 @@ export const DAYS = [
       "g": 0
      },
      {
-      "t": "летучая мышь",
-      "g": 0
-     },
-     {
-      "t": "дельфин",
-      "g": 0
-     },
-     {
-      "t": "ехидна",
-      "g": 0
-     },
-     {
-      "t": "летучая рыба",
-      "g": 1
-     },
-     {
-      "t": "саламандра",
-      "g": 1
-     },
-     {
-      "t": "акула",
-      "g": 1
-     },
-     {
-      "t": "черепаха",
-      "g": 1
-     },
-     {
-      "t": "морской конёк",
-      "g": 1
-     },
-     {
-      "t": "кит",
-      "g": 0
-     },
-     {
-      "t": "утконос",
+      "t": "даман",
       "g": 0
      }
     ]
@@ -7270,9 +8292,9 @@ export const DAYS = [
     "engine": "pairs",
     "prompt": "Сопоставьте супергероя с его настоящим именем.",
     "left": [
-     "Бэтмен",
-     "Супермен",
-     "Человек-паук",
+     "Дэдпул",
+     "Чёрная пантера",
+     "Алая Ведьма",
      "Железный человек",
      "Капитан Америка",
      "Чудо-женщина",
@@ -7282,9 +8304,9 @@ export const DAYS = [
      "Росомаха"
     ],
     "right": [
-     "Брюс Уэйн",
-     "Кларк Кент",
-     "Питер Паркер",
+     "Уэйд Уилсон",
+     "Т'Чалла",
+     "Ванда Максимофф",
      "Тони Старк",
      "Стив Роджерс",
      "Диана Принс",
@@ -7328,31 +8350,65 @@ export const DAYS = [
     "items": [
      {
       "q": "Картинка 1",
-      "a": "Эйфелева башня",
+      "a": "Саграда Фамилия",
+      "alt": [
+       "Храм Святого Семейства",
+       "Sagrada Familia"
+      ],
       "img": "img/landmark-zoom/0.jpg",
-      "credit": "Benh LIEU SONG, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Tour_Eiffel_Wikimedia_Commons_(cropped).jpg"
+      "credit": "Canaan, CC BY-SA 4.0",
+      "link": "https://commons.wikimedia.org/wiki/File:SF_maig_2_cropped.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 2",
-      "a": "Тадж-Махал",
+      "a": "Ангкор-Ват",
+      "alt": [
+       "Ангкор Ват",
+       "Ангкор"
+      ],
       "img": "img/landmark-zoom/1.jpg",
-      "credit": "Yann; edited by Jim Carter, CC BY-SA 4.0",
-      "link": "https://commons.wikimedia.org/wiki/File:Taj_Mahal_(Edited).jpeg"
+      "credit": "Bjørn Christian Tørrissen, CC BY-SA 4.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Angkor_Wat.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 3",
-      "a": "Колизей",
+      "a": "Петра",
+      "alt": [
+       "Аль-Хазне"
+      ],
       "img": "img/landmark-zoom/2.jpg",
-      "credit": "FeaturedPics, CC BY-SA 4.0",
-      "link": "https://commons.wikimedia.org/wiki/File:Colosseo_2020.jpg"
+      "credit": "Azurfrog, CC BY-SA 3.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Al_Deir_Petra.JPG",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 4",
-      "a": "Статуя Свободы",
+      "a": "Нойшванштайн",
+      "alt": [
+       "замок Нойшванштайн"
+      ],
       "img": "img/landmark-zoom/3.jpg",
-      "credit": "AskALotl, CC0",
-      "link": "https://commons.wikimedia.org/wiki/File:Front_view_of_Statue_of_Liberty_(cropped).jpg"
+      "credit": "AuHaidhausen, CC BY 4.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Schloss_Neuschwanstein_(45_mm).jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 5",
@@ -7362,21 +8418,36 @@ export const DAYS = [
       ],
       "img": "img/landmark-zoom/4.jpg",
       "credit": "BAVhah, CC BY-SA 4.0",
-      "link": "https://commons.wikimedia.org/wiki/File:Sydney_Opera_House_2026.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Sydney_Opera_House_2026.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 6",
       "a": "Пизанская башня",
       "img": "img/landmark-zoom/5.jpg",
       "credit": "Arne Müseler, CC BY-SA 3.0 de",
-      "link": "https://commons.wikimedia.org/wiki/File:Italy_-_Pisa_-_Leaning_Tower.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Italy_-_Pisa_-_Leaning_Tower.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 7",
       "a": "Мачу-Пикчу",
       "img": "img/landmark-zoom/6.jpg",
       "credit": "Draceane, CC BY-SA 4.0",
-      "link": "https://commons.wikimedia.org/wiki/File:Machu_Picchu,_2023_(012).jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Machu_Picchu,_2023_(012).jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 8",
@@ -7386,14 +8457,24 @@ export const DAYS = [
       ],
       "img": "img/landmark-zoom/7.jpg",
       "credit": "Tsy1980, CC BY-SA 4.0",
-      "link": "https://commons.wikimedia.org/wiki/File:Saint_Basil%27s_Cathedral_in_Moscow.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Saint_Basil%27s_Cathedral_in_Moscow.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 9",
-      "a": "Биг-Бен",
+      "a": "Атомиум",
       "img": "img/landmark-zoom/8.jpg",
-      "credit": "Christian David, CC BY-SA 4.0",
-      "link": "https://commons.wikimedia.org/wiki/File:Elizabeth_Tower_and_the_north_front_of_the_Palace_of_Westminster,_London.jpg"
+      "credit": "Trougnouf (Benoit Brummer), CC BY 4.0",
+      "link": "https://commons.wikimedia.org/wiki/File:The_Atomium_during_civil_twilight_(DSCF1135).jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      },
      {
       "q": "Картинка 10",
@@ -7403,7 +8484,12 @@ export const DAYS = [
       ],
       "img": "img/landmark-zoom/9.jpg",
       "credit": "Arne Müseler, CC BY-SA 3.0 de",
-      "link": "https://commons.wikimedia.org/wiki/File:Christ_the_Redeemer_-_Cristo_Redentor.jpg"
+      "link": "https://commons.wikimedia.org/wiki/File:Christ_the_Redeemer_-_Cristo_Redentor.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
      }
     ],
     "images": "Википедия/Викисклад, свободные лицензии"
