@@ -2762,7 +2762,8 @@
     "item": "Головокружение|Vertigo",
     "why": "запас"
    }
-  ]
+  ],
+  "parked": "2026-12-06: в запасе, пока нет постеров в высоком разрешении (TMDB не подключён; scripts/_parked/tmdb_posters.py)"
  },
  {
   "id": "series-chars",

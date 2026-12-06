@@ -3001,162 +3001,89 @@ export const DAYS = [
     ]
    },
    {
-    "id": "film-still",
-    "title": "Постер по кусочку",
-    "section": "Масс-культура",
+    "id": "country-silhouette-2",
+    "title": "Силуэт страны II",
+    "section": "География",
     "engine": "reveal",
-    "prompt": "Угадайте фильм по фрагменту постера.",
-    "mode": "zoom",
+    "prompt": "Угадайте страну по силуэту.",
+    "mode": "full",
     "items": [
      {
       "q": "Картинка 1",
-      "a": "Унесённые призраками",
-      "img": "img/film-still/0.jpg",
-      "credit": "постер фильма; Википедия, несвободный файл, уменьшенная копия для цитирования",
-      "link": "https://en.wikipedia.org/wiki/File:Spirited_Away_Japanese_poster.png",
-      "crops": [
-       1.2,
-       1.2,
-       1.2
-      ]
+      "a": "Великобритания",
+      "alt": [
+       "Британия",
+       "Соединённое Королевство"
+      ],
+      "img": "img/country-silhouette-2/0.png",
+      "credit": "Natural Earth, общественное достояние",
+      "link": "https://www.naturalearthdata.com/"
      },
      {
       "q": "Картинка 2",
-      "a": "Иван Васильевич меняет профессию",
-      "alt": [
-       "Иван Васильевич"
-      ],
-      "img": "img/film-still/1.jpg",
-      "credit": "постер фильма; Википедия, несвободный файл, уменьшенная копия для цитирования",
-      "link": "https://ru.wikipedia.org/wiki/%D0%A4%D0%B0%D0%B9%D0%BB:%D0%98%D0%B2%D0%B0%D0%BD_%D0%92%D0%B0%D1%81%D0%B8%D0%BB%D1%8C%D0%B5%D0%B2%D0%B8%D1%87_%D0%BC%D0%B5%D0%BD%D1%8F%D0%B5%D1%82_%D0%BF%D1%80%D0%BE%D1%84%D0%B5%D1%81%D1%81%D0%B8%D1%8E_(%D0%BF%D0%BE%D1%81%D1%82%D0%B5%D1%80).jpg",
-      "focus": [
-       0.6,
-       0.3
-      ],
-      "crops": [
-       2.4,
-       1.7,
-       1.25
-      ]
+      "a": "Австралия",
+      "img": "img/country-silhouette-2/1.png",
+      "credit": "Natural Earth, общественное достояние",
+      "link": "https://www.naturalearthdata.com/"
      },
      {
       "q": "Картинка 3",
-      "a": "Криминальное чтиво",
-      "img": "img/film-still/2.jpg",
-      "credit": "постер фильма; Википедия, несвободный файл, уменьшенная копия для цитирования",
-      "link": "https://en.wikipedia.org/wiki/File:Pulp_Fiction_(1994)_poster.jpg",
-      "focus": [
-       0.5,
-       0.5
-      ],
-      "crops": [
-       1.0,
-       1.0,
-       1.0
-      ]
+      "a": "Турция",
+      "img": "img/country-silhouette-2/2.png",
+      "credit": "Natural Earth, общественное достояние",
+      "link": "https://www.naturalearthdata.com/"
      },
      {
       "q": "Картинка 4",
-      "a": "Титаник",
-      "img": "img/film-still/3.jpg",
-      "credit": "постер фильма; Википедия, несвободный файл, уменьшенная копия для цитирования",
-      "link": "https://en.wikipedia.org/wiki/File:Titanic_(1997_film)_poster.png",
-      "crops": [
-       1.18,
-       1.18,
-       1.18
-      ]
+      "a": "Греция",
+      "img": "img/country-silhouette-2/3.png",
+      "credit": "Natural Earth, общественное достояние",
+      "link": "https://www.naturalearthdata.com/"
      },
      {
       "q": "Картинка 5",
-      "a": "Матрица",
-      "img": "img/film-still/4.jpg",
-      "credit": "постер фильма; Википедия, несвободный файл, уменьшенная копия для цитирования",
-      "link": "https://en.wikipedia.org/wiki/File:The_Matrix.png",
-      "crops": [
-       1.18,
-       1.18,
-       1.18
-      ]
+      "a": "Мексика",
+      "img": "img/country-silhouette-2/4.png",
+      "credit": "Natural Earth, общественное достояние",
+      "link": "https://www.naturalearthdata.com/"
      },
      {
       "q": "Картинка 6",
-      "a": "Бриллиантовая рука",
-      "img": "img/film-still/5.jpg",
-      "credit": "постер фильма; Википедия, несвободный файл, уменьшенная копия для цитирования",
-      "link": "https://ru.wikipedia.org/wiki/%D0%A4%D0%B0%D0%B9%D0%BB:%D0%91%D1%80%D0%B8%D0%BB%D0%BB%D0%B8%D0%B0%D0%BD%D1%82%D0%BE%D0%B2%D0%B0%D1%8F_%D1%80%D1%83%D0%BA%D0%B0_Poster.jpg",
-      "focus": [
-       0.5,
-       0.35
-      ],
-      "crops": [
-       1.67,
-       1.67,
-       1.25
-      ]
+      "a": "Таиланд",
+      "img": "img/country-silhouette-2/5.png",
+      "credit": "Natural Earth, общественное достояние",
+      "link": "https://www.naturalearthdata.com/"
      },
      {
       "q": "Картинка 7",
-      "a": "Амели",
-      "img": "img/film-still/6.jpg",
-      "credit": "постер фильма; Википедия, несвободный файл, уменьшенная копия для цитирования",
-      "link": "https://en.wikipedia.org/wiki/File:Amelie_poster.jpg",
-      "crops": [
-       1.14,
-       1.14,
-       1.14
-      ]
+      "a": "Сомали",
+      "img": "img/country-silhouette-2/6.png",
+      "credit": "Natural Earth, общественное достояние",
+      "link": "https://www.naturalearthdata.com/"
      },
      {
       "q": "Картинка 8",
-      "a": "Король Лев",
-      "img": "img/film-still/7.jpg",
-      "credit": "постер фильма; Википедия, несвободный файл, уменьшенная копия для цитирования",
-      "link": "https://en.wikipedia.org/wiki/File:The_Lion_King_poster.jpg",
-      "focus": [
-       0.65,
-       0.55
-      ],
-      "crops": [
-       1.13,
-       1.13,
-       1.13
-      ]
+      "a": "Куба",
+      "img": "img/country-silhouette-2/7.png",
+      "credit": "Natural Earth, общественное достояние",
+      "link": "https://www.naturalearthdata.com/"
      },
      {
       "q": "Картинка 9",
-      "a": "Брат",
-      "img": "img/film-still/8.jpg",
-      "credit": "постер фильма; Википедия, несвободный файл, уменьшенная копия для цитирования",
-      "link": "https://en.wikipedia.org/wiki/File:BrotherPoster.jpg",
-      "focus": [
-       0.5,
-       0.2
-      ],
-      "crops": [
-       1.16,
-       1.16,
-       1.16
-      ]
+      "a": "Исландия",
+      "img": "img/country-silhouette-2/8.png",
+      "credit": "Natural Earth, общественное достояние",
+      "link": "https://www.naturalearthdata.com/"
      },
      {
       "q": "Картинка 10",
-      "a": "Отель «Гранд Будапешт»",
-      "alt": [
-       "Гранд Будапешт",
-       "The Grand Budapest Hotel"
-      ],
-      "img": "img/film-still/9.jpg",
-      "credit": "постер фильма; Википедия, несвободный файл, уменьшенная копия для цитирования",
-      "link": "https://en.wikipedia.org/wiki/File:The_Grand_Budapest_Hotel.png",
-      "crops": [
-       1.0,
-       1.0,
-       1.0
-      ]
+      "a": "Казахстан",
+      "img": "img/country-silhouette-2/9.png",
+      "credit": "Natural Earth, общественное достояние",
+      "link": "https://www.naturalearthdata.com/"
      }
     ],
-    "images": "постеры, уменьшенные и обрезанные, с указанием источника"
+    "images": "Natural Earth, общественное достояние"
    },
    {
     "id": "cover-origin",
@@ -5337,89 +5264,59 @@ export const DAYS = [
     "images": "Википедия/Викисклад, свободные лицензии"
    },
    {
-    "id": "country-silhouette-2",
-    "title": "Силуэт страны II",
+    "id": "city-nicknames",
+    "title": "Город по прозвищу",
     "section": "География",
-    "engine": "reveal",
-    "prompt": "Угадайте страну по силуэту.",
-    "mode": "full",
-    "items": [
-     {
-      "q": "Картинка 1",
-      "a": "Великобритания",
-      "alt": [
-       "Британия",
-       "Соединённое Королевство"
-      ],
-      "img": "img/country-silhouette-2/0.png",
-      "credit": "Natural Earth, общественное достояние",
-      "link": "https://www.naturalearthdata.com/"
-     },
-     {
-      "q": "Картинка 2",
-      "a": "Австралия",
-      "img": "img/country-silhouette-2/1.png",
-      "credit": "Natural Earth, общественное достояние",
-      "link": "https://www.naturalearthdata.com/"
-     },
-     {
-      "q": "Картинка 3",
-      "a": "Турция",
-      "img": "img/country-silhouette-2/2.png",
-      "credit": "Natural Earth, общественное достояние",
-      "link": "https://www.naturalearthdata.com/"
-     },
-     {
-      "q": "Картинка 4",
-      "a": "Греция",
-      "img": "img/country-silhouette-2/3.png",
-      "credit": "Natural Earth, общественное достояние",
-      "link": "https://www.naturalearthdata.com/"
-     },
-     {
-      "q": "Картинка 5",
-      "a": "Мексика",
-      "img": "img/country-silhouette-2/4.png",
-      "credit": "Natural Earth, общественное достояние",
-      "link": "https://www.naturalearthdata.com/"
-     },
-     {
-      "q": "Картинка 6",
-      "a": "Таиланд",
-      "img": "img/country-silhouette-2/5.png",
-      "credit": "Natural Earth, общественное достояние",
-      "link": "https://www.naturalearthdata.com/"
-     },
-     {
-      "q": "Картинка 7",
-      "a": "Сомали",
-      "img": "img/country-silhouette-2/6.png",
-      "credit": "Natural Earth, общественное достояние",
-      "link": "https://www.naturalearthdata.com/"
-     },
-     {
-      "q": "Картинка 8",
-      "a": "Куба",
-      "img": "img/country-silhouette-2/7.png",
-      "credit": "Natural Earth, общественное достояние",
-      "link": "https://www.naturalearthdata.com/"
-     },
-     {
-      "q": "Картинка 9",
-      "a": "Исландия",
-      "img": "img/country-silhouette-2/8.png",
-      "credit": "Natural Earth, общественное достояние",
-      "link": "https://www.naturalearthdata.com/"
-     },
-     {
-      "q": "Картинка 10",
-      "a": "Казахстан",
-      "img": "img/country-silhouette-2/9.png",
-      "credit": "Natural Earth, общественное достояние",
-      "link": "https://www.naturalearthdata.com/"
-     }
+    "engine": "pairs",
+    "prompt": "Сопоставьте прозвище с городом.",
+    "left": [
+     "Вечный город",
+     "Большое яблоко",
+     "Город ветров",
+     "Город ангелов",
+     "Северная столица",
+     "Город света",
+     "Город грехов",
+     "Жемчужина у моря",
+     "Город невест",
+     "Белокаменная"
     ],
-    "images": "Natural Earth, общественное достояние"
+    "right": [
+     "Рим",
+     "Нью-Йорк",
+     "Чикаго",
+     "Лос-Анджелес",
+     "Санкт-Петербург",
+     "Париж",
+     "Лас-Вегас",
+     "Одесса",
+     "Иваново",
+     "Москва"
+    ],
+    "lorder": [
+     4,
+     7,
+     6,
+     9,
+     3,
+     8,
+     2,
+     1,
+     5,
+     0
+    ],
+    "rorder": [
+     7,
+     1,
+     9,
+     2,
+     3,
+     8,
+     0,
+     5,
+     4,
+     6
+    ]
    }
   ]
  },
