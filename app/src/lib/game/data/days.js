@@ -1043,12 +1043,17 @@ export const DAYS = [
        "Daft Punk"
       ],
       "img": "img/album-cover/0.jpg",
-      "credit": "обложка альбома; Википедия, несвободный файл, уменьшенная копия для цитирования",
+      "credit": "обложка альбома; Apple Music (iTunes), несвободный файл, уменьшенная копия для цитирования",
       "link": "https://en.wikipedia.org/wiki/File:Daft_Punk_-_Random_Access_Memories.png",
+      "zoom": [
+       1.6,
+       1.3,
+       1.1
+      ],
       "crops": [
-       1.16,
-       1.16,
-       1.16
+       1.6,
+       1.3,
+       1.1
       ]
      },
      {
@@ -1058,12 +1063,17 @@ export const DAYS = [
        "London Calling"
       ],
       "img": "img/album-cover/1.jpg",
-      "credit": "обложка альбома; Википедия, несвободный файл, уменьшенная копия для цитирования",
+      "credit": "обложка альбома; Cover Art Archive (MusicBrainz), несвободный файл, уменьшенная копия для цитирования",
       "link": "https://en.wikipedia.org/wiki/File:TheClashLondonCallingalbumcover.jpg",
+      "zoom": [
+       1.6,
+       1.3,
+       1.1
+      ],
       "crops": [
-       1.06,
-       1.06,
-       1.06
+       1.6,
+       1.3,
+       1.1
       ]
      },
      {
@@ -1075,36 +1085,51 @@ export const DAYS = [
        "Springsteen"
       ],
       "img": "img/album-cover/2.jpg",
-      "credit": "обложка альбома; Википедия, несвободный файл, уменьшенная копия для цитирования",
+      "credit": "обложка альбома; Apple Music (iTunes), несвободный файл, уменьшенная копия для цитирования",
       "link": "https://en.wikipedia.org/wiki/File:BruceBorn1984.JPG",
+      "zoom": [
+       1.6,
+       1.3,
+       1.1
+      ],
       "crops": [
-       1.36,
-       1.36,
-       1.25
+       1.6,
+       1.3,
+       1.1
       ]
      },
      {
       "q": "Картинка 4",
       "a": "Michael Jackson — Thriller",
       "img": "img/album-cover/3.jpg",
-      "credit": "обложка альбома; Википедия, несвободный файл, уменьшенная копия для цитирования",
+      "credit": "обложка альбома; Apple Music (iTunes), несвободный файл, уменьшенная копия для цитирования",
       "link": "https://en.wikipedia.org/wiki/File:Michael_Jackson_-_Thriller.png",
+      "zoom": [
+       1.6,
+       1.3,
+       1.1
+      ],
       "crops": [
-       1.0,
-       1.0,
-       1.0
+       1.6,
+       1.3,
+       1.1
       ]
      },
      {
       "q": "Картинка 5",
       "a": "The Velvet Underground & Nico",
       "img": "img/album-cover/4.jpg",
-      "credit": "обложка альбома; Википедия, несвободный файл, уменьшенная копия для цитирования",
+      "credit": "обложка альбома; Apple Music (iTunes), несвободный файл, уменьшенная копия для цитирования",
       "link": "https://en.wikipedia.org/wiki/File:Velvet_Underground_and_Nico.jpg",
+      "zoom": [
+       1.6,
+       1.3,
+       1.1
+      ],
       "crops": [
-       1.36,
-       1.36,
-       1.25
+       1.6,
+       1.3,
+       1.1
       ]
      },
      {
@@ -1115,12 +1140,17 @@ export const DAYS = [
        "Эми Уайнхаус"
       ],
       "img": "img/album-cover/5.jpg",
-      "credit": "обложка альбома; Википедия, несвободный файл, уменьшенная копия для цитирования",
+      "credit": "обложка альбома; Apple Music (iTunes), несвободный файл, уменьшенная копия для цитирования",
       "link": "https://en.wikipedia.org/wiki/File:Amy_Winehouse_-_Back_to_Black_(album).png",
+      "zoom": [
+       1.6,
+       1.3,
+       1.1
+      ],
       "crops": [
-       1.0,
-       1.0,
-       1.0
+       1.6,
+       1.3,
+       1.1
       ]
      },
      {
@@ -1131,52 +1161,72 @@ export const DAYS = [
        "Gorillaz"
       ],
       "img": "img/album-cover/6.jpg",
-      "credit": "обложка альбома; Википедия, несвободный файл, уменьшенная копия для цитирования",
+      "credit": "обложка альбома; Apple Music (iTunes), несвободный файл, уменьшенная копия для цитирования",
       "link": "https://en.wikipedia.org/wiki/File:Gorillaz_Demon_Days.PNG",
+      "zoom": [
+       1.6,
+       1.3,
+       1.1
+      ],
       "crops": [
-       1.25,
-       1.25,
-       1.25
+       1.6,
+       1.3,
+       1.1
       ]
      },
      {
       "q": "Картинка 8",
       "a": "Radiohead — OK Computer",
       "img": "img/album-cover/7.jpg",
-      "credit": "обложка альбома; Википедия, несвободный файл, уменьшенная копия для цитирования",
+      "credit": "обложка альбома; Apple Music (iTunes), несвободный файл, уменьшенная копия для цитирования",
       "link": "https://en.wikipedia.org/wiki/File:Radioheadokcomputer.png",
       "focus": [
        0.5,
        0.8
       ],
+      "zoom": [
+       1.6,
+       1.3,
+       1.1
+      ],
       "crops": [
-       1.44,
-       1.44,
-       1.25
+       1.6,
+       1.3,
+       1.1
       ]
      },
      {
       "q": "Картинка 9",
       "a": "Prince — Purple Rain",
       "img": "img/album-cover/8.jpg",
-      "credit": "обложка альбома; Википедия, несвободный файл, уменьшенная копия для цитирования",
+      "credit": "обложка альбома; Apple Music (iTunes), несвободный файл, уменьшенная копия для цитирования",
       "link": "https://en.wikipedia.org/wiki/File:Princepurplerain.jpg",
+      "zoom": [
+       1.6,
+       1.3,
+       1.1
+      ],
       "crops": [
-       1.23,
-       1.23,
-       1.23
+       1.6,
+       1.3,
+       1.1
       ]
      },
      {
       "q": "Картинка 10",
       "a": "Земфира — Земфира",
       "img": "img/album-cover/9.jpg",
-      "credit": "обложка альбома; Википедия, несвободный файл, уменьшенная копия для цитирования",
+      "credit": "обложка альбома; Apple Music (iTunes), несвободный файл, уменьшенная копия для цитирования",
       "link": "https://ru.wikipedia.org/wiki/%D0%A4%D0%B0%D0%B9%D0%BB:%D0%94%D0%B5%D0%B1%D1%8E%D1%82%D0%BD%D1%8B%D0%B9_%D0%B0%D0%BB%D1%8C%D0%B1%D0%BE%D0%BC_%D0%97%D0%B5%D0%BC%D1%84%D0%B8%D1%80%D1%8B.jpg",
+      "zoom": [
+       1.6,
+       1.3,
+       1.1
+      ],
       "crops": [
-       2.22,
-       1.7,
-       1.25
+       1.6,
+       1.3,
+       1.1
       ]
      }
     ],
