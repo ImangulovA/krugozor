@@ -1754,10 +1754,10 @@ export const DAYS = [
     "left": [
      "Stayin' Alive",
      "(I've Had) The Time of My Life",
-     "Let It Go",
-     "Eye of the Tiger",
-     "I Will Always Love You",
-     "Lose Yourself",
+     "Take My Breath Away",
+     "Don't You (Forget About Me)",
+     "Kiss from a Rose",
+     "Gangsta's Paradise",
      "Happy",
      "Shallow",
      "«Песенка о медведях»",
@@ -1766,10 +1766,10 @@ export const DAYS = [
     "right": [
      "Лихорадка субботнего вечера",
      "Грязные танцы",
-     "Холодное сердце",
-     "Рокки 3",
-     "Телохранитель",
-     "8 миля",
+     "Лучший стрелок",
+     "Клуб «Завтрак»",
+     "Бэтмен навсегда",
+     "Опасные умы",
      "Гадкий я 2",
      "Звезда родилась",
      "Кавказская пленница",
@@ -2145,7 +2145,7 @@ export const DAYS = [
       "g": 0
      },
      {
-      "t": "Саудовская Аравия",
+      "t": "Турция",
       "g": 1
      },
      {
@@ -2333,13 +2333,13 @@ export const DAYS = [
      },
      {
       "q": "Картинка 3",
-      "a": "Альберт Эйнштейн",
+      "a": "Майкл Фарадей",
       "alt": [
-       "Эйнштейн"
+       "Фарадей"
       ],
       "img": "img/scientist-portrait/2.jpg",
-      "credit": "Oren Jack Turner, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Albert_Einstein_Head_cleaned.jpg",
+      "credit": "автор неизвестен, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Michael_Faraday_sitting_crop.jpg",
       "crops": [
        2.4,
        1.7,
@@ -2363,38 +2363,34 @@ export const DAYS = [
      },
      {
       "q": "Картинка 5",
-      "a": "Чарльз Дарвин",
+      "a": "Грегор Мендель",
       "alt": [
-       "Дарвин"
+       "Мендель"
       ],
       "img": "img/scientist-portrait/4.jpg",
-      "credit": "Henry Maull, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Charles_Darwin_seated_crop.jpg",
-      "focus": [
-       0.5,
-       0.1
-      ],
+      "credit": "автор неизвестен, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Gregor_Mendel_2.jpg",
       "crops": [
-       2.4,
+       2.22,
        1.7,
        1.25
       ]
      },
      {
       "q": "Картинка 6",
-      "a": "Исаак Ньютон",
+      "a": "Иоганн Кеплер",
       "alt": [
-       "Ньютон"
+       "Кеплер"
       ],
       "img": "img/scientist-portrait/5.jpg",
-      "credit": "Godfrey Kneller, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Portrait_of_Sir_Isaac_Newton,_1689_(brightened).jpg",
+      "credit": "August Köhler [1], общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:JKepler.jpg",
       "focus": [
        0.5,
-       0.25
+       0.12
       ],
       "crops": [
-       2.4,
+       1.86,
        1.7,
        1.25
       ]
@@ -2491,7 +2487,7 @@ export const DAYS = [
       "g": 0
      },
      {
-      "t": "кукуруза",
+      "t": "фасоль",
       "g": 0
      },
      {
@@ -2507,7 +2503,7 @@ export const DAYS = [
       "g": 1
      },
      {
-      "t": "картофель",
+      "t": "арахис",
       "g": 0
      },
      {
@@ -2515,7 +2511,7 @@ export const DAYS = [
       "g": 1
      },
      {
-      "t": "томат",
+      "t": "ваниль",
       "g": 0
      },
      {
@@ -2952,28 +2948,28 @@ export const DAYS = [
     "engine": "pairs",
     "prompt": "Сопоставьте элемент с тем, в честь чего он назван.",
     "left": [
-     "Гелий",
-     "Селен",
+     "Гольмий",
+     "Прометий",
      "Теллур",
-     "Рутений",
-     "Галлий",
+     "Гафний",
+     "Ванадий",
      "Иттрий",
      "Самарий",
      "Менделевий",
      "Хлор",
-     "Бром"
+     "Кобальт"
     ],
     "right": [
-     "Солнце",
-     "Луна",
+     "Стокгольм",
+     "титан из мифов",
      "Земля",
-     "Россия",
-     "Франция",
+     "Копенгаген",
+     "скандинавская богиня",
      "шведская деревня",
      "горный инженер",
      "химик",
      "цвет",
-     "запах"
+     "горный дух"
     ],
     "lorder": [
      3,
@@ -3093,7 +3089,7 @@ export const DAYS = [
     "prompt": "Песню знают в исполнении одного артиста. Кто записал её первым?",
     "left": [
      "«Hallelujah» (Джефф Бакли)",
-     "«I Will Always Love You» (Уитни Хьюстон)",
+     "«The Man Who Sold the World» (Nirvana)",
      "«Hurt» (Джонни Кэш)",
      "«Respect» (Арета Франклин)",
      "«Tainted Love» (Soft Cell)",
@@ -3105,7 +3101,7 @@ export const DAYS = [
     ],
     "right": [
      "Леонард Коэн",
-     "Долли Партон",
+     "Дэвид Боуи",
      "Nine Inch Nails",
      "Отис Реддинг",
      "Глория Джонс",
@@ -3417,7 +3413,7 @@ export const DAYS = [
       "g": 0
      },
      {
-      "t": "Yellow Submarine",
+      "t": "Lady Madonna",
       "g": 0
      },
      {
@@ -3425,7 +3421,7 @@ export const DAYS = [
       "g": 0
      },
      {
-      "t": "Paint It Black",
+      "t": "Honky Tonk Women",
       "g": 1
      },
      {
@@ -3622,10 +3618,13 @@ export const DAYS = [
      },
      {
       "q": "Картинка 6",
-      "a": "фламинго",
+      "a": "тупик",
+      "alt": [
+       "атлантический тупик"
+      ],
       "img": "img/bird-reveal/5.jpg",
-      "credit": "Giles Laurent, CC BY-SA 4.0",
-      "link": "https://commons.wikimedia.org/wiki/File:010_Greater_flamingos_male_and_female_in_the_Camargue_during_mating_season_Photo_by_Giles_Laurent.jpg",
+      "credit": "Charles J. Sharp, CC BY-SA 4.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Puffin_(Fratercula_arctica).jpg",
       "crops": [
        2.4,
        1.7,
@@ -3670,10 +3669,10 @@ export const DAYS = [
      },
      {
       "q": "Картинка 10",
-      "a": "павлин",
+      "a": "щегол",
       "img": "img/bird-reveal/9.jpg",
-      "credit": "Kandukuru Nagarjun from Bangalore, India, CC BY 2.0",
-      "link": "https://commons.wikimedia.org/wiki/File:Peacock_on_tree_(52077240794).jpg",
+      "credit": "Giles Laurent, CC BY-SA 4.0",
+      "link": "https://commons.wikimedia.org/wiki/File:072_Wild_European_goldfinch_at_the_Parc_Jura_vaudois_Photo_by_Giles_Laurent.jpg",
       "crops": [
        2.4,
        1.7,
@@ -4022,13 +4021,13 @@ export const DAYS = [
     "items": [
      {
       "q": "Картинка 1",
-      "a": "Лев Толстой",
+      "a": "Вирджиния Вулф",
       "alt": [
-       "Толстой"
+       "Вулф"
       ],
       "img": "img/writer-portrait/0.jpg",
-      "credit": "Sergei Prokudin-Gorskii, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Leo_Tolstoy_1908_Portrait_(3x4_cropped).jpg",
+      "credit": "George Charles Beresford / Adam Cuerden, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:George_Charles_Beresford_-_Virginia_Woolf_in_1902_-_Restoration.jpg",
       "crops": [
        2.4,
        1.7,
@@ -4097,13 +4096,13 @@ export const DAYS = [
      },
      {
       "q": "Картинка 6",
-      "a": "Уильям Шекспир",
+      "a": "Виктор Гюго",
       "alt": [
-       "Шекспир"
+       "Гюго"
       ],
       "img": "img/writer-portrait/5.jpg",
-      "credit": "Attributed to John Taylor, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:William_Shakespeare_by_John_Taylor,_edited.jpg",
+      "credit": "Étienne Carjat, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Victor_Hugo_by_%C3%89tienne_Carjat_1876_-_full.jpg",
       "crops": [
        2.4,
        1.7,
@@ -4793,13 +4792,13 @@ export const DAYS = [
      },
      {
       "q": "Картинка 3",
-      "a": "Иоганн Себастьян Бах",
+      "a": "Джакомо Пуччини",
       "alt": [
-       "Бах"
+       "Пуччини"
       ],
       "img": "img/composer-portrait/2.jpg",
-      "credit": "Elias Gottlob Haussmann, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Johann_Sebastian_Bach.jpg",
+      "credit": "Miscellaneous Items in High Demand, PPOC, Library of Congress, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Giacomo_Puccini_LCCN2005685154_(1)_cropped.jpg",
       "crops": [
        2.4,
        1.7,
@@ -4808,15 +4807,15 @@ export const DAYS = [
      },
      {
       "q": "Картинка 4",
-      "a": "Пётр Чайковский",
+      "a": "Густав Малер",
       "alt": [
-       "Чайковский"
+       "Малер"
       ],
       "img": "img/composer-portrait/3.jpg",
-      "credit": "Émile Reutlinger, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Tchaikovsky_by_Reutlinger_(cropped).jpg",
+      "credit": "Either Aimé Dupont's, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Gustav_Mahler_1909_2.jpg",
       "crops": [
-       2.4,
+       2.36,
        1.7,
        1.25
       ]
@@ -4988,17 +4987,17 @@ export const DAYS = [
     "prompt": "Сколько игроков одной команды одновременно в игре (с вратарём)?",
     "items": [
      {
-      "q": "футбол",
-      "a": "11",
+      "q": "австралийский футбол",
+      "a": "18",
       "alt": [
-       "одиннадцать"
+       "восемнадцать"
       ]
      },
      {
-      "q": "баскетбол",
-      "a": "5",
+      "q": "хоккей с мячом",
+      "a": "11",
       "alt": [
-       "пять"
+       "одиннадцать"
       ]
      },
      {
@@ -5333,9 +5332,9 @@ export const DAYS = [
      "радиоактивность",
      "электрон",
      "Плутон",
-     "периодический закон",
+     "нейтрон",
      "X-лучи",
-     "условный рефлекс",
+     "инсулин",
      "группы крови",
      "пульсары",
      "вакцина от бешенства"
@@ -5345,9 +5344,9 @@ export const DAYS = [
      "Анри Беккерель",
      "Джозеф Джон Томсон",
      "Клайд Томбо",
-     "Дмитрий Менделеев",
+     "Джеймс Чедвик",
      "Вильгельм Рентген",
-     "Иван Павлов",
+     "Фредерик Бантинг",
      "Карл Ландштейнер",
      "Джоселин Белл",
      "Луи Пастер"
@@ -5442,9 +5441,9 @@ export const DAYS = [
     "items": [
      {
       "q": "Картинка 1",
-      "a": "Юлий Цезарь",
+      "a": "Цезарь",
       "alt": [
-       "Цезарь"
+       "Юлий Цезарь"
       ],
       "img": "img/politician-portrait/0.jpg",
       "credit": "Ángel M. Felicísimo from Mérida, España, общественное достояние",
@@ -5457,9 +5456,9 @@ export const DAYS = [
      },
      {
       "q": "Картинка 2",
-      "a": "Симон Боливар",
+      "a": "Боливар",
       "alt": [
-       "Боливар"
+       "Симон Боливар"
       ],
       "img": "img/politician-portrait/1.jpg",
       "credit": "Luis Enrique Toro Moreno (1897-1933), общественное достояние",
@@ -5472,9 +5471,9 @@ export const DAYS = [
      },
      {
       "q": "Картинка 3",
-      "a": "Нельсон Мандела",
+      "a": "Мандела",
       "alt": [
-       "Мандела"
+       "Нельсон Мандела"
       ],
       "img": "img/politician-portrait/2.jpg",
       "credit": "Kingkongphoto & www.celebrity-photos.com from Laurel, CC BY-SA 2.0",
@@ -5487,9 +5486,9 @@ export const DAYS = [
      },
      {
       "q": "Картинка 4",
-      "a": "Мустафа Кемаль Ататюрк",
+      "a": "Ататюрк",
       "alt": [
-       "Ататюрк",
+       "Мустафа Кемаль Ататюрк",
        "Кемаль Ататюрк"
       ],
       "img": "img/politician-portrait/3.jpg",
@@ -5515,9 +5514,9 @@ export const DAYS = [
      },
      {
       "q": "Картинка 6",
-      "a": "Владимир Ленин",
+      "a": "Ленин",
       "alt": [
-       "Ленин"
+       "Владимир Ленин"
       ],
       "img": "img/politician-portrait/5.jpg",
       "credit": "Unknown, presumably official, общественное достояние",
@@ -5530,9 +5529,9 @@ export const DAYS = [
      },
      {
       "q": "Картинка 7",
-      "a": "Махатма Ганди",
+      "a": "Ганди",
       "alt": [
-       "Ганди"
+       "Махатма Ганди"
       ],
       "img": "img/politician-portrait/6.jpg",
       "credit": "Elliott & Fry, общественное достояние",
@@ -5545,9 +5544,9 @@ export const DAYS = [
      },
      {
       "q": "Картинка 8",
-      "a": "Шарль де Голль",
+      "a": "де Голль",
       "alt": [
-       "де Голль"
+       "Шарль де Голль"
       ],
       "img": "img/politician-portrait/7.jpg",
       "credit": "Office of War Information, Overseas Picture Division., общественное достояние",
@@ -5572,9 +5571,9 @@ export const DAYS = [
      },
      {
       "q": "Картинка 10",
-      "a": "Отто фон Бисмарк",
+      "a": "Бисмарк",
       "alt": [
-       "Бисмарк"
+       "Отто фон Бисмарк"
       ],
       "img": "img/politician-portrait/9.jpg",
       "credit": "автор неизвестен, общественное достояние",
@@ -5608,12 +5607,12 @@ export const DAYS = [
       "a": "тритон"
      },
      {
-      "q": "Задняя часть стопы",
-      "a": "пятка"
+      "q": "Снова, ещё раз",
+      "a": "опять"
      },
      {
-      "q": "Ячейка общества",
-      "a": "семья"
+      "q": "Сколько ног у паука",
+      "a": "восемь"
      },
      {
       "q": "Предмет мебели на четырёх ножках",
@@ -5624,16 +5623,16 @@ export const DAYS = [
       "a": "стог"
      },
      {
-      "q": "Пролитый кофе оставляет…",
-      "a": "пятно"
+      "q": "Быстрая птица, которая почти не садится на землю",
+      "a": "стриж"
      },
      {
       "q": "Жалобный звук от боли",
       "a": "стон"
      },
      {
-      "q": "День недели перед субботой",
-      "a": "пятница"
+      "q": "Места для зрителей на стадионе",
+      "a": "трибуна"
      }
     ]
    }
@@ -5907,11 +5906,11 @@ export const DAYS = [
       "g": 0
      },
      {
-      "t": "Австралия",
+      "t": "Нигерия",
       "g": 0
      },
      {
-      "t": "Турция",
+      "t": "Танзания",
       "g": 0
      },
      {
@@ -5919,7 +5918,7 @@ export const DAYS = [
       "g": 1
      },
      {
-      "t": "США",
+      "t": "Пакистан",
       "g": 0
      },
      {
@@ -5931,7 +5930,7 @@ export const DAYS = [
       "g": 0
      },
      {
-      "t": "Канада",
+      "t": "Марокко",
       "g": 0
      },
      {
@@ -5963,14 +5962,14 @@ export const DAYS = [
     "engine": "pairs",
     "prompt": "Сопоставьте группу со страной.",
     "left": [
-     "ABBA",
+     "Roxette",
      "Men at Work",
-     "U2",
+     "The Corrs",
      "Tokio Hotel",
      "Eiffel 65",
      "Nightwish",
      "a-ha",
-     "BTS",
+     "Babymetal",
      "Daft Punk",
      "Sepultura"
     ],
@@ -5982,7 +5981,7 @@ export const DAYS = [
      "Италия",
      "Финляндия",
      "Норвегия",
-     "Южная Корея",
+     "Япония",
      "Франция",
      "Бразилия"
     ],
@@ -6088,10 +6087,13 @@ export const DAYS = [
      },
      {
       "q": "Картинка 2",
-      "a": "Сатурн",
+      "a": "галактика Сомбреро",
+      "alt": [
+       "Сомбреро"
+      ],
       "img": "img/space-zoom/1.jpg",
-      "credit": "NASA / JPL-Caltech / SSI / color composite by Gordan Ugarkovic, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Saturn_global_view_from_Cassini,_rings_open_Better_Colour.png",
+      "credit": "ESA/Hubble & NASA, K. Noll, CC BY 4.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Sombrero_Galaxy_(heic2506a).jpg",
       "crops": [
        2.4,
        1.7,
@@ -6100,10 +6102,18 @@ export const DAYS = [
      },
      {
       "q": "Картинка 3",
-      "a": "Марс",
+      "a": "туманность Конская Голова",
+      "alt": [
+       "Конская Голова",
+       "Конская голова"
+      ],
       "img": "img/space-zoom/2.jpg",
-      "credit": "Kevin Gill from Los Angeles, CA, United States, CC BY 2.0",
-      "link": "https://commons.wikimedia.org/wiki/File:Mars_-_August_30_2021_-_Flickr_-_Kevin_M._Gill.png",
+      "credit": "NASA, NOAO, ESA and The Hubble Heritage Team STScI/AURA, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Horsehead-Hubble.jpg",
+      "focus": [
+       0.4,
+       0.15
+      ],
       "crops": [
        2.4,
        1.7,
@@ -6112,22 +6122,34 @@ export const DAYS = [
      },
      {
       "q": "Картинка 4",
-      "a": "Луна",
+      "a": "комета Чурюмова — Герасименко",
+      "alt": [
+       "Чурюмова — Герасименко",
+       "комета Чурюмова-Герасименко",
+       "Чурюмова-Герасименко",
+       "67P"
+      ],
       "img": "img/space-zoom/3.jpg",
-      "credit": "Gregory H. Revera, CC BY-SA 3.0",
-      "link": "https://commons.wikimedia.org/wiki/File:FullMoon2010.jpg",
+      "credit": "ESA/Rosetta/NAVCAM, CC BY-SA IGO 3.0, CC BY-SA 3.0 igo",
+      "link": "https://commons.wikimedia.org/wiki/File:Comet_67P_on_19_September_2014_NavCam_mosaic.jpg",
       "crops": [
-       2.4,
+       2.13,
        1.7,
        1.25
       ]
      },
      {
       "q": "Картинка 5",
-      "a": "Земля",
+      "a": "Хаббл",
+      "alt": [
+       "телескоп «Хаббл»",
+       "телескоп Хаббл",
+       "космический телескоп «Хаббл»",
+       "космический телескоп Хаббл"
+      ],
       "img": "img/space-zoom/4.jpg",
-      "credit": "EUMETSAT, Attribution",
-      "link": "https://commons.wikimedia.org/wiki/File:Meteosat-12-fci-march-equinox-2025-noon.jpg",
+      "credit": "Ruffnax (Crew of STS-125), общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:HST-SM4.jpeg",
       "crops": [
        2.4,
        1.7,
@@ -6176,9 +6198,9 @@ export const DAYS = [
      },
      {
       "q": "Картинка 9",
-      "a": "Международная космическая станция",
+      "a": "МКС",
       "alt": [
-       "МКС"
+       "Международная космическая станция"
       ],
       "img": "img/space-zoom/8.jpg",
       "credit": "NASA, общественное достояние",
@@ -6287,7 +6309,7 @@ export const DAYS = [
       "g": 0
      },
      {
-      "t": "Марафонская битва",
+      "t": "битва при Каннах",
       "g": 0
      },
      {
@@ -6486,7 +6508,7 @@ export const DAYS = [
      "«Ангел»",
      "«Шоу Кливленда»",
      "«Дарья»",
-     "«Миньоны»"
+     "«Кот в сапогах»"
     ],
     "right": [
      "«Во все тяжкие»",
@@ -6498,7 +6520,7 @@ export const DAYS = [
      "«Баффи — истребительница вампиров»",
      "«Гриффины»",
      "«Бивис и Батт-Хед»",
-     "«Гадкий я»"
+     "«Шрек»"
     ],
     "lorder": [
      5,
@@ -6685,9 +6707,9 @@ export const DAYS = [
     "left": [
      "пиво Duff",
      "Oceanic Airlines",
-     "Los Pollos Hermanos",
+     "Vandelay Industries",
      "Dunder Mifflin",
-     "Central Perk",
+     "Wonka",
      "Umbrella Corporation",
      "Cyberdyne Systems",
      "Weyland-Yutani",
@@ -6697,9 +6719,9 @@ export const DAYS = [
     "right": [
      "Симпсоны",
      "Остаться в живых",
-     "Во все тяжкие",
+     "Сайнфелд",
      "Офис",
-     "Друзья",
+     "Чарли и шоколадная фабрика",
      "Обитель зла",
      "Терминатор",
      "Чужой",
@@ -7480,10 +7502,10 @@ export const DAYS = [
     "prompt": "Сопоставьте первую строку с автором.",
     "left": [
      "«Проснувшись однажды утром после беспокойного сна, Грегор Замза обнаружил…»",
-     "«Мой дядя самых честных правил…»",
-     "«Зовите меня Измаил»",
+     "«Земную жизнь пройдя до половины, я очутился в сумрачном лесу»",
+     "«Сегодня умерла мама. Или, может, вчера, не знаю»",
      "«В начале июля, в чрезвычайно жаркое время…»",
-     "«Это было лучшее из всех времён, это было худшее из всех времён…»",
+     "«Если вам на самом деле хочется услышать эту историю…»",
      "«Однажды весною, в час небывало жаркого заката…»",
      "«Много лет спустя, перед самым расстрелом…»",
      "«Мистер и миссис Дурсль проживали в доме номер четыре…»",
@@ -7492,10 +7514,10 @@ export const DAYS = [
     ],
     "right": [
      "Франц Кафка",
-     "Александр Пушкин",
-     "Герман Мелвилл",
+     "Данте Алигьери",
+     "Альбер Камю",
      "Фёдор Достоевский",
-     "Чарльз Диккенс",
+     "Джером Д. Сэлинджер",
      "Михаил Булгаков",
      "Габриэль Гарсиа Маркес",
      "Джоан Роулинг",
@@ -7539,27 +7561,27 @@ export const DAYS = [
     "prompt": "Сопоставьте хит 2000-х с исполнителем.",
     "left": [
      "Hey Ya!",
-     "Crazy",
-     "Umbrella",
-     "Toxic",
-     "Mr. Brightside",
-     "Seven Nation Army",
-     "Hips Don't Lie",
-     "Lose Yourself",
-     "Rehab",
-     "Poker Face"
+     "Hung Up",
+     "Chasing Cars",
+     "Since U Been Gone",
+     "Take Me Out",
+     "Bad Day",
+     "Dragostea din tei",
+     "Maneater",
+     "Hot n Cold",
+     "Boulevard of Broken Dreams"
     ],
     "right": [
      "OutKast",
-     "Gnarls Barkley",
-     "Рианна",
-     "Бритни Спирс",
-     "The Killers",
-     "The White Stripes",
-     "Шакира",
-     "Эминем",
-     "Эми Уайнхаус",
-     "Леди Гага"
+     "Мадонна",
+     "Snow Patrol",
+     "Келли Кларксон",
+     "Franz Ferdinand",
+     "Дэниел Паутер",
+     "O-Zone",
+     "Нелли Фуртадо",
+     "Кэти Перри",
+     "Green Day"
     ],
     "lorder": [
      3,
@@ -7864,25 +7886,25 @@ export const DAYS = [
     "engine": "pairs",
     "prompt": "Сопоставьте событие с годом.",
     "left": [
-     "высадка на Луну",
+     "Великий пожар в Лондоне",
      "падение Берлинской стены",
      "полёт Гагарина",
-     "начало Первой мировой",
+     "высадка союзников в Нормандии",
      "распад СССР",
-     "Колумб доплыл до Америки",
-     "взятие Бастилии",
+     "Лютер опубликовал 95 тезисов",
+     "первые Олимпийские игры современности",
      "крещение Руси",
      "открыли гробницу Тутанхамона",
      "гибель «Титаника»"
     ],
     "right": [
-     "1969",
+     "1666",
      "1989",
      "1961",
-     "1914",
+     "1944",
      "1991",
-     "1492",
-     "1789",
+     "1517",
+     "1896",
      "988",
      "1922",
      "1912"
@@ -8242,7 +8264,7 @@ export const DAYS = [
      "Дэдпул",
      "Чёрная пантера",
      "Алая Ведьма",
-     "Железный человек",
+     "Аквамен",
      "Капитан Америка",
      "Чудо-женщина",
      "Халк",
@@ -8254,7 +8276,7 @@ export const DAYS = [
      "Уэйд Уилсон",
      "Т'Чалла",
      "Ванда Максимофф",
-     "Тони Старк",
+     "Артур Карри",
      "Стив Роджерс",
      "Диана Принс",
      "Брюс Бэннер",
@@ -8359,13 +8381,13 @@ export const DAYS = [
      },
      {
       "q": "Картинка 5",
-      "a": "Сиднейский оперный театр",
+      "a": "Тауэрский мост",
       "alt": [
-       "Сиднейская опера"
+       "Tower Bridge"
       ],
       "img": "img/landmark-zoom/4.jpg",
-      "credit": "BAVhah, CC BY-SA 4.0",
-      "link": "https://commons.wikimedia.org/wiki/File:Sydney_Opera_House_2026.jpg",
+      "credit": "Fuzzypiggy, CC BY-SA 3.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Tower_Bridge_at_Dawn.jpg",
       "crops": [
        2.4,
        1.7,
@@ -8374,10 +8396,15 @@ export const DAYS = [
      },
      {
       "q": "Картинка 6",
-      "a": "Пизанская башня",
+      "a": "Моаи",
+      "alt": [
+       "статуи моаи",
+       "остров Пасхи",
+       "Аху-Тонгарики"
+      ],
       "img": "img/landmark-zoom/5.jpg",
-      "credit": "Arne Müseler, CC BY-SA 3.0 de",
-      "link": "https://commons.wikimedia.org/wiki/File:Italy_-_Pisa_-_Leaning_Tower.jpg",
+      "credit": "Rivi, CC BY-SA 3.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Ahu_Tongariki.jpg",
       "crops": [
        2.4,
        1.7,
@@ -8425,13 +8452,15 @@ export const DAYS = [
      },
      {
       "q": "Картинка 10",
-      "a": "Статуя Христа-Искупителя",
+      "a": "Флэтайрон-билдинг",
       "alt": [
-       "Христос-Искупитель"
+       "Флэтайрон",
+       "Утюг",
+       "Фуллер-билдинг"
       ],
       "img": "img/landmark-zoom/9.jpg",
-      "credit": "Arne Müseler, CC BY-SA 3.0 de",
-      "link": "https://commons.wikimedia.org/wiki/File:Christ_the_Redeemer_-_Cristo_Redentor.jpg",
+      "credit": "Imelenchon (original work), общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Edificio_Fuller_(Flatiron)_en_2010_desde_el_Empire_State_crop_boxin.jpg",
       "crops": [
        2.4,
        1.7,
