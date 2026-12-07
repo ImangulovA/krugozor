@@ -358,24 +358,6 @@
       {/if}
 
       {#if p.engine === 'pairs'}
-        {@const byTime = Object.keys(s.marks).filter((x) => x[0] === 'p').map((x) => +x.slice(1))}
-        {@const solved = [...byTime, ...p.lorder.filter((i) => s.ok[i] && !byTime.includes(i))]}
-        {#if solved.length}
-          <div class="matched">
-            {#each solved as i}
-              <div class="mrow" class:pop={flash?.key === 'p' + i} class:isfree={s.marks['p' + i]?.free}><span>{p.left[i]}</span><span class="arr">→</span><span class="grow">{p.right[i]}</span>{@render badge(s.marks['p' + i], k)}</div>
-            {/each}
-          </div>
-        {/if}
-        {@const wrong = Object.keys(s.marks).filter((x) => x[0] === 'x').sort((a, b) => (s.marks[a].lost ?? 99) - (s.marks[b].lost ?? 99))}
-        {#if wrong.length}
-          <div class="tried">
-            {#each wrong as x}
-              {@const [li, ri] = x.slice(1).split('-').map(Number)}
-              <div class="mrow wrong"><span>{p.left[li]}</span><span class="arr">✗</span><span class="grow">{p.right[ri]}</span>{@render badge(s.marks[x], k)}</div>
-            {/each}
-          </div>
-        {/if}
         {#if showAns(s)}
           {#each p.lorder.filter((i) => !s.ok[i]) as i}
             <div class="mrow missed"><span>{p.left[i]}</span><span class="arr">→</span><span>{p.right[i]}</span></div>
@@ -396,6 +378,24 @@
             </div>
           </div>
         {/if}
+        {@const byTime = Object.keys(s.marks).filter((x) => x[0] === 'p').map((x) => +x.slice(1))}
+        {@const solved = [...byTime, ...p.lorder.filter((i) => s.ok[i] && !byTime.includes(i))]}
+        {#if solved.length}
+          <div class="matched">
+            {#each solved as i}
+              <div class="mrow" class:pop={flash?.key === 'p' + i} class:isfree={s.marks['p' + i]?.free}><span>{p.left[i]}</span><span class="arr">→</span><span class="grow">{p.right[i]}</span>{@render badge(s.marks['p' + i], k)}</div>
+            {/each}
+          </div>
+        {/if}
+        {@const wrong = Object.keys(s.marks).filter((x) => x[0] === 'x').sort((a, b) => (s.marks[a].lost ?? 99) - (s.marks[b].lost ?? 99))}
+        {#if wrong.length}
+          <div class="tried">
+            {#each wrong as x}
+              {@const [li, ri] = x.slice(1).split('-').map(Number)}
+              <div class="mrow wrong"><span>{p.left[li]}</span><span class="arr">✗</span><span class="grow">{p.right[ri]}</span>{@render badge(s.marks[x], k)}</div>
+            {/each}
+          </div>
+        {/if}
       {:else if p.engine === 'groups'}
         {#if !showAns(s)}
           <div class="left">
@@ -407,7 +407,8 @@
           </div>
         {/if}
         <div class="cards">
-          {#each p.cards as c, ci}
+          {#each [...p.cards.keys()].sort((a, b) => (a in s.ok) - (b in s.ok)) as ci (ci)}
+            {@const c = p.cards[ci]}
             {@const res = s.ok[ci]}
             <div class="gcard" class:good={res === true} class:bad={res === false} class:shake={flash?.key === 'c' + ci}>
               <span class="gtext">{c.t}</span>
@@ -423,7 +424,8 @@
         </div>
       {:else}
         <div class="inputs">
-          {#each p.items as it, i}
+          {#each [...p.items.keys()].sort((a, b) => !!s.ok[a] - !!s.ok[b]) as i (i)}
+            {@const it = p.items[i]}
             {@const key = k + ':' + i}
             <div class="irow" class:good={s.ok[i]} class:shake={flash?.key === 'i' + i}>
               {#if p.engine === 'reveal'}
