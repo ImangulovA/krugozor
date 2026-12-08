@@ -31,6 +31,8 @@ def build(p, rng):
         items = p["items"]
         out["left"] = [a for a, _ in items]
         out["right"] = [b for _, b in items]
+        if p.get("cols"):
+            out["cols"] = p["cols"]  # подписи столбцов: [левый, правый]
         out["lorder"] = rng.sample(range(len(items)), len(items))
         out["rorder"] = rng.sample(range(len(items)), len(items))
     elif e == "groups":
