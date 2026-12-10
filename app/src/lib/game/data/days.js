@@ -1848,7 +1848,15 @@ export const DAYS = [
       "q": "Картинка 1",
       "a": "сфинкс",
       "alt": [
-       "канадский сфинкс"
+       "канадский сфинкс",
+       "канадец",
+       "лысая",
+       "лысый",
+       "лысик",
+       "лысая кошка",
+       "голая кошка",
+       "бесшёрстная",
+       "sphynx"
       ],
       "img": "img/cat-breeds/0.jpg",
       "credit": "Dmitry Makeev, CC BY-SA 4.0",
@@ -1862,6 +1870,19 @@ export const DAYS = [
      {
       "q": "Картинка 2",
       "a": "мейн-кун",
+      "alt": [
+       "мэйн-кун",
+       "мейнкун",
+       "мейн",
+       "кун",
+       "мейнкунчик",
+       "енотовая",
+       "енотовидная",
+       "мэнская енотовая",
+       "мэнский енот",
+       "енот",
+       "maine coon"
+      ],
       "img": "img/cat-breeds/1.jpg",
       "credit": "CC BY-SA 4.0",
       "link": "https://commons.wikimedia.org/wiki/File:M%C3%A2le_Black_Silver_Blotched_Tabby.jpeg",
@@ -1876,7 +1897,14 @@ export const DAYS = [
       "a": "британская короткошёрстная",
       "alt": [
        "британская",
-       "британец"
+       "британец",
+       "британка",
+       "британцы",
+       "брит",
+       "британ",
+       "плюшевая",
+       "british shorthair",
+       "british"
       ],
       "img": "img/cat-breeds/2.jpg",
       "credit": "BritishEmpire, CC BY-SA 3.0",
@@ -1890,6 +1918,14 @@ export const DAYS = [
      {
       "q": "Картинка 4",
       "a": "сиамская",
+      "alt": [
+       "сиамка",
+       "сиамец",
+       "сиамский",
+       "сиам",
+       "сиамочка",
+       "siamese"
+      ],
       "img": "img/cat-breeds/3.jpg",
       "credit": "Meekahoo, CC BY-SA 3.0",
       "link": "https://commons.wikimedia.org/wiki/File:Siamese_cat_Vaillante.JPG",
@@ -1902,6 +1938,15 @@ export const DAYS = [
      {
       "q": "Картинка 5",
       "a": "персидская",
+      "alt": [
+       "перс",
+       "персик",
+       "персиянка",
+       "персидский",
+       "перся",
+       "персюк",
+       "persian"
+      ],
       "img": "img/cat-breeds/4.jpg",
       "credit": "Lajoma (финская Википедия), CC BY-SA 3.0",
       "link": "https://commons.wikimedia.org/wiki/File:Persialainen.jpg",
@@ -1916,7 +1961,17 @@ export const DAYS = [
       "a": "шотландская вислоухая",
       "alt": [
        "вислоухая",
-       "скоттиш-фолд"
+       "скоттиш-фолд",
+       "шотландец",
+       "шотландка",
+       "шотландская",
+       "вислоухий",
+       "вислоушка",
+       "вислоух",
+       "скоттиш",
+       "скотиш",
+       "фолд",
+       "scottish fold"
       ],
       "img": "img/cat-breeds/5.jpg",
       "credit": "Heikki Siltala, CC BY 3.0",
@@ -1930,6 +1985,15 @@ export const DAYS = [
      {
       "q": "Картинка 7",
       "a": "бенгальская",
+      "alt": [
+       "бенгал",
+       "бенгалка",
+       "бенгалец",
+       "бенгальский",
+       "леопардовая",
+       "домашний леопард",
+       "bengal"
+      ],
       "img": "img/cat-breeds/6.jpg",
       "credit": "User:Lightburst, CC BY-SA 4.0",
       "link": "https://commons.wikimedia.org/wiki/File:Paintedcats_Red_Star_standing.jpg",
@@ -1942,6 +2006,14 @@ export const DAYS = [
      {
       "q": "Картинка 8",
       "a": "абиссинская",
+      "alt": [
+       "абиссинка",
+       "абиссинец",
+       "абиссин",
+       "абик",
+       "аби",
+       "abyssinian"
+      ],
       "img": "img/cat-breeds/7.jpg",
       "credit": "Karin Langner-Bahmann, CC BY-SA 3.0",
       "link": "https://commons.wikimedia.org/wiki/File:Gustav_chocolate.jpg",
@@ -1954,6 +2026,15 @@ export const DAYS = [
      {
       "q": "Картинка 9",
       "a": "русская голубая",
+      "alt": [
+       "русская",
+       "русский голубой",
+       "голубая",
+       "архангельская",
+       "архангельская голубая",
+       "мальтийская",
+       "russian blue"
+      ],
       "img": "img/cat-breeds/8.jpg",
       "credit": "Anna Utekhina http://kidsphoto.ru/, CC BY-SA 3.0",
       "link": "https://commons.wikimedia.org/wiki/File:Russian_blue_kitten_(cropped).jpg",
@@ -1966,6 +2047,16 @@ export const DAYS = [
      {
       "q": "Картинка 10",
       "a": "сибирская",
+      "alt": [
+       "сибиряк",
+       "сибирячка",
+       "сибирский",
+       "сибирь",
+       "невская маскарадная",
+       "невская",
+       "маскарадная",
+       "siberian"
+      ],
       "img": "img/cat-breeds/9.jpg",
       "credit": "Floofymarshmallow, CC BY-SA 4.0",
       "link": "https://commons.wikimedia.org/wiki/File:Samiha%27s_Siberian_cat_Moon_Pie.jpg",
