@@ -7862,6 +7862,18 @@ export const DAYS = [
      {
       "q": "Картинка 1",
       "a": "такса",
+      "alt": [
+       "таксик",
+       "такс",
+       "таксочка",
+       "таксятина",
+       "таксёнок",
+       "сосиска",
+       "кроличья такса",
+       "карликовая такса",
+       "dachshund",
+       "dackel"
+      ],
       "img": "img/dog-breeds/0.jpg",
       "credit": "Katemil94, CC BY-SA 4.0",
       "link": "https://commons.wikimedia.org/wiki/File:%EB%8B%A5%EC%8A%A4%ED%9B%88%ED%8A%B8(%EB%8B%A8%EB%AA%A8%EC%A2%85)_(Dachshund_(Short)).jpg",
@@ -7875,7 +7887,12 @@ export const DAYS = [
       "q": "Картинка 2",
       "a": "далматин",
       "alt": [
-       "далматинец"
+       "далматинец",
+       "далматинка",
+       "далматинцы",
+       "далматинчик",
+       "далматин пятнистый",
+       "dalmatian"
       ],
       "img": "img/dog-breeds/1.jpg",
       "credit": "Bradlien, CC BY-SA 4.0",
@@ -7889,6 +7906,13 @@ export const DAYS = [
      {
       "q": "Картинка 3",
       "a": "мопс",
+      "alt": [
+       "мопсик",
+       "мопсяра",
+       "мопсёнок",
+       "мопсюк",
+       "pug"
+      ],
       "img": "img/dog-breeds/2.jpg",
       "credit": "Dagur Brynjólfsson from Hafnarfjordur, Iceland; derivative work: Anka Friedrich, CC BY-SA 2.0",
       "link": "https://commons.wikimedia.org/wiki/File:Mops_oct09_cropped2.jpg",
@@ -7902,7 +7926,16 @@ export const DAYS = [
       "q": "Картинка 4",
       "a": "вельш-корги",
       "alt": [
-       "корги"
+       "корги",
+       "коржик",
+       "коржи",
+       "корга",
+       "пемброк",
+       "вельш-корги пемброк",
+       "кардиган",
+       "вельш-корги кардиган",
+       "corgi",
+       "welsh corgi"
       ],
       "img": "img/dog-breeds/3.jpg",
       "credit": "Dog breed facts, CC BY-SA 4.0",
@@ -7917,7 +7950,14 @@ export const DAYS = [
       "q": "Картинка 5",
       "a": "сибирский хаски",
       "alt": [
-       "хаски"
+       "хаски",
+       "хаска",
+       "хаська",
+       "хасик",
+       "хаскарь",
+       "сибирская хаски",
+       "husky",
+       "siberian husky"
       ],
       "img": "img/dog-breeds/4.jpg",
       "credit": "xJaM (talk · contribs), CC BY-SA 3.0",
@@ -7933,7 +7973,16 @@ export const DAYS = [
       "a": "сиба-ину",
       "alt": [
        "сиба",
-       "шиба-ину"
+       "шиба-ину",
+       "шиба",
+       "сибаину",
+       "шибаину",
+       "сиба ину",
+       "шиба ину",
+       "доге",
+       "доги",
+       "shiba inu",
+       "shiba"
       ],
       "img": "img/dog-breeds/5.jpg",
       "credit": "Takashiba at English Wikipedia, общественное достояние",
@@ -7948,7 +7997,13 @@ export const DAYS = [
       "q": "Картинка 7",
       "a": "бульдог",
       "alt": [
-       "английский бульдог"
+       "английский бульдог",
+       "бульдожка",
+       "бульдожик",
+       "бульдог английский",
+       "английский",
+       "english bulldog",
+       "bulldog"
       ],
       "img": "img/dog-breeds/6.jpg",
       "credit": "Av3553 at English Wikipedia., GFDL",
@@ -7962,6 +8017,15 @@ export const DAYS = [
      {
       "q": "Картинка 8",
       "a": "чихуахуа",
+      "alt": [
+       "чихуа",
+       "чихуа-хуа",
+       "чихуашка",
+       "чихуахуашка",
+       "чихуахуёныш",
+       "чи-хуа-хуа",
+       "chihuahua"
+      ],
       "img": "img/dog-breeds/7.jpg",
       "credit": "Bonnie van den Born, http://www.bonfoto.nl. The original uploader was Cwazi at D, CC BY-SA 3.0",
       "link": "https://commons.wikimedia.org/wiki/File:Chihuahua1_bvdb.jpg",
@@ -7974,6 +8038,15 @@ export const DAYS = [
      {
       "q": "Картинка 9",
       "a": "сенбернар",
+      "alt": [
+       "сен-бернар",
+       "санбернар",
+       "сенбернарчик",
+       "бернар",
+       "бетховен",
+       "st bernard",
+       "saint bernard"
+      ],
       "img": "img/dog-breeds/8.jpg",
       "credit": "Blanky, CC BY-SA 3.0",
       "link": "https://commons.wikimedia.org/wiki/File:Hummel_Vedor_vd_Robandahoeve.jpg",
@@ -7987,7 +8060,12 @@ export const DAYS = [
       "q": "Картинка 10",
       "a": "русская псовая борзая",
       "alt": [
-       "борзая"
+       "борзая",
+       "псовая",
+       "русская борзая",
+       "псовая борзая",
+       "борзой",
+       "borzoi"
       ],
       "img": "img/dog-breeds/9.jpg",
       "credit": "Pleple2000, CC BY-SA 4.0",
