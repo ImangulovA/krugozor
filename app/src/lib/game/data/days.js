@@ -3308,33 +3308,33 @@ export const DAYS = [
     "title": "Как звали раньше",
     "section": "География",
     "engine": "pairs",
-    "prompt": "Сопоставьте советское название города с нынешним.",
+    "prompt": "Сопоставьте старое название города с нынешним.",
     "left": [
-     "Горький",
-     "Куйбышев",
-     "Свердловск",
-     "Калинин",
+     "Сайгон",
+     "Леопольдвиль",
+     "Батавия",
+     "Данциг",
      "Молотов",
      "Фрунзе",
      "Сталинабад",
-     "Орджоникидзе",
-     "Жданов",
-     "Ворошиловград"
+     "Урга",
+     "Эдо",
+     "Смирна"
     ],
     "right": [
-     "Нижний Новгород",
-     "Самара",
-     "Екатеринбург",
-     "Тверь",
+     "Хошимин",
+     "Киншаса",
+     "Джакарта",
+     "Гданьск",
      "Пермь",
      "Бишкек",
      "Душанбе",
-     "Владикавказ",
-     "Мариуполь",
-     "Луганск"
+     "Улан-Батор",
+     "Токио",
+     "Измир"
     ],
     "cols": [
-     "Советское название",
+     "Старое название",
      "Нынешнее"
     ],
     "lorder": [
@@ -3369,28 +3369,28 @@ export const DAYS = [
     "engine": "pairs",
     "prompt": "Сопоставьте мем с первоисточником.",
     "left": [
-     "«Денег нет, но вы держитесь»",
+     "Nyan Cat",
      "Ждун",
-     "«Превед, медвед!»",
-     "«Я календарь переверну»",
+     "Сердитый кот (Grumpy Cat)",
+     "Кермит пьёт чай («But that's none of my business»)",
      "«Карл!»",
-     "пёс в горящей комнате («This is fine»)",
-     "лягушонок Пепе",
-     "Doge",
-     "Гарольд, скрывающий боль",
-     "Trollface"
+     "парень оглядывается на другую девушку",
+     "женщина кричит на кота",
+     "танец с гробом",
+     "«Йожин с бажин»",
+     "«Заткнись и возьми мои деньги!»"
     ],
     "right": [
-     "Медведев, Крым, 2016",
+     "анимация Кристофера Торреса, 2011",
      "скульптура Маргрит ван Бреворт",
-     "картина Джона Лури",
-     "Шуфутинский, «3 сентября»",
+     "кошка по кличке Тардар Соус",
+     "реклама чая Lipton",
      "«Ходячие мертвецы» / The Walking Dead",
-     "веб-комикс К. С. Грина, 2013",
-     "комикс Мэтта Фьюри",
-     "сиба-ину Кабосу",
-     "стоковые фото Андраша Арато",
-     "рисунок в Paint, 2008"
+     "стоковое фото Антонио Гильема",
+     "реалити-шоу «Настоящие домохозяйки Беверли-Хиллз»",
+     "похоронная команда из Ганы",
+     "чешская песня Ивана Младека, 1978",
+     "мультсериал «Футурама»"
     ],
     "cols": [
      "Мем",
@@ -3422,63 +3422,52 @@ export const DAYS = [
     ]
    },
    {
-    "id": "native-or-loan",
-    "title": "Свои или чужие?",
+    "id": "charades",
+    "title": "Шарады",
     "section": "Язык",
-    "engine": "groups",
-    "prompt": "Какие слова исконно русские (славянские), а какие заимствованы?",
-    "labels": [
-     "Заимствованы",
-     "Свои"
-    ],
-    "cards": [
+    "engine": "input",
+    "prompt": "Слово склеено из двух слов. Дано значение целого и подсказки к половинкам.",
+    "note": "кит + ель, бар + сук, вино + град, пар + ад, кол + ода, пол + оса, бал + кон (кон -- партия в игре), газ + ель, сто + лица, ком + ар (ар -- сотка).",
+    "items": [
      {
-      "t": "огурец",
-      "g": 0
+      "q": "мундир = зверь + дерево",
+      "a": "китель"
      },
      {
-      "t": "облако",
-      "g": 1
+      "q": "зверь = заведение + ветка",
+      "a": "барсук"
      },
      {
-      "t": "сердце",
-      "g": 1
+      "q": "ягода = напиток + осадки",
+      "a": "виноград"
      },
      {
-      "t": "свёкла",
-      "g": 0
+      "q": "шествие = испарение + преисподняя",
+      "a": "парад"
      },
      {
-      "t": "вчера",
-      "g": 1
+      "q": "карты = палка + стихотворение",
+      "a": "колода"
      },
      {
-      "t": "ладонь",
-      "g": 1
+      "q": "линия = гендер + насекомое",
+      "a": "полоса"
      },
      {
-      "t": "лошадь",
-      "g": 0
+      "q": "выступ дома = танцы + раунд",
+      "a": "балкон"
      },
      {
-      "t": "тетрадь",
-      "g": 0
+      "q": "антилопа = топливо + дерево",
+      "a": "газель"
      },
      {
-      "t": "берёза",
-      "g": 1
+      "q": "главный город = сотня + физиономии",
+      "a": "столица"
      },
      {
-      "t": "сундук",
-      "g": 0
-     },
-     {
-      "t": "карандаш",
-      "g": 0
-     },
-     {
-      "t": "медведь",
-      "g": 1
+      "q": "кровопийца = сгусток + сотка",
+      "a": "комар"
      }
     ]
    },
@@ -3495,39 +3484,11 @@ export const DAYS = [
     ],
     "cards": [
      {
-      "t": "гольф",
-      "g": 0
-     },
-     {
-      "t": "крикет",
-      "g": 1
-     },
-     {
-      "t": "скалолазание",
-      "g": 0
-     },
-     {
-      "t": "лакросс",
-      "g": 1
-     },
-     {
-      "t": "брейкинг",
-      "g": 0
-     },
-     {
       "t": "скейтбординг",
       "g": 0
      },
      {
       "t": "бейсбол",
-      "g": 1
-     },
-     {
-      "t": "карате",
-      "g": 1
-     },
-     {
-      "t": "сквош",
       "g": 1
      },
      {
@@ -3539,8 +3500,36 @@ export const DAYS = [
       "g": 0
      },
      {
+      "t": "лакросс",
+      "g": 1
+     },
+     {
+      "t": "карате",
+      "g": 1
+     },
+     {
+      "t": "брейкинг",
+      "g": 0
+     },
+     {
       "t": "сёрфинг",
       "g": 0
+     },
+     {
+      "t": "сквош",
+      "g": 1
+     },
+     {
+      "t": "гольф",
+      "g": 0
+     },
+     {
+      "t": "скалолазание",
+      "g": 0
+     },
+     {
+      "t": "крикет",
+      "g": 1
      }
     ]
    }
@@ -3572,11 +3561,11 @@ export const DAYS = [
       "g": 1
      },
      {
-      "t": "Angie",
+      "t": "Tumbling Dice",
       "g": 1
      },
      {
-      "t": "Sympathy for the Devil",
+      "t": "19th Nervous Breakdown",
       "g": 1
      },
      {
@@ -3600,11 +3589,11 @@ export const DAYS = [
       "g": 1
      },
      {
-      "t": "Help!",
+      "t": "Day Tripper",
       "g": 0
      },
      {
-      "t": "Come Together",
+      "t": "Dear Prudence",
       "g": 0
      }
     ]
@@ -3677,26 +3666,26 @@ export const DAYS = [
     "left": [
      "Рубикон",
      "Березина",
-     "Калка",
+     "Ялу",
      "Янцзы",
      "Делавэр",
      "Сомма",
-     "Угра",
-     "Нева",
+     "Висла",
+     "Бойн",
      "Иордан",
-     "Эльба"
+     "Литтл-Бигхорн"
     ],
     "right": [
      "Цезарь начинает гражданскую войну",
      "переправа отступающего Наполеона",
-     "первая битва Руси с монголами",
+     "Китай вступает в Корейскую войну",
      "72-летний Мао Цзэдун переплывает реку",
      "рождественская переправа Вашингтона",
      "первые танки в бою",
-     "конец ордынского ига",
-     "победа Александра над шведами",
+     "поляки останавливают Красную армию у Варшавы",
+     "Вильгельм Оранский побеждает Якова II",
      "крещение Иисуса",
-     "встреча советских и американских войск в 1945-м"
+     "разгром отряда Кастера"
     ],
     "cols": [
      "Река",
@@ -3731,132 +3720,110 @@ export const DAYS = [
     "id": "bird-reveal",
     "title": "Птичий двор",
     "section": "Природа",
-    "engine": "reveal",
-    "prompt": "Угадайте птицу по фрагменту фото.",
-    "mode": "zoom",
-    "items": [
+    "engine": "pairs",
+    "prompt": "Сопоставьте птицу с названием.",
+    "left": [
+     "Картинка 1",
+     "Картинка 2",
+     "Картинка 3",
+     "Картинка 4",
+     "Картинка 5",
+     "Картинка 6",
+     "Картинка 7",
+     "Картинка 8",
+     "Картинка 9",
+     "Картинка 10"
+    ],
+    "right": [
+     "свиристель",
+     "удод",
+     "снегирь",
+     "зимородок",
+     "сойка",
+     "тупик",
+     "тукан",
+     "клёст",
+     "филин",
+     "щегол"
+    ],
+    "cols": [
+     "Фото",
+     "Птица"
+    ],
+    "lorder": [
+     8,
+     9,
+     6,
+     5,
+     0,
+     2,
+     1,
+     3,
+     7,
+     4
+    ],
+    "rorder": [
+     0,
+     3,
+     8,
+     1,
+     6,
+     9,
+     4,
+     7,
+     5,
+     2
+    ],
+    "pics": [
      {
-      "q": "Картинка 1",
-      "a": "свиристель",
       "img": "img/bird-reveal/0.jpg",
       "credit": "Tatiana Bulyonkova from Novosibirsk, Russia, CC BY-SA 2.0",
-      "link": "https://commons.wikimedia.org/wiki/File:Bombycilla_garrulus,_Novosibirsk_1.jpg",
-      "crops": [
-       2.4,
-       1.7,
-       1.25
-      ]
+      "link": "https://commons.wikimedia.org/wiki/File:Bombycilla_garrulus,_Novosibirsk_1.jpg"
      },
      {
-      "q": "Картинка 2",
-      "a": "удод",
       "img": "img/bird-reveal/1.jpg",
       "credit": "Greg Schechter from San Francisco, USA, CC BY 2.0",
-      "link": "https://commons.wikimedia.org/wiki/File:Israel._Eurasian_Hoopoe_(6497645007).jpg",
-      "crops": [
-       2.4,
-       1.7,
-       1.25
-      ]
+      "link": "https://commons.wikimedia.org/wiki/File:Israel._Eurasian_Hoopoe_(6497645007).jpg"
      },
      {
-      "q": "Картинка 3",
-      "a": "снегирь",
       "img": "img/bird-reveal/2.jpg",
       "credit": "Francis Franklin, CC BY-SA 3.0",
-      "link": "https://commons.wikimedia.org/wiki/File:Bullfinch_male.jpg",
-      "crops": [
-       2.4,
-       1.7,
-       1.25
-      ]
+      "link": "https://commons.wikimedia.org/wiki/File:Bullfinch_male.jpg"
      },
      {
-      "q": "Картинка 4",
-      "a": "зимородок",
       "img": "img/bird-reveal/3.jpg",
       "credit": "Tony Wood, CC BY 2.0",
-      "link": "https://commons.wikimedia.org/wiki/File:Alcedo_atthis_-England-8_(cropped).jpg",
-      "crops": [
-       2.4,
-       1.7,
-       1.25
-      ]
+      "link": "https://commons.wikimedia.org/wiki/File:Alcedo_atthis_-England-8_(cropped).jpg"
      },
      {
-      "q": "Картинка 5",
-      "a": "сойка",
       "img": "img/bird-reveal/4.jpg",
       "credit": "Luc Viatour, CC BY-SA 3.0",
-      "link": "https://commons.wikimedia.org/wiki/File:Garrulus_glandarius_1_Luc_Viatour.jpg",
-      "crops": [
-       2.4,
-       1.7,
-       1.25
-      ]
+      "link": "https://commons.wikimedia.org/wiki/File:Garrulus_glandarius_1_Luc_Viatour.jpg"
      },
      {
-      "q": "Картинка 6",
-      "a": "тупик",
-      "alt": [
-       "атлантический тупик"
-      ],
       "img": "img/bird-reveal/5.jpg",
       "credit": "Charles J. Sharp, CC BY-SA 4.0",
-      "link": "https://commons.wikimedia.org/wiki/File:Puffin_(Fratercula_arctica).jpg",
-      "crops": [
-       2.4,
-       1.7,
-       1.25
-      ]
+      "link": "https://commons.wikimedia.org/wiki/File:Puffin_(Fratercula_arctica).jpg"
      },
      {
-      "q": "Картинка 7",
-      "a": "тукан",
       "img": "img/bird-reveal/6.jpg",
       "credit": "Giles Laurent, CC BY-SA 4.0",
-      "link": "https://commons.wikimedia.org/wiki/File:006_Toco_toucan_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent_(cropped).jpg",
-      "crops": [
-       2.4,
-       1.7,
-       1.25
-      ]
+      "link": "https://commons.wikimedia.org/wiki/File:006_Toco_toucan_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent_(cropped).jpg"
      },
      {
-      "q": "Картинка 8",
-      "a": "клёст",
       "img": "img/bird-reveal/7.jpg",
       "credit": "Elaine R. Wilson, www.naturespicsonline.com, CC BY-SA 3.0",
-      "link": "https://commons.wikimedia.org/wiki/File:Red_Crossbills_(Male).jpg",
-      "crops": [
-       2.4,
-       1.7,
-       1.25
-      ]
+      "link": "https://commons.wikimedia.org/wiki/File:Red_Crossbills_(Male).jpg"
      },
      {
-      "q": "Картинка 9",
-      "a": "филин",
       "img": "img/bird-reveal/8.jpg",
       "credit": "Martin Mecnarowski (http://www.photomecan.eu/), CC BY-SA 3.0",
-      "link": "https://commons.wikimedia.org/wiki/File:Bubo_bubo_3_(Martin_Mecnarowski).jpg",
-      "crops": [
-       1.89,
-       1.7,
-       1.25
-      ]
+      "link": "https://commons.wikimedia.org/wiki/File:Bubo_bubo_3_(Martin_Mecnarowski).jpg"
      },
      {
-      "q": "Картинка 10",
-      "a": "щегол",
       "img": "img/bird-reveal/9.jpg",
       "credit": "Giles Laurent, CC BY-SA 4.0",
-      "link": "https://commons.wikimedia.org/wiki/File:072_Wild_European_goldfinch_at_the_Parc_Jura_vaudois_Photo_by_Giles_Laurent.jpg",
-      "crops": [
-       2.4,
-       1.7,
-       1.25
-      ]
+      "link": "https://commons.wikimedia.org/wiki/File:072_Wild_European_goldfinch_at_the_Parc_Jura_vaudois_Photo_by_Giles_Laurent.jpg"
      }
     ],
     "images": "Викисклад, CC BY / CC BY-SA"
@@ -3866,34 +3833,34 @@ export const DAYS = [
  {
   "puzzles": [
    {
-    "id": "double-role-ru",
-    "title": "Двойная роль: СССР",
+    "id": "double-role-world",
+    "title": "Двойная роль: мир",
     "section": "Масс-культура",
     "engine": "pairs",
-    "prompt": "Две роли (включая озвучку) — один актёр.",
+    "prompt": "Две роли — один актёр.",
     "left": [
-     "Доцент + Винни-Пух",
-     "Волк из «Ну, погоди!» + Лёлик",
-     "Козодоев + Остап Бендер",
-     "Шерлок Холмс + Карлсон",
-     "Ипполит + Иван Грозный",
-     "Штирлиц + Андрей Болконский",
-     "Трус + Хмырь",
-     "Балбес + Горбунков",
-     "Шелленберг + кот Матроскин",
-     "Шпак + Хома Брут"
+     "Сириус Блэк + комиссар Гордон",
+     "Росомаха + Жан Вальжан",
+     "Гэндальф + Магнето",
+     "Джокер + Джонни Кэш",
+     "Бэтмен + Патрик Бейтман",
+     "доктор Хаус + Берти Вустер",
+     "Шерлок + Доктор Стрэндж",
+     "Галадриэль + Елизавета I",
+     "Форрест Гамп + Вуди (голос)",
+     "Джеймс Бонд + Вильгельм Баскервильский"
     ],
     "right": [
-     "Евгений Леонов",
-     "Анатолий Папанов",
-     "Андрей Миронов",
-     "Василий Ливанов",
-     "Юрий Яковлев",
-     "Вячеслав Тихонов",
-     "Георгий Вицин",
-     "Юрий Никулин",
-     "Олег Табаков",
-     "Леонид Куравлёв"
+     "Гэри Олдман",
+     "Хью Джекман",
+     "Иэн Маккеллен",
+     "Хоакин Феникс",
+     "Кристиан Бейл",
+     "Хью Лори",
+     "Бенедикт Камбербэтч",
+     "Кейт Бланшетт",
+     "Том Хэнкс",
+     "Шон Коннери"
     ],
     "cols": [
      "Две роли",
@@ -3928,76 +3895,107 @@ export const DAYS = [
     "id": "country-silhouette",
     "title": "Силуэт страны",
     "section": "География",
-    "engine": "reveal",
-    "prompt": "Угадайте страну по очертаниям.",
-    "mode": "full",
-    "items": [
+    "engine": "pairs",
+    "prompt": "Сопоставьте очертания со страной.",
+    "left": [
+     "Картинка 1",
+     "Картинка 2",
+     "Картинка 3",
+     "Картинка 4",
+     "Картинка 5",
+     "Картинка 6",
+     "Картинка 7",
+     "Картинка 8",
+     "Картинка 9",
+     "Картинка 10"
+    ],
+    "right": [
+     "Мадагаскар",
+     "Монголия",
+     "Норвегия",
+     "Италия",
+     "Чили",
+     "Япония",
+     "Индия",
+     "Вьетнам",
+     "Новая Зеландия",
+     "Египет"
+    ],
+    "cols": [
+     "Очертания",
+     "Страна"
+    ],
+    "lorder": [
+     4,
+     2,
+     6,
+     8,
+     7,
+     1,
+     0,
+     5,
+     3,
+     9
+    ],
+    "rorder": [
+     1,
+     6,
+     9,
+     3,
+     8,
+     4,
+     7,
+     0,
+     5,
+     2
+    ],
+    "pics": [
      {
-      "q": "Картинка 1",
-      "a": "Мадагаскар",
       "img": "img/country-silhouette/0.png",
       "credit": "Natural Earth, общественное достояние",
       "link": "https://www.naturalearthdata.com/"
      },
      {
-      "q": "Картинка 2",
-      "a": "Монголия",
       "img": "img/country-silhouette/1.png",
       "credit": "Natural Earth, общественное достояние",
       "link": "https://www.naturalearthdata.com/"
      },
      {
-      "q": "Картинка 3",
-      "a": "Норвегия",
       "img": "img/country-silhouette/2.png",
       "credit": "Natural Earth, общественное достояние",
       "link": "https://www.naturalearthdata.com/"
      },
      {
-      "q": "Картинка 4",
-      "a": "Италия",
       "img": "img/country-silhouette/3.png",
       "credit": "Natural Earth, общественное достояние",
       "link": "https://www.naturalearthdata.com/"
      },
      {
-      "q": "Картинка 5",
-      "a": "Чили",
       "img": "img/country-silhouette/4.png",
       "credit": "Natural Earth, общественное достояние",
       "link": "https://www.naturalearthdata.com/"
      },
      {
-      "q": "Картинка 6",
-      "a": "Япония",
       "img": "img/country-silhouette/5.png",
       "credit": "Natural Earth, общественное достояние",
       "link": "https://www.naturalearthdata.com/"
      },
      {
-      "q": "Картинка 7",
-      "a": "Индия",
       "img": "img/country-silhouette/6.png",
       "credit": "Natural Earth, общественное достояние",
       "link": "https://www.naturalearthdata.com/"
      },
      {
-      "q": "Картинка 8",
-      "a": "Вьетнам",
       "img": "img/country-silhouette/7.png",
       "credit": "Natural Earth, общественное достояние",
       "link": "https://www.naturalearthdata.com/"
      },
      {
-      "q": "Картинка 9",
-      "a": "Новая Зеландия",
       "img": "img/country-silhouette/8.png",
       "credit": "Natural Earth, общественное достояние",
       "link": "https://www.naturalearthdata.com/"
      },
      {
-      "q": "Картинка 10",
-      "a": "Египет",
       "img": "img/country-silhouette/9.png",
       "credit": "Natural Earth, общественное достояние",
       "link": "https://www.naturalearthdata.com/"
@@ -4017,35 +4015,19 @@ export const DAYS = [
     ],
     "cards": [
      {
-      "t": "железо",
-      "g": 1
-     },
-     {
-      "t": "галлий",
-      "g": 0
-     },
-     {
       "t": "алюминий",
       "g": 1
      },
      {
-      "t": "олово",
-      "g": 0
+      "t": "медь",
+      "g": 1
      },
      {
       "t": "сера",
       "g": 0
      },
      {
-      "t": "цинк",
-      "g": 1
-     },
-     {
-      "t": "золото",
-      "g": 1
-     },
-     {
-      "t": "пчелиный воск",
+      "t": "сахар",
       "g": 0
      },
      {
@@ -4053,11 +4035,27 @@ export const DAYS = [
       "g": 1
      },
      {
-      "t": "сахар",
+      "t": "пчелиный воск",
       "g": 0
      },
      {
-      "t": "медь",
+      "t": "цинк",
+      "g": 1
+     },
+     {
+      "t": "железо",
+      "g": 1
+     },
+     {
+      "t": "олово",
+      "g": 0
+     },
+     {
+      "t": "галлий",
+      "g": 0
+     },
+     {
+      "t": "золото",
       "g": 1
      },
      {
@@ -4067,64 +4065,51 @@ export const DAYS = [
     ]
    },
    {
-    "id": "russian-in-english",
-    "title": "Русский след в английском",
+    "id": "three-in-one",
+    "title": "Три в одном",
     "section": "Язык",
-    "engine": "groups",
-    "prompt": "Какие английские слова пришли из русского?",
-    "note": "robot и pistol — из чешского, coach и paprika — из венгерского, vampire — из сербского, horde — из тюркских.",
-    "labels": [
-     "Из русского",
-     "Не из русского"
-    ],
-    "cards": [
+    "engine": "input",
+    "prompt": "Три значения одного слова. Какого?",
+    "items": [
      {
-      "t": "coach",
-      "g": 1
+      "q": "щенок · курок · @",
+      "a": "собачка"
      },
      {
-      "t": "troika",
-      "g": 0
+      "q": "рука · художник · виноград",
+      "a": "кисть"
      },
      {
-      "t": "pogrom",
-      "g": 0
+      "q": "причёска · каблук · колкость",
+      "a": "шпилька"
      },
      {
-      "t": "mammoth",
-      "g": 0
+      "q": "дерево · ружьё · шахта",
+      "a": "ствол"
      },
      {
-      "t": "paprika",
-      "g": 1
+      "q": "комета · очередь · сессия",
+      "a": "хвост"
      },
      {
-      "t": "babushka",
-      "g": 0
+      "q": "рот · речь · пленный",
+      "a": "язык"
      },
      {
-      "t": "intelligentsia",
-      "g": 0
+      "q": "рубашка · река · пожарный",
+      "a": "рукав"
      },
      {
-      "t": "vampire",
-      "g": 1
+      "q": "петух · волна · горы",
+      "a": "гребень"
      },
      {
-      "t": "pistol",
-      "g": 1
+      "q": "зуб · слово · уравнение",
+      "a": "корень"
      },
      {
-      "t": "horde",
-      "g": 1
-     },
-     {
-      "t": "sputnik",
-      "g": 0
-     },
-     {
-      "t": "robot",
-      "g": 1
+      "q": "моллюск · мойка · ухо",
+      "a": "раковина"
      }
     ]
    }
@@ -4198,159 +4183,110 @@ export const DAYS = [
     "id": "writer-portrait",
     "title": "Портрет писателя",
     "section": "Искусство и спорт",
-    "engine": "reveal",
-    "prompt": "Угадайте писателя по фрагменту портрета.",
-    "mode": "zoom",
-    "items": [
+    "engine": "pairs",
+    "prompt": "Сопоставьте портрет с писателем.",
+    "left": [
+     "Картинка 1",
+     "Картинка 2",
+     "Картинка 3",
+     "Картинка 4",
+     "Картинка 5",
+     "Картинка 6",
+     "Картинка 7",
+     "Картинка 8",
+     "Картинка 9",
+     "Картинка 10"
+    ],
+    "right": [
+     "Вирджиния Вулф",
+     "Фёдор Достоевский",
+     "Антон Чехов",
+     "Жюль Верн",
+     "Франц Кафка",
+     "Виктор Гюго",
+     "Марк Твен",
+     "Эрнест Хемингуэй",
+     "Оскар Уайльд",
+     "Чарльз Диккенс"
+    ],
+    "cols": [
+     "Портрет",
+     "Писатель"
+    ],
+    "lorder": [
+     4,
+     6,
+     7,
+     0,
+     8,
+     1,
+     9,
+     5,
+     2,
+     3
+    ],
+    "rorder": [
+     8,
+     5,
+     3,
+     1,
+     6,
+     0,
+     2,
+     9,
+     7,
+     4
+    ],
+    "pics": [
      {
-      "q": "Картинка 1",
-      "a": "Вирджиния Вулф",
-      "alt": [
-       "Вулф"
-      ],
       "img": "img/writer-portrait/0.jpg",
       "credit": "George Charles Beresford / Adam Cuerden, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:George_Charles_Beresford_-_Virginia_Woolf_in_1902_-_Restoration.jpg",
-      "crops": [
-       2.4,
-       1.7,
-       1.25
-      ]
+      "link": "https://commons.wikimedia.org/wiki/File:George_Charles_Beresford_-_Virginia_Woolf_in_1902_-_Restoration.jpg"
      },
      {
-      "q": "Картинка 2",
-      "a": "Фёдор Достоевский",
-      "alt": [
-       "Достоевский"
-      ],
       "img": "img/writer-portrait/1.jpg",
       "credit": "Vasily Perov, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Vasily_Perov_-_%D0%9F%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82_%D0%A4.%D0%9C.%D0%94%D0%BE%D1%81%D1%82%D0%BE%D0%B5%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_-_Google_Art_Project.jpg",
-      "crops": [
-       2.4,
-       1.7,
-       1.25
-      ]
+      "link": "https://commons.wikimedia.org/wiki/File:Vasily_Perov_-_%D0%9F%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82_%D0%A4.%D0%9C.%D0%94%D0%BE%D1%81%D1%82%D0%BE%D0%B5%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_-_Google_Art_Project.jpg"
      },
      {
-      "q": "Картинка 3",
-      "a": "Антон Чехов",
-      "alt": [
-       "Чехов"
-      ],
       "img": "img/writer-portrait/2.jpg",
       "credit": "V. Chekhovskii, Moscow, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Anton_Chekhov_1889.jpg",
-      "crops": [
-       2.25,
-       1.7,
-       1.25
-      ]
+      "link": "https://commons.wikimedia.org/wiki/File:Anton_Chekhov_1889.jpg"
      },
      {
-      "q": "Картинка 4",
-      "a": "Жюль Верн",
-      "alt": [
-       "Верн"
-      ],
       "img": "img/writer-portrait/3.jpg",
       "credit": "Étienne Carjat / Adam Cuerden, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Jules_Verne_by_%C3%89tienne_Carjat.jpg",
-      "crops": [
-       2.4,
-       1.7,
-       1.25
-      ]
+      "link": "https://commons.wikimedia.org/wiki/File:Jules_Verne_by_%C3%89tienne_Carjat.jpg"
      },
      {
-      "q": "Картинка 5",
-      "a": "Франц Кафка",
-      "alt": [
-       "Кафка"
-      ],
       "img": "img/writer-portrait/4.jpg",
       "credit": "Unknown photographer, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Franz_Kafka,_1923.jpg",
-      "crops": [
-       2.4,
-       1.7,
-       1.25
-      ]
+      "link": "https://commons.wikimedia.org/wiki/File:Franz_Kafka,_1923.jpg"
      },
      {
-      "q": "Картинка 6",
-      "a": "Виктор Гюго",
-      "alt": [
-       "Гюго"
-      ],
       "img": "img/writer-portrait/5.jpg",
       "credit": "Étienne Carjat, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Victor_Hugo_by_%C3%89tienne_Carjat_1876_-_full.jpg",
-      "crops": [
-       2.4,
-       1.7,
-       1.25
-      ]
+      "link": "https://commons.wikimedia.org/wiki/File:Victor_Hugo_by_%C3%89tienne_Carjat_1876_-_full.jpg"
      },
      {
-      "q": "Картинка 7",
-      "a": "Марк Твен",
-      "alt": [
-       "Твен"
-      ],
       "img": "img/writer-portrait/6.jpg",
       "credit": "A.F. Bradley, New York, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Mark_Twain_by_AF_Bradley_(cropped_2).jpg",
-      "crops": [
-       1.67,
-       1.67,
-       1.25
-      ]
+      "link": "https://commons.wikimedia.org/wiki/File:Mark_Twain_by_AF_Bradley_(cropped_2).jpg"
      },
      {
-      "q": "Картинка 8",
-      "a": "Эрнест Хемингуэй",
-      "alt": [
-       "Хемингуэй"
-      ],
       "img": "img/writer-portrait/7.jpg",
       "credit": "Lloyd Arnold, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:ErnestHemingway.jpg",
-      "crops": [
-       2.4,
-       1.7,
-       1.25
-      ]
+      "link": "https://commons.wikimedia.org/wiki/File:ErnestHemingway.jpg"
      },
      {
-      "q": "Картинка 9",
-      "a": "Оскар Уайльд",
-      "alt": [
-       "Уайльд"
-      ],
       "img": "img/writer-portrait/8.jpg",
       "credit": "Napoleon Sarony / Adam Cuerden, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Oscar_Wilde_by_Napoleon_Sarony._Three-quarter-length_photograph,_seated_(cropped).jpg",
-      "crops": [
-       2.4,
-       1.7,
-       1.25
-      ]
+      "link": "https://commons.wikimedia.org/wiki/File:Oscar_Wilde_by_Napoleon_Sarony._Three-quarter-length_photograph,_seated_(cropped).jpg"
      },
      {
-      "q": "Картинка 10",
-      "a": "Чарльз Диккенс",
-      "alt": [
-       "Диккенс"
-      ],
       "img": "img/writer-portrait/9.jpg",
       "credit": "Jeremiah Gurney, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Dickens_Gurney_head.jpg",
-      "crops": [
-       1.81,
-       1.7,
-       1.25
-      ]
+      "link": "https://commons.wikimedia.org/wiki/File:Dickens_Gurney_head.jpg"
      }
     ],
     "images": "Википедия/Викисклад, свободные лицензии"
@@ -4372,7 +4308,23 @@ export const DAYS = [
       "g": 0
      },
      {
+      "t": "Уса",
+      "g": 1
+     },
+     {
       "t": "Хаски",
+      "g": 0
+     },
+     {
+      "t": "Кеть",
+      "g": 1
+     },
+     {
+      "t": "Сож",
+      "g": 1
+     },
+     {
+      "t": "Мияги",
       "g": 0
      },
      {
@@ -4384,14 +4336,6 @@ export const DAYS = [
       "g": 0
      },
      {
-      "t": "Уса",
-      "g": 1
-     },
-     {
-      "t": "Тым",
-      "g": 1
-     },
-     {
       "t": "Гуф",
       "g": 0
      },
@@ -4400,20 +4344,12 @@ export const DAYS = [
       "g": 0
      },
      {
-      "t": "Сож",
-      "g": 1
-     },
-     {
-      "t": "Кеть",
-      "g": 1
-     },
-     {
       "t": "Мста",
       "g": 1
      },
      {
-      "t": "Мияги",
-      "g": 0
+      "t": "Тым",
+      "g": 1
      }
     ]
    },
@@ -4421,81 +4357,59 @@ export const DAYS = [
     "id": "banknotes",
     "title": "Кто на купюре",
     "section": "История",
-    "engine": "input",
-    "prompt": "Кто изображён на этой банкноте?",
-    "items": [
-     {
-      "q": "20 шведских крон",
-      "a": "Астрид Линдгрен",
-      "alt": [
-       "Линдгрен"
-      ]
-     },
-     {
-      "q": "5 долларов США",
-      "a": "Авраам Линкольн",
-      "alt": [
-       "Линкольн"
-      ]
-     },
-     {
-      "q": "10 долларов США",
-      "a": "Александр Гамильтон",
-      "alt": [
-       "Гамильтон"
-      ]
-     },
-     {
-      "q": "20 долларов США",
-      "a": "Эндрю Джексон",
-      "alt": [
-       "Джексон"
-      ]
-     },
-     {
-      "q": "50 долларов США",
-      "a": "Улисс Грант",
-      "alt": [
-       "Грант"
-      ]
-     },
-     {
-      "q": "500 индийских рупий",
-      "a": "Ганди",
-      "alt": [
-       "Махатма Ганди",
-       "Мохандас Ганди"
-      ]
-     },
-     {
-      "q": "5 фунтов (на обороте)",
-      "a": "Уинстон Черчилль",
-      "alt": [
-       "Черчилль"
-      ]
-     },
-     {
-      "q": "10 фунтов (на обороте)",
-      "a": "Джейн Остин",
-      "alt": [
-       "Остин"
-      ]
-     },
-     {
-      "q": "20 фунтов (на обороте)",
-      "a": "Уильям Тёрнер",
-      "alt": [
-       "Тёрнер",
-       "Тернер"
-      ]
-     },
-     {
-      "q": "50 фунтов (на обороте)",
-      "a": "Алан Тьюринг",
-      "alt": [
-       "Тьюринг"
-      ]
-     }
+    "engine": "pairs",
+    "prompt": "Сопоставьте банкноту с тем, кто на ней изображён.",
+    "left": [
+     "20 шведских крон",
+     "10 долларов США",
+     "50 фунтов",
+     "200 чешских крон",
+     "10 000 южнокорейских вон",
+     "500 мексиканских песо",
+     "5 новозеландских долларов",
+     "100 сербских динаров",
+     "50 000 колумбийских песо",
+     "5000 японских иен"
+    ],
+    "right": [
+     "Астрид Линдгрен",
+     "Александр Гамильтон",
+     "Алан Тьюринг",
+     "Ян Амос Коменский",
+     "король Седжон",
+     "Бенито Хуарес",
+     "Эдмунд Хиллари",
+     "Никола Тесла",
+     "Габриэль Гарсиа Маркес",
+     "Цуда Умэко"
+    ],
+    "cols": [
+     "Банкнота",
+     "Кто на ней"
+    ],
+    "lorder": [
+     7,
+     1,
+     3,
+     4,
+     6,
+     8,
+     0,
+     9,
+     5,
+     2
+    ],
+    "rorder": [
+     1,
+     7,
+     3,
+     6,
+     0,
+     4,
+     8,
+     2,
+     5,
+     9
     ]
    }
   ]
@@ -4503,60 +4417,85 @@ export const DAYS = [
  {
   "puzzles": [
    {
-    "id": "he-and-she",
-    "title": "Он и она",
+    "id": "blends",
+    "title": "Слова-кентавры",
     "section": "Язык",
     "engine": "input",
-    "prompt": "Назовите пару: самку для самца или самца для самки.",
+    "prompt": "Слово склеено из двух (или трёх). Даны половинки в переводе: назовите целое.",
+    "note": "Тетрис: Алексей Пажитнов сложил «тетрамино» (фигуры из четырёх квадратов) и теннис. Покемон: Pocket Monsters. Пиксель: picture element.",
     "items": [
      {
-      "q": "тетерев → ?",
-      "a": "тетёрка",
+      "q": "модулятор + демодулятор",
+      "a": "модем",
       "alt": [
-       "тетерка"
+       "modem"
       ]
      },
      {
-      "q": "утка → ?",
-      "a": "селезень"
-     },
-     {
-      "q": "лось → ?",
-      "a": "лосиха"
-     },
-     {
-      "q": "индюк → ?",
-      "a": "индейка",
+      "q": "лев + тигрица",
+      "a": "лигр",
       "alt": [
-       "индюшка"
+       "лайгер",
+       "liger"
       ]
      },
      {
-      "q": "кобыла → ?",
-      "a": "жеребец"
-     },
-     {
-      "q": "кабан → ?",
-      "a": "свинья",
+      "q": "карман + монстр",
+      "a": "покемон",
       "alt": [
-       "кабаниха"
+       "покемоны",
+       "pokemon"
       ]
      },
      {
-      "q": "овца → ?",
-      "a": "баран"
+      "q": "четыре + теннис",
+      "a": "тетрис",
+      "alt": [
+       "tetris"
+      ]
      },
      {
-      "q": "глухарь → ?",
-      "a": "глухарка"
+      "q": "картинка + элемент",
+      "a": "пиксель",
+      "alt": [
+       "пиксел",
+       "pixel"
+      ]
      },
      {
-      "q": "пчела-матка → ?",
-      "a": "трутень"
+      "q": "завтрак + обед",
+      "a": "бранч",
+      "alt": [
+       "brunch"
+      ]
      },
      {
-      "q": "корова → ?",
-      "a": "бык"
+      "q": "Британия + выход",
+      "a": "брексит",
+      "alt": [
+       "brexit"
+      ]
+     },
+     {
+      "q": "мотор + педали",
+      "a": "мопед",
+      "alt": [
+       "moped"
+      ]
+     },
+     {
+      "q": "испанский + английский",
+      "a": "спанглиш",
+      "alt": [
+       "spanglish"
+      ]
+     },
+     {
+      "q": "Оксфорд + Кембридж",
+      "a": "Оксбридж",
+      "alt": [
+       "Oxbridge"
+      ]
      }
     ]
    },
@@ -4623,38 +4562,38 @@ export const DAYS = [
     ]
    },
    {
-    "id": "lost-in-translation",
-    "title": "Трудности перевода",
-    "section": "Масс-культура",
+    "id": "club-city",
+    "title": "Город клуба",
+    "section": "Искусство и спорт",
     "engine": "pairs",
-    "prompt": "Сопоставьте оригинальное название фильма с прокатным.",
+    "prompt": "Сопоставьте футбольный клуб с городом.",
     "left": [
-     "Die Hard",
-     "Some Like It Hot",
-     "Les Intouchables",
-     "The Hangover",
-     "Knocked Up",
-     "Hot Fuzz",
-     "Wedding Crashers",
-     "Forgetting Sarah Marshall",
-     "The Fast and the Furious",
-     "Lock, Stock and Two Smoking Barrels"
+     "«Ювентус»",
+     "«Бавария»",
+     "«Аякс»",
+     "«Бенфика»",
+     "«Фейеноорд»",
+     "«Селтик»",
+     "«Наполи»",
+     "«Галатасарай»",
+     "«Бока Хуниорс»",
+     "«Атлетик»"
     ],
     "right": [
-     "Крепкий орешек",
-     "В джазе только девушки",
-     "1+1",
-     "Мальчишник в Вегасе",
-     "Немножко беременна",
-     "Типа крутые легавые",
-     "Незваные гости",
-     "В пролёте",
-     "Форсаж",
-     "Карты, деньги, два ствола"
+     "Турин",
+     "Мюнхен",
+     "Амстердам",
+     "Лиссабон",
+     "Роттердам",
+     "Глазго",
+     "Неаполь",
+     "Стамбул",
+     "Буэнос-Айрес",
+     "Бильбао"
     ],
     "cols": [
-     "Оригинал",
-     "В прокате"
+     "Клуб",
+     "Город"
     ],
     "lorder": [
      9,
@@ -4833,47 +4772,72 @@ export const DAYS = [
     "title": "Цвет пропущен",
     "section": "Язык",
     "engine": "input",
-    "prompt": "Вставьте пропущенный цвет.",
+    "prompt": "Вставьте пропущенный цвет. Все десять цветов разные.",
     "items": [
      {
-      "q": "«___ дыра» — объект, из которого не вырваться даже свету",
-      "a": "чёрная"
+      "q": "«___ чулок» — учёная дама, которой не до нарядов",
+      "a": "синий"
      },
      {
-      "q": "«___ кардинал» — тайный правитель",
-      "a": "серый"
+      "q": "«___ мундиры» — жандармы у Лермонтова",
+      "a": "голубые",
+      "alt": [
+       "голубой"
+      ]
      },
      {
-      "q": "«___ ворона» — тот, кто не похож на остальных",
-      "a": "белая"
+      "q": "«___ дьявол» — золото, по Горькому",
+      "a": "жёлтый",
+      "alt": [
+       "желтый"
+      ]
      },
      {
-      "q": "«___ змий» — алкоголь",
-      "a": "зелёный"
+      "q": "«___ уголь» — энергия рек и водопадов",
+      "a": "белый"
      },
      {
-      "q": "«___ вещество» — то, чем думают",
-      "a": "серое"
+      "q": "«___ тоска» — смертельная скука",
+      "a": "зелёная",
+      "alt": [
+       "зеленая",
+       "зелёный",
+       "зеленый"
+      ]
      },
      {
-      "q": "«___ книга» — список редких видов",
-      "a": "красная"
+      "q": "«___ пиджак» — униформа «новых русских»",
+      "a": "малиновый"
      },
      {
-      "q": "«___ кровь» — аристократия",
-      "a": "голубая"
+      "q": "«___ сердце» — американская награда за ранение в бою",
+      "a": "пурпурное",
+      "alt": [
+       "пурпурный"
+      ]
      },
      {
-      "q": "«___ пресса» — бульварные газеты",
-      "a": "жёлтая"
+      "q": "«___ рыба» — в старину так звали осетра и белугу",
+      "a": "красная",
+      "alt": [
+       "красный"
+      ]
      },
      {
-      "q": "«___ золото» — нефть",
-      "a": "чёрное"
+      "q": "«___ рубашки» — штурмовики НСДАП",
+      "a": "коричневые",
+      "alt": [
+       "коричневый"
+      ]
      },
      {
-      "q": "«___ ночи» — летом в Петербурге",
-      "a": "белые"
+      "q": "«___ сотня» — монархисты-погромщики начала XX века",
+      "a": "чёрная",
+      "alt": [
+       "черная",
+       "чёрный",
+       "черный"
+      ]
      }
     ]
    },
@@ -4943,223 +4907,171 @@ export const DAYS = [
     "id": "composer-portrait",
     "title": "Портрет композитора",
     "section": "Музыка",
-    "engine": "reveal",
-    "prompt": "Угадайте композитора по фрагменту портрета.",
-    "mode": "zoom",
-    "items": [
+    "engine": "pairs",
+    "prompt": "Сопоставьте портрет с композитором.",
+    "left": [
+     "Картинка 1",
+     "Картинка 2",
+     "Картинка 3",
+     "Картинка 4",
+     "Картинка 5",
+     "Картинка 6",
+     "Картинка 7",
+     "Картинка 8",
+     "Картинка 9",
+     "Картинка 10"
+    ],
+    "right": [
+     "Ференц Лист",
+     "Эдвард Григ",
+     "Джакомо Пуччини",
+     "Густав Малер",
+     "Фредерик Шопен",
+     "Антонио Вивальди",
+     "Сергей Рахманинов",
+     "Джузеппе Верди",
+     "Рихард Вагнер",
+     "Иоганн Штраус"
+    ],
+    "cols": [
+     "Портрет",
+     "Композитор"
+    ],
+    "lorder": [
+     7,
+     8,
+     9,
+     4,
+     6,
+     3,
+     1,
+     2,
+     5,
+     0
+    ],
+    "rorder": [
+     1,
+     4,
+     5,
+     2,
+     6,
+     7,
+     8,
+     9,
+     3,
+     0
+    ],
+    "pics": [
      {
-      "q": "Картинка 1",
-      "a": "Ференц Лист",
-      "alt": [
-       "Лист"
-      ],
       "img": "img/composer-portrait/0.jpg",
       "credit": "Herman Biow, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Franz_Liszt_by_Herman_Biow-_1843.png",
-      "crops": [
-       1.67,
-       1.67,
-       1.25
-      ]
+      "link": "https://commons.wikimedia.org/wiki/File:Franz_Liszt_by_Herman_Biow-_1843.png"
      },
      {
-      "q": "Картинка 2",
-      "a": "Эдвард Григ",
-      "alt": [
-       "Григ"
-      ],
       "img": "img/composer-portrait/1.jpg",
       "credit": "Bergen Public Library Norway from Bergen, Norway, No restrictions",
-      "link": "https://commons.wikimedia.org/wiki/File:Edvard_Grieg_portrait_(cropped).jpg",
-      "crops": [
-       2.4,
-       1.7,
-       1.25
-      ]
+      "link": "https://commons.wikimedia.org/wiki/File:Edvard_Grieg_portrait_(cropped).jpg"
      },
      {
-      "q": "Картинка 3",
-      "a": "Джакомо Пуччини",
-      "alt": [
-       "Пуччини"
-      ],
       "img": "img/composer-portrait/2.jpg",
       "credit": "Miscellaneous Items in High Demand, PPOC, Library of Congress, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Giacomo_Puccini_LCCN2005685154_(1)_cropped.jpg",
-      "crops": [
-       2.4,
-       1.7,
-       1.25
-      ]
+      "link": "https://commons.wikimedia.org/wiki/File:Giacomo_Puccini_LCCN2005685154_(1)_cropped.jpg"
      },
      {
-      "q": "Картинка 4",
-      "a": "Густав Малер",
-      "alt": [
-       "Малер"
-      ],
       "img": "img/composer-portrait/3.jpg",
       "credit": "Either Aimé Dupont's, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Gustav_Mahler_1909_2.jpg",
-      "crops": [
-       2.36,
-       1.7,
-       1.25
-      ]
+      "link": "https://commons.wikimedia.org/wiki/File:Gustav_Mahler_1909_2.jpg"
      },
      {
-      "q": "Картинка 5",
-      "a": "Фредерик Шопен",
-      "alt": [
-       "Шопен"
-      ],
       "img": "img/composer-portrait/4.jpg",
       "credit": "Louis-Auguste Bisson, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Frederic_Chopin_photo.jpeg",
-      "crops": [
-       2.4,
-       1.7,
-       1.25
-      ]
+      "link": "https://commons.wikimedia.org/wiki/File:Frederic_Chopin_photo.jpeg"
      },
      {
-      "q": "Картинка 6",
-      "a": "Антонио Вивальди",
-      "alt": [
-       "Вивальди"
-      ],
       "img": "img/composer-portrait/5.jpg",
       "credit": "Unidentified painter, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Vivaldi.jpg",
-      "crops": [
-       2.4,
-       1.7,
-       1.25
-      ]
+      "link": "https://commons.wikimedia.org/wiki/File:Vivaldi.jpg"
      },
      {
-      "q": "Картинка 7",
-      "a": "Сергей Рахманинов",
-      "alt": [
-       "Рахманинов"
-      ],
       "img": "img/composer-portrait/6.jpg",
       "credit": "Kubey-Rembrandt Studios, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Sergei_Rachmaninoff,_pianist_(SAYRE_1608)_(restored).jpg",
-      "crops": [
-       2.4,
-       1.7,
-       1.25
-      ]
+      "link": "https://commons.wikimedia.org/wiki/File:Sergei_Rachmaninoff,_pianist_(SAYRE_1608)_(restored).jpg"
      },
      {
-      "q": "Картинка 8",
-      "a": "Джузеппе Верди",
-      "alt": [
-       "Верди"
-      ],
       "img": "img/composer-portrait/7.jpg",
       "credit": "Ferdinand Mulnier, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Giuseppe_Verdi_by_Ferdinand_Mulnier_BW.jpg",
-      "crops": [
-       2.4,
-       1.7,
-       1.25
-      ]
+      "link": "https://commons.wikimedia.org/wiki/File:Giuseppe_Verdi_by_Ferdinand_Mulnier_BW.jpg"
      },
      {
-      "q": "Картинка 9",
-      "a": "Рихард Вагнер",
-      "alt": [
-       "Вагнер"
-      ],
       "img": "img/composer-portrait/8.jpg",
       "credit": "Franz Hanfstaengl, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:RichardWagner.jpg",
-      "crops": [
-       2.4,
-       1.7,
-       1.25
-      ]
+      "link": "https://commons.wikimedia.org/wiki/File:RichardWagner.jpg"
      },
      {
-      "q": "Картинка 10",
-      "a": "Иоганн Штраус",
-      "alt": [
-       "Штраус"
-      ],
       "img": "img/composer-portrait/9.jpg",
       "credit": "Fritz Luckhardt / Adam Cuerden, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Johann_Strauss_II_by_Fritz_Luckhardt_3-4_crop.jpg",
-      "crops": [
-       2.4,
-       1.7,
-       1.25
-      ]
+      "link": "https://commons.wikimedia.org/wiki/File:Johann_Strauss_II_by_Fritz_Luckhardt_3-4_crop.jpg"
      }
     ],
     "images": "Википедия/Викисклад, свободные лицензии"
    },
    {
-    "id": "older-than-usa",
-    "title": "Старше США?",
-    "section": "История",
-    "engine": "groups",
-    "prompt": "Что появилось раньше, чем США (1776), а что — позже?",
-    "note": "Гарвард — 1636, Британский музей — 1753, МГУ — 1755, Эрмитаж — 1764, «Британника» — 1768. Нью-Йоркская биржа и «Марсельеза» — 1792, Лувр открылся как музей в 1793-м.",
-    "labels": [
-     "Раньше",
-     "Позже"
+    "id": "disney-villains",
+    "title": "Злодеи Диснея",
+    "section": "Масс-культура",
+    "engine": "pairs",
+    "prompt": "Сопоставьте злодея с мультфильмом.",
+    "left": [
+     "Фролло",
+     "Ханс",
+     "Рэтклифф",
+     "Круэлла де Виль",
+     "Малефисента",
+     "Капитан Крюк",
+     "Аид",
+     "Мать Готель",
+     "Гастон",
+     "Шерхан"
     ],
-    "cards": [
-     {
-      "t": "«Британская энциклопедия»",
-      "g": 0
-     },
-     {
-      "t": "Московский университет",
-      "g": 0
-     },
-     {
-      "t": "Гарвардский университет",
-      "g": 0
-     },
-     {
-      "t": "Британский музей",
-      "g": 0
-     },
-     {
-      "t": "Мариинский театр",
-      "g": 1
-     },
-     {
-      "t": "Эрмитаж",
-      "g": 0
-     },
-     {
-      "t": "Санкт-Петербург",
-      "g": 0
-     },
-     {
-      "t": "Лувр как музей",
-      "g": 1
-     },
-     {
-      "t": "«Марсельеза»",
-      "g": 1
-     },
-     {
-      "t": "метрическая система",
-      "g": 1
-     },
-     {
-      "t": "первая британская колония в Австралии",
-      "g": 1
-     },
-     {
-      "t": "Нью-Йоркская фондовая биржа",
-      "g": 1
-     }
+    "right": [
+     "«Горбун из Нотр-Дама» / The Hunchback of Notre Dame",
+     "«Холодное сердце» / Frozen",
+     "«Покахонтас» / Pocahontas",
+     "«101 далматинец» / One Hundred and One Dalmatians",
+     "«Спящая красавица» / Sleeping Beauty",
+     "«Питер Пэн» / Peter Pan",
+     "«Геркулес» / Hercules",
+     "«Рапунцель» / Tangled",
+     "«Красавица и чудовище» / Beauty and the Beast",
+     "«Книга джунглей» / The Jungle Book"
+    ],
+    "cols": [
+     "Злодей",
+     "Мультфильм"
+    ],
+    "lorder": [
+     9,
+     5,
+     4,
+     8,
+     0,
+     3,
+     1,
+     6,
+     2,
+     7
+    ],
+    "rorder": [
+     9,
+     5,
+     8,
+     2,
+     4,
+     1,
+     6,
+     7,
+     3,
+     0
     ]
    }
   ]
@@ -5840,62 +5752,65 @@ export const DAYS = [
  {
   "puzzles": [
    {
-    "id": "disney-villains",
-    "title": "Злодеи Диснея",
-    "section": "Масс-культура",
-    "engine": "pairs",
-    "prompt": "Сопоставьте злодея с мультфильмом.",
-    "left": [
-     "Фролло",
-     "Ханс",
-     "Рэтклифф",
-     "Круэлла де Виль",
-     "Малефисента",
-     "Капитан Крюк",
-     "Аид",
-     "Мать Готель",
-     "Гастон",
-     "Шерхан"
+    "id": "kin-or-namesake",
+    "title": "Родня или однофамильцы?",
+    "section": "Язык",
+    "engine": "groups",
+    "prompt": "Эти пары слов родственники по происхождению или только похожи?",
+    "note": "Медведь -- «поедающий мёд»; окно -- от «око»; порох и прах -- из одного слова со значением «пыль». Котлета -- от франц. côte «ребро»; брюки -- от голл. broek; кобра -- португальское «змея», кобура -- тюркское слово.",
+    "labels": [
+     "Родня",
+     "Однофамильцы"
     ],
-    "right": [
-     "«Горбун из Нотр-Дама» / The Hunchback of Notre Dame",
-     "«Холодное сердце» / Frozen",
-     "«Покахонтас» / Pocahontas",
-     "«101 далматинец» / One Hundred and One Dalmatians",
-     "«Спящая красавица» / Sleeping Beauty",
-     "«Питер Пэн» / Peter Pan",
-     "«Геркулес» / Hercules",
-     "«Рапунцель» / Tangled",
-     "«Красавица и чудовище» / Beauty and the Beast",
-     "«Книга джунглей» / The Jungle Book"
-    ],
-    "cols": [
-     "Злодей",
-     "Мультфильм"
-    ],
-    "lorder": [
-     0,
-     5,
-     3,
-     9,
-     1,
-     7,
-     8,
-     4,
-     2,
-     6
-    ],
-    "rorder": [
-     4,
-     9,
-     3,
-     2,
-     0,
-     6,
-     7,
-     5,
-     8,
-     1
+    "cards": [
+     {
+      "t": "пушка -- пух",
+      "g": 1
+     },
+     {
+      "t": "окно -- око",
+      "g": 0
+     },
+     {
+      "t": "кот -- котлета",
+      "g": 1
+     },
+     {
+      "t": "мак -- макароны",
+      "g": 1
+     },
+     {
+      "t": "кобра -- кобура",
+      "g": 1
+     },
+     {
+      "t": "порох -- прах",
+      "g": 0
+     },
+     {
+      "t": "чай -- чайка",
+      "g": 1
+     },
+     {
+      "t": "брюки -- брюхо",
+      "g": 1
+     },
+     {
+      "t": "пирог -- пир",
+      "g": 0
+     },
+     {
+      "t": "пиявка -- пить",
+      "g": 0
+     },
+     {
+      "t": "мышца -- мышь",
+      "g": 0
+     },
+     {
+      "t": "медведь -- мёд",
+      "g": 0
+     }
     ]
    },
    {
@@ -5933,28 +5848,28 @@ export const DAYS = [
      "Игры"
     ],
     "lorder": [
-     4,
-     7,
-     8,
-     0,
      6,
-     3,
+     4,
+     8,
      1,
      2,
+     0,
      5,
-     9
+     9,
+     7,
+     3
     ],
     "rorder": [
-     6,
      7,
-     2,
-     3,
-     5,
-     0,
      4,
+     9,
+     5,
+     3,
+     0,
      8,
      1,
-     9
+     6,
+     2
     ]
    },
    {
@@ -6109,6 +6024,18 @@ export const DAYS = [
     ],
     "cards": [
      {
+      "t": "Швейцария",
+      "g": 0
+     },
+     {
+      "t": "Великобритания",
+      "g": 1
+     },
+     {
+      "t": "Пакистан",
+      "g": 0
+     },
+     {
       "t": "Бразилия",
       "g": 0
      },
@@ -6121,27 +6048,11 @@ export const DAYS = [
       "g": 0
      },
      {
-      "t": "Великобритания",
-      "g": 1
-     },
-     {
-      "t": "Пакистан",
-      "g": 0
-     },
-     {
-      "t": "Аргентина",
-      "g": 1
-     },
-     {
-      "t": "Швейцария",
-      "g": 0
-     },
-     {
       "t": "Марокко",
       "g": 0
      },
      {
-      "t": "Япония",
+      "t": "Франция",
       "g": 1
      },
      {
@@ -6153,7 +6064,11 @@ export const DAYS = [
       "g": 1
      },
      {
-      "t": "Франция",
+      "t": "Аргентина",
+      "g": 1
+     },
+     {
+      "t": "Япония",
       "g": 1
      }
     ]

@@ -35,6 +35,10 @@ def build(p, rng):
             out["cols"] = p["cols"]  # подписи столбцов: [левый, правый]
         out["lorder"] = rng.sample(range(len(items)), len(items))
         out["rorder"] = rng.sample(range(len(items)), len(items))
+        if p.get("pics"):  # левый столбец -- картинки (бывшие reveal-пазлы), по одной на пункт
+            out["pics"] = [{"img": m["src"], "credit": m.get("credit", ""), "link": m.get("link", "")}
+                           for m in p["media"][:len(items)]]
+            out["images"] = p.get("images", "")
     elif e == "groups":
         labels = list(p["groups"].keys())
         cards = [(c, gi) for gi, lab in enumerate(labels) for c in p["groups"][lab]]
