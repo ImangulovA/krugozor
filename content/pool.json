@@ -3796,7 +3796,45 @@
     "Эргоферон",
     "Пантогам"
    ]
-  }
+  },
+  "reserve": [
+   {
+    "item": "Поригон",
+    "group": "Покемон",
+    "why": "запас 17.12",
+    "source": "https://ru.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BF%D0%BE%D0%BA%D0%B5%D0%BC%D0%BE%D0%BD%D0%BE%D0%B2_(102%E2%80%94151)"
+   },
+   {
+    "item": "Омастар",
+    "group": "Покемон",
+    "why": "запас 17.12",
+    "source": "https://ru.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BF%D0%BE%D0%BA%D0%B5%D0%BC%D0%BE%D0%BD%D0%BE%D0%B2_(102%E2%80%94151)"
+   },
+   {
+    "item": "Райдон",
+    "group": "Покемон",
+    "why": "запас 17.12",
+    "source": "https://ru.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BF%D0%BE%D0%BA%D0%B5%D0%BC%D0%BE%D0%BD%D0%BE%D0%B2_(102%E2%80%94151)"
+   },
+   {
+    "item": "Ренгалин",
+    "group": "Лекарство",
+    "why": "запас 17.12",
+    "source": "https://ru.wikipedia.org/wiki/%D0%A0%D0%B5%D0%BD%D0%B3%D0%B0%D0%BB%D0%B8%D0%BD"
+   },
+   {
+    "item": "Анаферон",
+    "group": "Лекарство",
+    "why": "запас 17.12",
+    "source": "https://ru.wikipedia.org/wiki/%D0%90%D0%BD%D0%B0%D1%84%D0%B5%D1%80%D0%BE%D0%BD"
+   },
+   {
+    "item": "Амиксин",
+    "group": "Лекарство",
+    "why": "запас 17.12",
+    "source": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B8%D0%BB%D0%BE%D1%80%D0%BE%D0%BD"
+   }
+  ]
  },
  {
   "id": "real-or-fiction-town",
@@ -3825,7 +3863,45 @@
     "Колоколамск"
    ]
   },
-  "note": "Глупов — Салтыков-Щедрин, Старгород — «12 стульев», Скотопригоньевск — «Братья Карамазовы», Калинов — «Гроза», Колоколамск — Ильф и Петров."
+  "note": "Глупов — Салтыков-Щедрин, Старгород — «12 стульев», Скотопригоньевск — «Братья Карамазовы», Калинов — «Гроза», Колоколамск — Ильф и Петров.",
+  "reserve": [
+   {
+    "item": "Дно",
+    "group": "Настоящие",
+    "why": "запас 17.12",
+    "source": "https://ru.wikipedia.org/wiki/%D0%94%D0%BD%D0%BE_(%D0%B3%D0%BE%D1%80%D0%BE%D0%B4)"
+   },
+   {
+    "item": "Чухлома",
+    "group": "Настоящие",
+    "why": "запас 17.12",
+    "source": "https://ru.wikipedia.org/wiki/%D0%A7%D1%83%D1%85%D0%BB%D0%BE%D0%BC%D0%B0"
+   },
+   {
+    "item": "Пыталово",
+    "group": "Настоящие",
+    "why": "запас 17.12",
+    "source": "https://ru.wikipedia.org/wiki/%D0%9F%D1%8B%D1%82%D0%B0%D0%BB%D0%BE%D0%B2%D0%BE"
+   },
+   {
+    "item": "Арбатов",
+    "group": "Выдуманные",
+    "why": "запас 17.12",
+    "source": "https://ru.wikipedia.org/wiki/%D0%97%D0%BE%D0%BB%D0%BE%D1%82%D0%BE%D0%B9_%D1%82%D0%B5%D0%BB%D1%91%D0%BD%D0%BE%D0%BA"
+   },
+   {
+    "item": "Бряхимов",
+    "group": "Выдуманные",
+    "why": "запас 17.12",
+    "source": "https://ru.wikipedia.org/wiki/%D0%91%D0%B5%D1%81%D0%BF%D1%80%D0%B8%D0%B4%D0%B0%D0%BD%D0%BD%D0%B8%D1%86%D0%B0"
+   },
+   {
+    "item": "Зурбаган",
+    "group": "Выдуманные",
+    "why": "запас 17.12",
+    "source": "https://ru.wikipedia.org/wiki/%D0%97%D1%83%D1%80%D0%B1%D0%B0%D0%B3%D0%B0%D0%BD"
+   }
+  ]
  },
  {
   "id": "brand-pivot",
@@ -5539,6 +5615,42 @@
    {
     "item": "Непал",
     "why": "мировой топ темы (п. 1): единственный непрямоугольный флаг"
+   },
+   {
+    "item": "Монголия",
+    "why": "запас 17.12",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Mongolia.svg",
+    "image": "https://commons.wikimedia.org/wiki/File:Flag_of_Mongolia.svg"
+   },
+   {
+    "item": "Гватемала",
+    "why": "запас 17.12",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Guatemala.svg",
+    "image": "https://commons.wikimedia.org/wiki/File:Flag_of_Guatemala.svg"
+   },
+   {
+    "item": "Ангола",
+    "why": "запас 17.12",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Angola.svg",
+    "image": "https://commons.wikimedia.org/wiki/File:Flag_of_Angola.svg"
+   },
+   {
+    "item": "Зимбабве",
+    "why": "запас 17.12",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Zimbabwe.svg",
+    "image": "https://commons.wikimedia.org/wiki/File:Flag_of_Zimbabwe.svg"
+   },
+   {
+    "item": "Эквадор",
+    "why": "запас 17.12",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Ecuador.svg",
+    "image": "https://commons.wikimedia.org/wiki/File:Flag_of_Ecuador.svg"
+   },
+   {
+    "item": "Катар",
+    "why": "запас 17.12",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Qatar.svg",
+    "image": "https://commons.wikimedia.org/wiki/File:Flag_of_Qatar.svg"
    }
   ]
  },
@@ -6532,6 +6644,36 @@
    {
     "item": "Пётр Чайковский|Чайковский",
     "why": "мировой топ темы (п. 1), решение пользователя 06.12.2026, № 17"
+   },
+   {
+    "item": "Антонин Дворжак|Дворжак",
+    "why": "запас 17.12",
+    "source": "https://en.wikipedia.org/wiki/Anton%C3%ADn_Dvo%C5%99%C3%A1k",
+    "image": "https://commons.wikimedia.org/wiki/File:Dvorak.jpg"
+   },
+   {
+    "item": "Модест Мусоргский|Мусоргский",
+    "why": "запас 17.12",
+    "source": "https://commons.wikimedia.org/wiki/File:Ilya_Repin_-_%D0%9F%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82_%D0%BA%D0%BE%D0%BC%D0%BF%D0%BE%D0%B7%D0%B8%D1%82%D0%BE%D1%80%D0%B0_%D0%9C.%D0%9F.%D0%9C%D1%83%D1%81%D0%BE%D1%80%D0%B3%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_-_Google_Art_Project.jpg",
+    "image": "https://commons.wikimedia.org/wiki/File:Ilya_Repin_-_%D0%9F%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82_%D0%BA%D0%BE%D0%BC%D0%BF%D0%BE%D0%B7%D0%B8%D1%82%D0%BE%D1%80%D0%B0_%D0%9C.%D0%9F.%D0%9C%D1%83%D1%81%D0%BE%D1%80%D0%B3%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_-_Google_Art_Project.jpg"
+   },
+   {
+    "item": "Джоаккино Россини|Россини",
+    "why": "запас 17.12",
+    "source": "https://commons.wikimedia.org/wiki/File:Composer_Rossini_G_1865_by_Carjat_-_Restoration.jpg",
+    "image": "https://commons.wikimedia.org/wiki/File:Composer_Rossini_G_1865_by_Carjat_-_Restoration.jpg"
+   },
+   {
+    "item": "Ян Сибелиус|Сибелиус",
+    "why": "запас 17.12",
+    "source": "https://en.wikipedia.org/wiki/Jean_Sibelius",
+    "image": "https://commons.wikimedia.org/wiki/File:Jean_Sibelius_circa_1898-1900_(3x4_cropped).jpg"
+   },
+   {
+    "item": "Бедржих Сметана|Сметана",
+    "why": "запас 17.12",
+    "source": "https://en.wikipedia.org/wiki/Bed%C5%99ich_Smetana",
+    "image": "https://commons.wikimedia.org/wiki/File:Smetana_LCCN2014716851_(cropped).jpg"
    }
   ],
   "was": {
@@ -6869,6 +7011,44 @@
      1.25
     ]
    }
+  ],
+  "reserve": [
+   {
+    "item": "маслёнок|масленок|маслята",
+    "why": "запас 17.12",
+    "source": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D1%81%D0%BB%D1%91%D0%BD%D0%BE%D0%BA_%D0%BE%D0%B1%D1%8B%D0%BA%D0%BD%D0%BE%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9",
+    "image": "https://commons.wikimedia.org/wiki/File:Suillus_luteus_475376.jpg"
+   },
+   {
+    "item": "дождевик",
+    "why": "запас 17.12",
+    "source": "https://ru.wikipedia.org/wiki/%D0%94%D0%BE%D0%B6%D0%B4%D0%B5%D0%B2%D0%B8%D0%BA_%D1%88%D0%B8%D0%BF%D0%BE%D0%B2%D0%B0%D1%82%D1%8B%D0%B9",
+    "image": "https://commons.wikimedia.org/wiki/File:Single_lycoperdon_perlatum.jpg"
+   },
+   {
+    "item": "рыжик",
+    "why": "запас 17.12",
+    "source": "https://ru.wikipedia.org/wiki/%D0%A0%D1%8B%D0%B6%D0%B8%D0%BA_%D0%BD%D0%B0%D1%81%D1%82%D0%BE%D1%8F%D1%89%D0%B8%D0%B9",
+    "image": "https://commons.wikimedia.org/wiki/File:Lactarius_deliciosus_2010_G1.jpg"
+   },
+   {
+    "item": "опёнок|опенок|опята",
+    "why": "запас 17.12",
+    "source": "https://ru.wikipedia.org/wiki/%D0%9E%D0%BF%D1%91%D0%BD%D0%BE%D0%BA_%D0%BE%D1%81%D0%B5%D0%BD%D0%BD%D0%B8%D0%B9",
+    "image": "https://commons.wikimedia.org/wiki/File:Armillaria_mellea,_Honey_Fungus,_UK_1.jpg"
+   },
+   {
+    "item": "волнушка|волнушка розовая",
+    "why": "запас 17.12",
+    "source": "https://ru.wikipedia.org/wiki/%D0%92%D0%BE%D0%BB%D0%BD%D1%83%D1%88%D0%BA%D0%B0_%D1%80%D0%BE%D0%B7%D0%BE%D0%B2%D0%B0%D1%8F",
+    "image": "https://commons.wikimedia.org/wiki/File:Lactarius_torminosus_041031w.jpg"
+   },
+   {
+    "item": "подосиновик",
+    "why": "запас 17.12",
+    "source": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D0%B4%D0%BE%D1%81%D0%B8%D0%BD%D0%BE%D0%B2%D0%B8%D0%BA_%D0%BA%D1%80%D0%B0%D1%81%D0%BD%D1%8B%D0%B9",
+    "image": "https://commons.wikimedia.org/wiki/File:Leccinum_aurantiacum.jpg"
+   }
   ]
  },
  {
@@ -7012,6 +7192,44 @@
      1.59,
      1.25
     ]
+   }
+  ],
+  "reserve": [
+   {
+    "item": "маракуйя|пассифлора",
+    "why": "запас 17.12",
+    "source": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D1%80%D0%B0%D0%BA%D1%83%D0%B9%D1%8F",
+    "image": "https://commons.wikimedia.org/wiki/File:Passion_fruits_-_whole_and_halved.jpg"
+   },
+   {
+    "item": "инжир|фига|смоковница",
+    "why": "запас 17.12",
+    "source": "https://ru.wikipedia.org/wiki/%D0%98%D0%BD%D0%B6%D0%B8%D1%80",
+    "image": "https://commons.wikimedia.org/wiki/File:Fig_(Ficus_carica)_fruit_halved.jpg"
+   },
+   {
+    "item": "джекфрут",
+    "why": "запас 17.12",
+    "source": "https://ru.wikipedia.org/wiki/%D0%94%D0%B6%D0%B5%D0%BA%D1%84%D1%80%D1%83%D1%82",
+    "image": "https://commons.wikimedia.org/wiki/File:The_jackfruit_is_holding_on_to_the_tree.jpg"
+   },
+   {
+    "item": "фейхоа",
+    "why": "запас 17.12",
+    "source": "https://ru.wikipedia.org/wiki/%D0%A4%D0%B5%D0%B9%D1%85%D0%BE%D0%B0",
+    "image": "https://commons.wikimedia.org/wiki/File:Goiaba-serrana,_ou_guarobi_(do_guarani_'fruto_verde'),_Feijoa_sellowiana,_em_Bag%C3%A9,_RS,_Brasil_-_55238473195.jpg"
+   },
+   {
+    "item": "папайя",
+    "why": "запас 17.12",
+    "source": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B0%D0%BF%D0%B0%D0%B9%D1%8F",
+    "image": "https://commons.wikimedia.org/wiki/File:Papaya_half.jpg"
+   },
+   {
+    "item": "кумкват|кинкан",
+    "why": "запас 17.12",
+    "source": "https://ru.wikipedia.org/wiki/%D0%9A%D1%83%D0%BC%D0%BA%D0%B2%D0%B0%D1%82",
+    "image": "https://commons.wikimedia.org/wiki/File:Kumquat_from_Spain.jpg"
    }
   ]
  },
@@ -7618,6 +7836,22 @@
      "«Робин Гуд»"
     ],
     "why": "запас"
+   },
+   {
+    "item": [
+     "Леди Тремейн",
+     "«Золушка» / Cinderella"
+    ],
+    "why": "запас 17.12",
+    "source": "https://ru.wikipedia.org/wiki/%D0%97%D0%BE%D0%BB%D1%83%D1%88%D0%BA%D0%B0_(%D0%BC%D1%83%D0%BB%D1%8C%D1%82%D1%84%D0%B8%D0%BB%D1%8C%D0%BC,_1950)"
+   },
+   {
+    "item": [
+     "Рэтиган",
+     "«Великий мышиный сыщик» / The Great Mouse Detective"
+    ],
+    "why": "запас 17.12",
+    "source": "https://ru.wikipedia.org/wiki/%D0%92%D0%B5%D0%BB%D0%B8%D0%BA%D0%B8%D0%B9_%D0%BC%D1%8B%D1%88%D0%B8%D0%BD%D1%8B%D0%B9_%D1%81%D1%8B%D1%89%D0%B8%D0%BA"
    }
   ],
   "cols": [
@@ -7708,6 +7942,56 @@
   "cols": [
    "Участник",
    "Группа"
+  ],
+  "reserve": [
+   {
+    "item": [
+     "Николь Шерзингер",
+     "The Pussycat Dolls"
+    ],
+    "why": "запас 17.12",
+    "source": "https://ru.wikipedia.org/wiki/The_Pussycat_Dolls"
+   },
+   {
+    "item": [
+     "Рики Мартин",
+     "Menudo"
+    ],
+    "why": "запас 17.12",
+    "source": "https://ru.wikipedia.org/wiki/Menudo"
+   },
+   {
+    "item": [
+     "Шерил Коул",
+     "Girls Aloud"
+    ],
+    "why": "запас 17.12",
+    "source": "https://ru.wikipedia.org/wiki/Girls_Aloud"
+   },
+   {
+    "item": [
+     "Ферги",
+     "The Black Eyed Peas"
+    ],
+    "why": "запас 17.12",
+    "source": "https://ru.wikipedia.org/wiki/The_Black_Eyed_Peas"
+   },
+   {
+    "item": [
+     "Вера Брежнева",
+     "«ВИА Гра»"
+    ],
+    "why": "запас 17.12",
+    "source": "https://ru.wikipedia.org/wiki/%D0%92%D0%98%D0%90_%D0%93%D1%80%D0%B0"
+   },
+   {
+    "item": [
+     "Сергей Лазарев",
+     "Smash!!"
+    ],
+    "why": "запас 17.12",
+    "source": "https://ru.wikipedia.org/wiki/Smash!!"
+   }
   ]
  },
  {
@@ -8163,7 +8447,45 @@
     "кокос"
    ]
   },
-  "note": "Эбеновое дерево плотнее воды. Апельсин держит на плаву кожура с пузырьками воздуха, без неё он тонет. Свежее яйцо тонет, тухлое всплывает."
+  "note": "Эбеновое дерево плотнее воды. Апельсин держит на плаву кожура с пузырьками воздуха, без неё он тонет. Свежее яйцо тонет, тухлое всплывает.",
+  "reserve": [
+   {
+    "item": "сухой лёд",
+    "group": "Утонет",
+    "why": "запас 17.12",
+    "source": "https://ru.wikipedia.org/wiki/%D0%A1%D1%83%D1%85%D0%BE%D0%B9_%D0%BB%D1%91%D0%B4"
+   },
+   {
+    "item": "обсидиан",
+    "group": "Утонет",
+    "why": "запас 17.12",
+    "source": "https://ru.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D0%B8%D0%B4%D0%B8%D0%B0%D0%BD"
+   },
+   {
+    "item": "бакаут (железное дерево)",
+    "group": "Утонет",
+    "why": "запас 17.12",
+    "source": "https://ru.wikipedia.org/wiki/%D0%91%D0%B0%D0%BA%D0%B0%D1%83%D1%82"
+   },
+   {
+    "item": "парафиновая свеча",
+    "group": "Плавает",
+    "why": "запас 17.12",
+    "source": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B0%D1%80%D0%B0%D1%84%D0%B8%D0%BD"
+   },
+   {
+    "item": "кусочек лития",
+    "group": "Плавает",
+    "why": "запас 17.12",
+    "source": "https://en.wikipedia.org/wiki/Lithium"
+   },
+   {
+    "item": "подсолнечное масло",
+    "group": "Плавает",
+    "why": "запас 17.12",
+    "source": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D0%B4%D1%81%D0%BE%D0%BB%D0%BD%D0%B5%D1%87%D0%BD%D0%BE%D0%B5_%D0%BC%D0%B0%D1%81%D0%BB%D0%BE"
+   }
+  ]
  },
  {
   "id": "discoveries",
@@ -8258,6 +8580,30 @@
      "Иван Павлов"
     ],
     "why": "решение 24 (06.12.2026): дубль с scientist-portrait"
+   },
+   {
+    "item": [
+     "атомное ядро",
+     "Эрнест Резерфорд"
+    ],
+    "why": "запас 17.12",
+    "source": "https://ru.wikipedia.org/wiki/%D0%A0%D0%B5%D0%B7%D0%B5%D1%80%D1%84%D0%BE%D1%80%D0%B4,_%D0%AD%D1%80%D0%BD%D0%B5%D1%81%D1%82"
+   },
+   {
+    "item": [
+     "позитрон",
+     "Карл Андерсон"
+    ],
+    "why": "запас 17.12",
+    "source": "https://ru.wikipedia.org/wiki/%D0%90%D0%BD%D0%B4%D0%B5%D1%80%D1%81%D0%BE%D0%BD,_%D0%9A%D0%B0%D1%80%D0%BB_%D0%94%D1%8D%D0%B2%D0%B8%D0%B4"
+   },
+   {
+    "item": [
+     "туберкулёзная палочка",
+     "Роберт Кох"
+    ],
+    "why": "запас 17.12",
+    "source": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D1%85,_%D0%A0%D0%BE%D0%B1%D0%B5%D1%80%D1%82"
    }
   ],
   "cols": [
@@ -8781,6 +9127,56 @@
   "cols": [
    "Прозвище",
    "Город"
+  ],
+  "reserve": [
+   {
+    "item": [
+     "Розовый город",
+     "Джайпур"
+    ],
+    "why": "запас 17.12",
+    "source": "https://ru.wikipedia.org/wiki/%D0%94%D0%B6%D0%B0%D0%B9%D0%BF%D1%83%D1%80"
+   },
+   {
+    "item": [
+     "Город моторов",
+     "Детройт"
+    ],
+    "why": "запас 17.12",
+    "source": "https://en.wikipedia.org/wiki/Detroit"
+   },
+   {
+    "item": [
+     "Город братской любви",
+     "Филадельфия"
+    ],
+    "why": "запас 17.12",
+    "source": "https://ru.wikipedia.org/wiki/%D0%A4%D0%B8%D0%BB%D0%B0%D0%B4%D0%B5%D0%BB%D1%8C%D1%84%D0%B8%D1%8F"
+   },
+   {
+    "item": [
+     "Северные Афины",
+     "Эдинбург"
+    ],
+    "why": "запас 17.12",
+    "source": "https://en.wikipedia.org/wiki/Edinburgh"
+   },
+   {
+    "item": [
+     "Изумрудный город",
+     "Сиэтл"
+    ],
+    "why": "запас 17.12",
+    "source": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B8%D1%8D%D1%82%D0%BB"
+   },
+   {
+    "item": [
+     "Сибирские Афины",
+     "Томск"
+    ],
+    "why": "запас 17.12",
+    "source": "https://ru.wikipedia.org/wiki/%D0%A2%D0%BE%D0%BC%D1%81%D0%BA"
+   }
   ]
  },
  {
@@ -9285,6 +9681,54 @@
      "белые"
     ],
     "why": "оценка 14.12.2026 (REVIEW/PREREVIEW_2026-12-14_days11-17.md): x, первая полка; цвета повторялись"
+   },
+   {
+    "item": [
+     "«___ майка» -- лидер «Джиро д’Италия»",
+     "розовая|розовый"
+    ],
+    "why": "запас 17.12",
+    "source": "https://ru.wikipedia.org/wiki/%D0%94%D0%B6%D0%B8%D1%80%D0%BE_%D0%B4%E2%80%99%D0%98%D1%82%D0%B0%D0%BB%D0%B8%D1%8F"
+   },
+   {
+    "item": [
+     "«___ береты» -- элита спецназа внутренних войск",
+     "краповые|краповый"
+    ],
+    "why": "запас 17.12",
+    "source": "https://ru.wikipedia.org/wiki/%D0%9A%D1%80%D0%B0%D0%BF%D0%BE%D0%B2%D1%8B%D0%B9_%D0%B1%D0%B5%D1%80%D0%B5%D1%82"
+   },
+   {
+    "item": [
+     "«___ революция» -- Украина, 2004 год",
+     "оранжевая|оранжевый"
+    ],
+    "why": "запас 17.12",
+    "source": "https://ru.wikipedia.org/wiki/%D0%9E%D1%80%D0%B0%D0%BD%D0%B6%D0%B5%D0%B2%D0%B0%D1%8F_%D1%80%D0%B5%D0%B2%D0%BE%D0%BB%D1%8E%D1%86%D0%B8%D1%8F"
+   },
+   {
+    "item": [
+     "«___ генерал» -- прозвище Скобелева",
+     "белый"
+    ],
+    "why": "запас 17.12",
+    "source": "https://ru.wikipedia.org/wiki/%D0%A1%D0%BA%D0%BE%D0%B1%D0%B5%D0%BB%D0%B5%D0%B2,_%D0%9C%D0%B8%D1%85%D0%B0%D0%B8%D0%BB_%D0%94%D0%BC%D0%B8%D1%82%D1%80%D0%B8%D0%B5%D0%B2%D0%B8%D1%87"
+   },
+   {
+    "item": [
+     "«___ дивизия» -- испанские добровольцы вермахта",
+     "голубая|голубой"
+    ],
+    "why": "запас 17.12",
+    "source": "https://ru.wikipedia.org/wiki/%D0%93%D0%BE%D0%BB%D1%83%D0%B1%D0%B0%D1%8F_%D0%B4%D0%B8%D0%B2%D0%B8%D0%B7%D0%B8%D1%8F"
+   },
+   {
+    "item": [
+     "«___ кхмеры» -- режим Пол Пота",
+     "красные|красный"
+    ],
+    "why": "запас 17.12",
+    "source": "https://ru.wikipedia.org/wiki/%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D1%8B%D0%B5_%D0%BA%D1%85%D0%BC%D0%B5%D1%80%D1%8B"
    }
   ]
  },
@@ -9487,6 +9931,56 @@
   "cols": [
    "Английское слово",
    "Перевод"
+  ],
+  "reserve": [
+   {
+    "item": [
+     "novel",
+     "роман"
+    ],
+    "why": "запас 17.12",
+    "source": "https://ru.wiktionary.org/wiki/novel"
+   },
+   {
+    "item": [
+     "physician",
+     "врач"
+    ],
+    "why": "запас 17.12",
+    "source": "https://ru.wiktionary.org/wiki/physician"
+   },
+   {
+    "item": [
+     "pathetic",
+     "жалкий"
+    ],
+    "why": "запас 17.12",
+    "source": "https://ru.wiktionary.org/wiki/pathetic"
+   },
+   {
+    "item": [
+     "conductor",
+     "дирижёр"
+    ],
+    "why": "запас 17.12",
+    "source": "https://ru.wiktionary.org/wiki/conductor"
+   },
+   {
+    "item": [
+     "sympathy",
+     "сочувствие"
+    ],
+    "why": "запас 17.12",
+    "source": "https://ru.wiktionary.org/wiki/sympathy"
+   },
+   {
+    "item": [
+     "artist",
+     "художник"
+    ],
+    "why": "запас 17.12",
+    "source": "https://ru.wiktionary.org/wiki/artist"
+   }
   ]
  },
  {
@@ -9827,6 +10321,48 @@
   "cols": [
    "Талисман",
    "Игры"
+  ],
+  "reserve": [
+   {
+    "item": [
+     "Вучко",
+     "Сараево-1984"
+    ],
+    "why": "запас 17.12",
+    "source": "https://ru.wikipedia.org/wiki/%D0%92%D1%83%D1%87%D0%BA%D0%BE"
+   },
+   {
+    "item": [
+     "Сэм (орёл)",
+     "Лос-Анджелес-1984"
+    ],
+    "why": "запас 17.12",
+    "source": "https://en.wikipedia.org/wiki/Sam_the_Olympic_Eagle"
+   },
+   {
+    "item": [
+     "Амик (бобёр)",
+     "Монреаль-1976"
+    ],
+    "why": "запас 17.12",
+    "source": "https://en.wikipedia.org/wiki/Amik"
+   },
+   {
+    "item": [
+     "Хайди и Хауди",
+     "Калгари-1988"
+    ],
+    "why": "запас 17.12",
+    "source": "https://en.wikipedia.org/wiki/Hidy_and_Howdy"
+   },
+   {
+    "item": [
+     "Иззи",
+     "Атланта-1996"
+    ],
+    "why": "запас 17.12",
+    "source": "https://en.wikipedia.org/wiki/Izzy_(mascot)"
+   }
   ]
  },
  {
@@ -9883,6 +10419,56 @@
   "cols": [
    "Клуб",
    "Город"
+  ],
+  "reserve": [
+   {
+    "item": [
+     "«Аталанта»",
+     "Бергамо"
+    ],
+    "why": "запас 17.12",
+    "source": "https://ru.wikipedia.org/wiki/%D0%90%D1%82%D0%B0%D0%BB%D0%B0%D0%BD%D1%82%D0%B0_(%D1%84%D1%83%D1%82%D0%B1%D0%BE%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%BA%D0%BB%D1%83%D0%B1)"
+   },
+   {
+    "item": [
+     "«Андерлехт»",
+     "Брюссель"
+    ],
+    "why": "запас 17.12",
+    "source": "https://ru.wikipedia.org/wiki/%D0%90%D0%BD%D0%B4%D0%B5%D1%80%D0%BB%D0%B5%D1%85%D1%82_(%D1%84%D1%83%D1%82%D0%B1%D0%BE%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%BA%D0%BB%D1%83%D0%B1)"
+   },
+   {
+    "item": [
+     "«Олимпиакос»",
+     "Пирей"
+    ],
+    "why": "запас 17.12",
+    "source": "https://ru.wikipedia.org/wiki/%D0%9E%D0%BB%D0%B8%D0%BC%D0%BF%D0%B8%D0%B0%D0%BA%D0%BE%D1%81_(%D1%84%D1%83%D1%82%D0%B1%D0%BE%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%BA%D0%BB%D1%83%D0%B1,_%D0%9F%D0%B8%D1%80%D0%B5%D0%B9)"
+   },
+   {
+    "item": [
+     "«ПСВ»",
+     "Эйндховен"
+    ],
+    "why": "запас 17.12",
+    "source": "https://ru.wikipedia.org/wiki/%D0%9F%D0%A1%D0%92"
+   },
+   {
+    "item": [
+     "«Реал Сосьедад»",
+     "Сан-Себастьян"
+    ],
+    "why": "запас 17.12",
+    "source": "https://ru.wikipedia.org/wiki/%D0%A0%D0%B5%D0%B0%D0%BB_%D0%A1%D0%BE%D1%81%D1%8C%D0%B5%D0%B4%D0%B0%D0%B4"
+   },
+   {
+    "item": [
+     "«Сампдория»",
+     "Генуя"
+    ],
+    "why": "запас 17.12",
+    "source": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B0%D0%BC%D0%BF%D0%B4%D0%BE%D1%80%D0%B8%D1%8F"
+   }
   ]
  },
  {
@@ -10244,6 +10830,38 @@
      "смог|smog"
     ],
     "why": "первая полка (флаг допревью 14.12)"
+   },
+   {
+    "item": [
+     "«быстро» (гавайск.) + энциклопедия",
+     "Википедия|Wikipedia"
+    ],
+    "why": "запас 17.12",
+    "source": "https://en.wikipedia.org/wiki/History_of_Wikipedia"
+   },
+   {
+    "item": [
+     "паутина + журнал",
+     "блог|blog"
+    ],
+    "why": "запас 17.12",
+    "source": "https://ru.wikipedia.org/wiki/%D0%91%D0%BB%D0%BE%D0%B3"
+   },
+   {
+    "item": [
+     "почти + звёздный",
+     "квазар|quasar"
+    ],
+    "why": "запас 17.12",
+    "source": "https://en.wikipedia.org/wiki/Quasar"
+   },
+   {
+    "item": [
+     "коллективное + хозяйство",
+     "колхоз"
+    ],
+    "why": "запас 17.12",
+    "source": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BB%D1%85%D0%BE%D0%B7"
    }
   ],
   "note": "Тетрис: Алексей Пажитнов сложил «тетрамино» (фигуры из четырёх квадратов) и теннис. Покемон: Pocket Monsters. Пиксель: picture element.",
