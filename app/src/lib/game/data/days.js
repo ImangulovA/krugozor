@@ -4180,38 +4180,39 @@ export const DAYS = [
     ]
    },
    {
-    "id": "writer-portrait",
-    "title": "Портрет писателя",
+    "id": "national-sport",
+    "title": "Национальный спорт",
     "section": "Искусство и спорт",
     "engine": "pairs",
-    "prompt": "Сопоставьте портрет с писателем.",
+    "prompt": "Сопоставьте вид спорта со страной, где он считается национальным.",
+    "note": "Шри-Ланка объявила волейбол национальным видом спорта в 1991 году. В Канаде по закону 1994 года два национальных вида: лакросс летом и хоккей зимой. Пато в Аргентине -- указ 1953 года, техо в Колумбии -- закон 2000 года.",
     "left": [
-     "Картинка 1",
-     "Картинка 2",
-     "Картинка 3",
-     "Картинка 4",
-     "Картинка 5",
-     "Картинка 6",
-     "Картинка 7",
-     "Картинка 8",
-     "Картинка 9",
-     "Картинка 10"
+     "волейбол",
+     "пато (конный мяч)",
+     "техо (метание в порох)",
+     "арнис (бой на палках)",
+     "лакросс",
+     "чаррерия (мексиканское родео)",
+     "бузкаши (козлодрание)",
+     "песапалло (финская лапта)",
+     "сепактакрау (волейбол ногами)",
+     "хёрлинг"
     ],
     "right": [
-     "Вирджиния Вулф",
-     "Фёдор Достоевский",
-     "Антон Чехов",
-     "Жюль Верн",
-     "Франц Кафка",
-     "Виктор Гюго",
-     "Марк Твен",
-     "Эрнест Хемингуэй",
-     "Оскар Уайльд",
-     "Чарльз Диккенс"
+     "Шри-Ланка",
+     "Аргентина",
+     "Колумбия",
+     "Филиппины",
+     "Канада",
+     "Мексика",
+     "Афганистан",
+     "Финляндия",
+     "Малайзия",
+     "Ирландия"
     ],
     "cols": [
-     "Портрет",
-     "Писатель"
+     "Вид спорта",
+     "Страна"
     ],
     "lorder": [
      4,
@@ -4236,119 +4237,66 @@ export const DAYS = [
      9,
      7,
      4
-    ],
-    "pics": [
-     {
-      "img": "img/writer-portrait/0.jpg",
-      "credit": "George Charles Beresford / Adam Cuerden, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:George_Charles_Beresford_-_Virginia_Woolf_in_1902_-_Restoration.jpg"
-     },
-     {
-      "img": "img/writer-portrait/1.jpg",
-      "credit": "Vasily Perov, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Vasily_Perov_-_%D0%9F%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82_%D0%A4.%D0%9C.%D0%94%D0%BE%D1%81%D1%82%D0%BE%D0%B5%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_-_Google_Art_Project.jpg"
-     },
-     {
-      "img": "img/writer-portrait/2.jpg",
-      "credit": "V. Chekhovskii, Moscow, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Anton_Chekhov_1889.jpg"
-     },
-     {
-      "img": "img/writer-portrait/3.jpg",
-      "credit": "Étienne Carjat / Adam Cuerden, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Jules_Verne_by_%C3%89tienne_Carjat.jpg"
-     },
-     {
-      "img": "img/writer-portrait/4.jpg",
-      "credit": "Unknown photographer, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Franz_Kafka,_1923.jpg"
-     },
-     {
-      "img": "img/writer-portrait/5.jpg",
-      "credit": "Étienne Carjat, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Victor_Hugo_by_%C3%89tienne_Carjat_1876_-_full.jpg"
-     },
-     {
-      "img": "img/writer-portrait/6.jpg",
-      "credit": "A.F. Bradley, New York, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Mark_Twain_by_AF_Bradley_(cropped_2).jpg"
-     },
-     {
-      "img": "img/writer-portrait/7.jpg",
-      "credit": "Lloyd Arnold, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:ErnestHemingway.jpg"
-     },
-     {
-      "img": "img/writer-portrait/8.jpg",
-      "credit": "Napoleon Sarony / Adam Cuerden, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Oscar_Wilde_by_Napoleon_Sarony._Three-quarter-length_photograph,_seated_(cropped).jpg"
-     },
-     {
-      "img": "img/writer-portrait/9.jpg",
-      "credit": "Jeremiah Gurney, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Dickens_Gurney_head.jpg"
-     }
-    ],
-    "images": "Википедия/Викисклад, свободные лицензии"
+    ]
    },
    {
-    "id": "rapper-or-river",
-    "title": "Рэпер или река?",
+    "id": "metal-or-ikea",
+    "title": "Шведский метал или IKEA?",
     "section": "Музыка",
     "engine": "groups",
-    "prompt": "Кто здесь русский рэпер, а что — река?",
-    "note": "Мста течёт в Ильмень, Сож — приток Днепра, Тым и Кеть — притоки Оби, Иж — приток Камы (на нём Ижевск), Уса — приток Печоры.",
+    "prompt": "Это шведская метал-группа или товар IKEA?",
+    "note": "KALLAX назван в честь деревни под Лулео, MAMMUT у IKEA -- детские столы и стулья, JÄRVFJÄLLET -- офисное кресло. Opeth и Katatonia из Стокгольма, Meshuggah из Умео, Månegarm играют викинг-метал.",
     "labels": [
-     "Рэпер",
-     "Река"
+     "Метал",
+     "IKEA"
     ],
     "cards": [
      {
-      "t": "Кравц",
+      "t": "Marduk",
       "g": 0
      },
      {
-      "t": "Уса",
+      "t": "Mammut",
       "g": 1
      },
      {
-      "t": "Хаски",
+      "t": "Katatonia",
       "g": 0
      },
      {
-      "t": "Кеть",
+      "t": "Strandmon",
       "g": 1
      },
      {
-      "t": "Сож",
+      "t": "Hemnes",
       "g": 1
      },
      {
-      "t": "Мияги",
+      "t": "Tiamat",
       "g": 0
      },
      {
-      "t": "Иж",
+      "t": "Järvfjället",
       "g": 1
      },
      {
-      "t": "Птаха",
+      "t": "Månegarm",
       "g": 0
      },
      {
-      "t": "Гуф",
+      "t": "Opeth",
       "g": 0
      },
      {
-      "t": "Мот",
+      "t": "Meshuggah",
       "g": 0
      },
      {
-      "t": "Мста",
+      "t": "Kallax",
       "g": 1
      },
      {
-      "t": "Тым",
+      "t": "Ektorp",
       "g": 1
      }
     ]
