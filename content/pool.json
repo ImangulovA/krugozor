@@ -5488,9 +5488,9 @@
    "Южная Корея|Корея",
    "Мальта",
    "Казахстан",
-   "Сейшелы|Сейшельские острова",
+   "Канада",
    "Барбадос",
-   "Папуа — Новая Гвинея|Папуа-Новая Гвинея",
+   "Монголия",
    "Киргизия|Кыргызстан"
   ],
   "images": "Википедия/Викисклад, свободные лицензии",
@@ -5564,13 +5564,22 @@
    },
    {
     "src": "img/flag-detail-2/6.jpg",
-    "credit": "User:Vxb83, общественное достояние",
-    "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Seychelles.svg",
-    "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Seychelles.svg",
+    "credit": "Викисклад, общественное достояние",
+    "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Canada_(Pantone).svg",
+    "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Canada_(Pantone).svg",
+    "focus": [
+     0.74,
+     0.5
+    ],
     "crops": [
-     2.4,
-     1.7,
-     1.25
+     4,
+     2.6,
+     1.6
+    ],
+    "zoom": [
+     4,
+     2.6,
+     1.6
     ]
    },
    {
@@ -5586,13 +5595,22 @@
    },
    {
     "src": "img/flag-detail-2/8.jpg",
-    "credit": "User:Nightstallion, общественное достояние",
-    "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Papua_New_Guinea.svg",
-    "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Papua_New_Guinea.svg",
+    "credit": "Викисклад, общественное достояние",
+    "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Mongolia.svg",
+    "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Mongolia.svg",
+    "focus": [
+     0.056,
+     0.3
+    ],
     "crops": [
-     2.4,
-     1.7,
-     1.25
+     4,
+     2.6,
+     1.6
+    ],
+    "zoom": [
+     4,
+     2.6,
+     1.6
     ]
    },
    {
@@ -5609,18 +5627,8 @@
   ],
   "reserve": [
    {
-    "item": "Канада",
-    "why": "мировой топ темы (п. 1): кленовый лист"
-   },
-   {
     "item": "Непал",
     "why": "мировой топ темы (п. 1): единственный непрямоугольный флаг"
-   },
-   {
-    "item": "Монголия",
-    "why": "запас 17.12",
-    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Mongolia.svg",
-    "image": "https://commons.wikimedia.org/wiki/File:Flag_of_Mongolia.svg"
    },
    {
     "item": "Гватемала",
@@ -5651,6 +5659,36 @@
     "why": "запас 17.12",
     "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Qatar.svg",
     "image": "https://commons.wikimedia.org/wiki/File:Flag_of_Qatar.svg"
+   },
+   {
+    "item": "Сейшелы|Сейшельские острова",
+    "why": "оценка 18.12.2026 (REVIEW_2026-12-17_days15-19.md): x, «непонятно»",
+    "media": {
+     "src": "img/flag-detail-2/6.jpg",
+     "credit": "User:Vxb83, общественное достояние",
+     "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Seychelles.svg",
+     "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Seychelles.svg",
+     "crops": [
+      2.4,
+      1.7,
+      1.25
+     ]
+    }
+   },
+   {
+    "item": "Папуа — Новая Гвинея|Папуа-Новая Гвинея",
+    "why": "оценка 18.12.2026 (REVIEW_2026-12-17_days15-19.md): x, «непонятно»",
+    "media": {
+     "src": "img/flag-detail-2/8.jpg",
+     "credit": "User:Nightstallion, общественное достояние",
+     "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Papua_New_Guinea.svg",
+     "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Papua_New_Guinea.svg",
+     "crops": [
+      2.4,
+      1.7,
+      1.25
+     ]
+    }
    }
   ]
  },
@@ -10400,8 +10438,8 @@
     "Глазго"
    ],
    [
-    "«Наполи»",
-    "Неаполь"
+    "«Сампдория»",
+    "Генуя"
    ],
    [
     "«Галатасарай»",
@@ -10463,11 +10501,10 @@
    },
    {
     "item": [
-     "«Сампдория»",
-     "Генуя"
+     "«Наполи»",
+     "Неаполь"
     ],
-    "why": "запас 17.12",
-    "source": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B0%D0%BC%D0%BF%D0%B4%D0%BE%D1%80%D0%B8%D1%8F"
+    "why": "оценка 18.12.2026 (REVIEW_2026-12-17_days15-19.md): x"
    }
   ]
  },
@@ -10763,8 +10800,8 @@
     "лигр|лайгер|liger"
    ],
    [
-    "карман + монстр",
-    "покемон|покемоны|pokemon"
+    "дым + туман",
+    "смог|smog"
    ],
    [
     "четыре + теннис",
@@ -10779,20 +10816,20 @@
     "бранч|brunch"
    ],
    [
-    "Британия + выход",
-    "брексит|brexit"
+    "«быстро» (гавайск.) + энциклопедия",
+    "Википедия|Wikipedia"
    ],
    [
-    "мотор + педали",
-    "мопед|moped"
+    "паутина + журнал",
+    "блог|blog"
    ],
    [
-    "испанский + английский",
-    "спанглиш|spanglish"
+    "почти + звёздный",
+    "квазар|quasar"
    ],
    [
-    "Оксфорд + Кембридж",
-    "Оксбридж|Oxbridge"
+    "двоичная + цифра",
+    "бит|bit"
    ]
   ],
   "reserve": [
@@ -10801,59 +10838,32 @@
      "Европа + Азия",
      "Евразия"
     ],
-    "why": "запас"
+    "why": "запас",
+    "rejected": "оценка 18.12.2026 (REVIEW_2026-12-17_days15-19.md): x"
    },
    {
     "item": [
      "Брэд + Анджелина",
      "Брэнджелина|Бранджелина|Brangelina"
     ],
-    "why": "запас"
+    "why": "запас",
+    "rejected": "оценка 18.12.2026 (REVIEW_2026-12-17_days15-19.md): x"
    },
    {
     "item": [
      "Бельгия + Нидерланды + Люксембург",
      "Бенилюкс|Benelux"
     ],
-    "why": "первая полка (флаг допревью 14.12)"
+    "why": "первая полка (флаг допревью 14.12)",
+    "rejected": "оценка 18.12.2026 (REVIEW_2026-12-17_days15-19.md): x"
    },
    {
     "item": [
      "мотор + гостиница",
      "мотель|motel"
     ],
-    "why": "первая полка (флаг допревью 14.12)"
-   },
-   {
-    "item": [
-     "дым + туман",
-     "смог|smog"
-    ],
-    "why": "первая полка (флаг допревью 14.12)"
-   },
-   {
-    "item": [
-     "«быстро» (гавайск.) + энциклопедия",
-     "Википедия|Wikipedia"
-    ],
-    "why": "запас 17.12",
-    "source": "https://en.wikipedia.org/wiki/History_of_Wikipedia"
-   },
-   {
-    "item": [
-     "паутина + журнал",
-     "блог|blog"
-    ],
-    "why": "запас 17.12",
-    "source": "https://ru.wikipedia.org/wiki/%D0%91%D0%BB%D0%BE%D0%B3"
-   },
-   {
-    "item": [
-     "почти + звёздный",
-     "квазар|quasar"
-    ],
-    "why": "запас 17.12",
-    "source": "https://en.wikipedia.org/wiki/Quasar"
+    "why": "первая полка (флаг допревью 14.12)",
+    "rejected": "оценка 18.12.2026 (REVIEW_2026-12-17_days15-19.md): x"
    },
    {
     "item": [
@@ -10861,21 +10871,56 @@
      "колхоз"
     ],
     "why": "запас 17.12",
-    "source": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BB%D1%85%D0%BE%D0%B7"
+    "source": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BB%D1%85%D0%BE%D0%B7",
+    "rejected": "оценка 18.12.2026 (REVIEW_2026-12-17_days15-19.md): x"
+   },
+   {
+    "item": [
+     "карман + монстр",
+     "покемон|покемоны|pokemon"
+    ],
+    "why": "оценка 18.12.2026 (REVIEW_2026-12-17_days15-19.md): x"
+   },
+   {
+    "item": [
+     "Британия + выход",
+     "брексит|brexit"
+    ],
+    "why": "оценка 18.12.2026 (REVIEW_2026-12-17_days15-19.md): x"
+   },
+   {
+    "item": [
+     "мотор + педали",
+     "мопед|moped"
+    ],
+    "why": "оценка 18.12.2026 (REVIEW_2026-12-17_days15-19.md): x"
+   },
+   {
+    "item": [
+     "испанский + английский",
+     "спанглиш|spanglish"
+    ],
+    "why": "оценка 18.12.2026 (REVIEW_2026-12-17_days15-19.md): x"
+   },
+   {
+    "item": [
+     "Оксфорд + Кембридж",
+     "Оксбридж|Oxbridge"
+    ],
+    "why": "оценка 18.12.2026 (REVIEW_2026-12-17_days15-19.md): x"
    }
   ],
-  "note": "Тетрис: Алексей Пажитнов сложил «тетрамино» (фигуры из четырёх квадратов) и теннис. Покемон: Pocket Monsters. Пиксель: picture element.",
+  "note": "Тетрис: Алексей Пажитнов сложил «тетрамино» (фигуры из четырёх квадратов) и теннис. Пиксель: picture element. Wiki по-гавайски «быстро». Блог: web log. Квазар: quasi-stellar radio source. Бит: binary digit, слово Джона Тьюки.",
   "sources": [
    "https://en.wikipedia.org/wiki/Smog",
    "https://en.wikipedia.org/wiki/Liger",
-   "https://en.wikipedia.org/wiki/Pokémon",
    "https://en.wikipedia.org/wiki/Tetris",
    "https://en.wikipedia.org/wiki/Pixel",
    "https://en.wikipedia.org/wiki/Brunch",
-   "https://en.wikipedia.org/wiki/Motel",
-   "https://en.wikipedia.org/wiki/Moped",
-   "https://en.wikipedia.org/wiki/Spanglish",
-   "https://en.wikipedia.org/wiki/Benelux"
+   "https://en.wikipedia.org/wiki/History_of_Wikipedia",
+   "https://en.wikipedia.org/wiki/Blog",
+   "https://en.wikipedia.org/wiki/Quasar",
+   "https://en.wikipedia.org/wiki/Bit"
   ]
  },
  {
