@@ -4427,7 +4427,9 @@ export const DAYS = [
       "q": "паутина + журнал",
       "a": "блог",
       "alt": [
-       "blog"
+       "blog",
+       "вебзин",
+       "webzine"
       ]
      },
      {
