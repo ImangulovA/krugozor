@@ -5245,6 +5245,11 @@ export const DAYS = [
      {
       "q": "Картинка 6",
       "a": "карамбола",
+      "alt": [
+       "старфрут",
+       "тропическая звезда",
+       "starfruit"
+      ],
       "img": "img/fruit-zoom/5.jpg",
       "credit": "общественное достояние",
       "link": "https://commons.wikimedia.org/wiki/File:Averrhoa_carambola_ARS_k5735-7.jpg",
