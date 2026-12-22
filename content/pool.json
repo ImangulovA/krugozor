@@ -1463,7 +1463,8 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/List_of_largest_cities"
-  ]
+  ],
+  "bench": "оценка 22.12.2026 (REVIEW_2026-12-22_days19-26.md): «опять география, хорошо, но поставить в запас»"
  },
  {
   "id": "flag-detail",
@@ -11944,20 +11945,20 @@
   ],
   "items": [
    [
-    "спагетти",
-    "верёвочки"
+    "джемелли",
+    "близнецы"
    ],
    [
-    "вермишель",
-    "червячки"
+    "тальятелле",
+    "нарезанные"
    ],
    [
     "лингвини",
     "язычки"
    ],
    [
-    "фарфалле",
-    "бабочки"
+    "кампанелле",
+    "колокольчики"
    ],
    [
     "орекьетте",
@@ -11984,22 +11985,8 @@
     "ракушки"
    ]
   ],
-  "note": "Спагетти -- уменьшительное от spago, «бечёвка». Строццапрети, по одной из легенд, названы так, потому что ими давились жадные священники.",
+  "note": "Джемелли -- две закрученные вместе трубочки, кампанелле -- конусы с волнистым краем, тальятелле -- от tagliare, «резать». Строццапрети, по одной из легенд, названы так, потому что ими давились жадные священники.",
   "reserve": [
-   {
-    "item": [
-     "джемелли",
-     "близнецы"
-    ],
-    "why": "запас 18.12"
-   },
-   {
-    "item": [
-     "кампанелле",
-     "колокольчики"
-    ],
-    "why": "запас 18.12"
-   },
    {
     "item": [
      "лумаке",
@@ -12023,10 +12010,24 @@
    },
    {
     "item": [
-     "тальятелле",
-     "нарезанные"
+     "спагетти",
+     "верёвочки"
     ],
-    "why": "запас 18.12"
+    "why": "оценка 22.12.2026 (REVIEW_2026-12-22_days19-26.md): x"
+   },
+   {
+    "item": [
+     "фарфалле",
+     "бабочки"
+    ],
+    "why": "оценка 22.12.2026 (REVIEW_2026-12-22_days19-26.md): x"
+   },
+   {
+    "item": [
+     "вермишель",
+     "червячки"
+    ],
+    "why": "оценка 22.12.2026 (REVIEW_2026-12-22_days19-26.md): x"
    }
   ],
   "was": {
@@ -12034,16 +12035,16 @@
    "why": "оценка 18.12.2026 (REVIEW_2026-12-17_days15-19.md): «лучше переделай игру в сопоставление паста -- из-за чего так названа (следи за отсутствием однокоренных)»"
   },
   "sources": [
-   "https://en.wikipedia.org/wiki/Spaghetti",
-   "https://en.wikipedia.org/wiki/Vermicelli",
    "https://en.wikipedia.org/wiki/Linguine",
-   "https://en.wikipedia.org/wiki/Farfalle",
    "https://en.wikipedia.org/wiki/Orecchiette",
    "https://en.wikipedia.org/wiki/Penne",
    "https://en.wikipedia.org/wiki/Fusilli",
    "https://en.wikipedia.org/wiki/Cavatappi",
    "https://en.wikipedia.org/wiki/Strozzapreti",
-   "https://en.wikipedia.org/wiki/Conchiglie"
+   "https://en.wikipedia.org/wiki/Conchiglie",
+   "https://en.wikipedia.org/wiki/Gemelli_(pasta)",
+   "https://en.wikipedia.org/wiki/Campanelle",
+   "https://en.wikipedia.org/wiki/Tagliatelle"
   ]
  },
  {
