@@ -7340,7 +7340,7 @@ export const DAYS = [
    },
    {
     "id": "car-zoom",
-    "title": "Машина по кусочку",
+    "title": "Что за машина?",
     "section": "Масс-культура",
     "engine": "pairs",
     "prompt": "Сопоставьте машину с фото.",

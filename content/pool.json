@@ -6804,7 +6804,7 @@
  },
  {
   "id": "car-zoom",
-  "title": "Машина по кусочку",
+  "title": "Что за машина?",
   "section": "Масс-культура",
   "engine": "pairs",
   "visual": true,
@@ -6939,7 +6939,8 @@
     "DeLorean|Делориан",
     "Porsche 911|Порше 911",
     "Tesla Cybertruck|Кибертрак|Cybertruck"
-   ]
+   ],
+   "title": "Машина по кусочку"
   },
   "pics": true,
   "cols": [
