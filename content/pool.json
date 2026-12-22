@@ -13341,10 +13341,10 @@
   "groups": {
    "Шахматы": [
     "Жареная печень / Fried Liver",
-    "Отравленная пешка / Poisoned Pawn",
+    "Обезьяний зад / Monkey's Bum",
     "Франкенштейн-Дракула / Frankenstein-Dracula",
-    "Гамбит Хеллоуин / Halloween Gambit",
-    "Защита гиппопотама / Hippopotamus",
+    "Хеллоуин / Halloween",
+    "Гиппопотам / Hippopotamus",
     "Орангутан / Orangutan"
    ],
    "Коктейль": [
@@ -13358,22 +13358,22 @@
   },
   "reserve": [
    {
-    "item": "Обезьяний зад / Monkey's Bum (шахматы)",
-    "why": "запас"
-   },
-   {
     "item": "Последнее слово / Last Word (коктейль)",
     "why": "запас"
    },
    {
     "item": "Ржавый гвоздь / Rusty Nail (коктейль)",
     "why": "запас"
+   },
+   {
+    "item": "Отравленная пешка / Poisoned Pawn (шахматы)",
+    "why": "убрано 22.12: слово «пешка» выдаёт ответ"
    }
   ],
-  "note": "Франкенштейн-Дракула -- вариант венской партии, Орангутан -- дебют Сокольского 1.b4. «Смерть после полудня» -- шампанское с абсентом, рецепт Хемингуэя.",
+  "note": "Франкенштейн-Дракула -- вариант венской партии, Орангутан -- дебют Сокольского 1.b4. «Смерть после полудня» -- шампанское с абсентом, рецепт Хемингуэя. «Обезьяний зад» -- вариант современной защиты.",
   "sources": [
    "https://en.wikipedia.org/wiki/Fried_Liver_Attack",
-   "https://en.wikipedia.org/wiki/Poisoned_Pawn_Variation",
+   "https://en.wikipedia.org/wiki/Modern_Defense#Monkey's_Bum",
    "https://en.wikipedia.org/wiki/Vienna_Game",
    "https://en.wikipedia.org/wiki/Halloween_Gambit",
    "https://en.wikipedia.org/wiki/Hippopotamus_Defence",
