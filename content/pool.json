@@ -2032,7 +2032,9 @@
   "cols": [
    "Правитель",
    "Прозвище"
-  ]
+  ],
+  "parked": "оценка 22.12.2026 (REVIEW_2026-12-22_days19-26.md): «всё слишком просто можем попробовать потом но щас не ок»",
+  "parked_note": "сделать сложнее и вернуть потом; пункты 8 и 10 помечены x"
  },
  {
   "id": "before-1900",
@@ -3589,12 +3591,12 @@
     "Сайнфелд / Seinfeld"
    ],
    [
-    "Dunder Mifflin",
-    "Офис / The Office"
+    "Central Perk",
+    "Друзья / Friends"
    ],
    [
-    "Wonka",
-    "Чарли и шоколадная фабрика / Charlie and the Chocolate Factory"
+    "Tyrell Corporation",
+    "Бегущий по лезвию / Blade Runner"
    ],
    [
     "Umbrella Corporation",
@@ -3613,8 +3615,8 @@
     "Золотой телёнок"
    ],
    [
-    "Acme",
-    "Looney Tunes"
+    "Initech",
+    "Офисное пространство / Office Space"
    ]
   ],
   "reserve": [
@@ -3623,47 +3625,55 @@
      "Los Pollos Hermanos",
      "Во все тяжкие"
     ],
-    "why": "решение 29 (06.12.2026)"
-   },
-   {
-    "item": [
-     "Central Perk",
-     "Друзья"
-    ],
-    "why": "решение 29 (06.12.2026)"
+    "why": "решение 29 (06.12.2026)",
+    "rejected": "оценка 22.12.2026 (REVIEW_2026-12-22_days19-26.md): x"
    },
    {
     "item": [
      "Pizza Planet",
      "История игрушек"
     ],
-    "why": "запас"
-   },
-   {
-    "item": [
-     "Tyrell Corporation",
-     "Бегущий по лезвию"
-    ],
-    "why": "запас"
-   },
-   {
-    "item": [
-     "Initech",
-     "Офисное пространство"
-    ],
-    "why": "запас"
+    "why": "запас",
+    "rejected": "оценка 22.12.2026 (REVIEW_2026-12-22_days19-26.md): x"
    },
    {
     "item": [
      "Krusty Krab",
      "Губка Боб Квадратные Штаны"
     ],
-    "why": "запас"
+    "why": "запас",
+    "rejected": "оценка 22.12.2026 (REVIEW_2026-12-22_days19-26.md): x"
+   },
+   {
+    "item": [
+     "Dunder Mifflin",
+     "Офис / The Office"
+    ],
+    "why": "оценка 22.12.2026 (REVIEW_2026-12-22_days19-26.md): x"
+   },
+   {
+    "item": [
+     "Wonka",
+     "Чарли и шоколадная фабрика / Charlie and the Chocolate Factory"
+    ],
+    "why": "оценка 22.12.2026 (REVIEW_2026-12-22_days19-26.md): x"
+   },
+   {
+    "item": [
+     "Acme",
+     "Looney Tunes"
+    ],
+    "why": "оценка 22.12.2026 (REVIEW_2026-12-22_days19-26.md): x"
    }
   ],
   "cols": [
    "Компания",
    "Откуда"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Central_Perk",
+   "https://en.wikipedia.org/wiki/Tyrell_Corporation",
+   "https://en.wikipedia.org/wiki/Office_Space"
   ]
  },
  {
@@ -3913,7 +3923,8 @@
     "why": "запас 17.12",
     "source": "https://ru.wikipedia.org/wiki/%D0%97%D1%83%D1%80%D0%B1%D0%B0%D0%B3%D0%B0%D0%BD"
    }
-  ]
+  ],
+  "parked": "оценка 22.12.2026 (REVIEW_2026-12-22_days19-26.md): «в запрас, не нравится»"
  },
  {
   "id": "brand-pivot",
@@ -6795,25 +6806,12 @@
   "id": "car-zoom",
   "title": "Машина по кусочку",
   "section": "Масс-культура",
-  "engine": "reveal",
+  "engine": "pairs",
   "visual": true,
   "era": "mixed",
   "difficulty": 2,
-  "prompt": "Угадайте модель машины по фрагменту фото.",
-  "answers": [
-   "Volkswagen Жук|Фольксваген Жук|Жук|Beetle",
-   "ВАЗ-2101|Копейка|Жигули",
-   "ГАЗ-21|Волга",
-   "Mini|Мини",
-   "Fiat 500|Фиат 500",
-   "Citroën 2CV|Ситроен 2CV|2CV",
-   "Ford Model T|Форд Т|Модель Т",
-   "DeLorean|Делориан",
-   "Porsche 911|Порше 911",
-   "Tesla Cybertruck|Кибертрак|Cybertruck"
-  ],
+  "prompt": "Сопоставьте машину с фото.",
   "images": "Википедия/Викисклад, свободные лицензии",
-  "mode": "zoom",
   "media": [
    {
     "src": "img/car-zoom/0.jpg",
@@ -6925,7 +6923,72 @@
      1.25
     ]
    }
-  ]
+  ],
+  "was": {
+   "engine": "reveal",
+   "mode": "zoom",
+   "prompt": "Угадайте модель машины по фрагменту фото.",
+   "answers": [
+    "Volkswagen Жук|Фольксваген Жук|Жук|Beetle",
+    "ВАЗ-2101|Копейка|Жигули",
+    "ГАЗ-21|Волга",
+    "Mini|Мини",
+    "Fiat 500|Фиат 500",
+    "Citroën 2CV|Ситроен 2CV|2CV",
+    "Ford Model T|Форд Т|Модель Т",
+    "DeLorean|Делориан",
+    "Porsche 911|Порше 911",
+    "Tesla Cybertruck|Кибертрак|Cybertruck"
+   ]
+  },
+  "pics": true,
+  "cols": [
+   "Фото",
+   "Машина"
+  ],
+  "items": [
+   [
+    "Картинка 1",
+    "Volkswagen Жук"
+   ],
+   [
+    "Картинка 2",
+    "ВАЗ-2101"
+   ],
+   [
+    "Картинка 3",
+    "ГАЗ-21"
+   ],
+   [
+    "Картинка 4",
+    "Mini"
+   ],
+   [
+    "Картинка 5",
+    "Fiat 500"
+   ],
+   [
+    "Картинка 6",
+    "Citroën 2CV"
+   ],
+   [
+    "Картинка 7",
+    "Ford Model T"
+   ],
+   [
+    "Картинка 8",
+    "DeLorean"
+   ],
+   [
+    "Картинка 9",
+    "Porsche 911"
+   ],
+   [
+    "Картинка 10",
+    "Tesla Cybertruck"
+   ]
+  ],
+  "review_note": "оценка 22.12.2026 (REVIEW_2026-12-22_days19-26.md): «это лучше сделать сопоставлением»"
  },
  {
   "id": "mushroom-zoom",
@@ -7605,36 +7668,36 @@
   "prompt": "Сопоставьте спин-офф с тем, из чего он вырос.",
   "items": [
    [
-    "«Лучше звоните Солу» / Better Call Saul",
-    "«Во все тяжкие» / Breaking Bad"
+    "«Лу Грант» / Lou Grant",
+    "«Шоу Мэри Тайлер Мур» / The Mary Tyler Moore Show"
    ],
    [
-    "«Джоуи» / Joey",
-    "«Друзья» / Friends"
+    "«Торчвуд» / Torchwood",
+    "«Доктор Кто» / Doctor Who"
    ],
    [
     "«Фрейзер» / Frasier",
     "«Весёлая компания» / Cheers"
    ],
    [
-    "«Детство Шелдона» / Young Sheldon",
-    "«Теория большого взрыва» / The Big Bang Theory"
+    "«Симпсоны» / The Simpsons",
+    "«Шоу Трейси Ульман» / The Tracey Ullman Show"
    ],
    [
-    "«Дом Дракона» / House of the Dragon",
-    "«Игра престолов» / Game of Thrones"
+    "«Андор» / Andor",
+    "«Изгой-один» / Rogue One"
    ],
    [
     "«Частная практика» / Private Practice",
     "«Анатомия страсти» / Grey's Anatomy"
    ],
    [
-    "«Ангел» / Angel",
-    "«Баффи — истребительница вампиров» / Buffy the Vampire Slayer"
+    "«Зена — королева воинов» / Xena: Warrior Princess",
+    "«Удивительные странствия Геракла» / Hercules: The Legendary Journeys"
    ],
    [
-    "«Шоу Кливленда» / The Cleveland Show",
-    "«Гриффины» / Family Guy"
+    "«Морк и Минди» / Mork & Mindy",
+    "«Счастливые дни» / Happy Days"
    ],
    [
     "«Дарья» / Daria",
@@ -7651,26 +7714,72 @@
      "«Пингвины из Мадагаскара»",
      "«Мадагаскар»"
     ],
-    "why": "п. 4: ответ в названии"
-   },
-   {
-    "item": [
-     "«Торчвуд»",
-     "«Доктор Кто»"
-    ],
-    "why": "запас"
+    "why": "п. 4: ответ в названии",
+    "rejected": "оценка 22.12.2026 (REVIEW_2026-12-22_days19-26.md): x"
    },
    {
     "item": [
      "«Миньоны»",
      "«Гадкий я»"
     ],
-    "why": "решение 30 (06.12.2026): заменено на Кота в сапогах"
+    "why": "решение 30 (06.12.2026): заменено на Кота в сапогах",
+    "rejected": "оценка 22.12.2026 (REVIEW_2026-12-22_days19-26.md): x"
+   },
+   {
+    "item": [
+     "«Джоуи» / Joey",
+     "«Друзья» / Friends"
+    ],
+    "why": "оценка 22.12.2026 (REVIEW_2026-12-22_days19-26.md): x"
+   },
+   {
+    "item": [
+     "«Ангел» / Angel",
+     "«Баффи — истребительница вампиров» / Buffy the Vampire Slayer"
+    ],
+    "why": "оценка 22.12.2026 (REVIEW_2026-12-22_days19-26.md): x"
+   },
+   {
+    "item": [
+     "«Детство Шелдона» / Young Sheldon",
+     "«Теория большого взрыва» / The Big Bang Theory"
+    ],
+    "why": "оценка 22.12.2026 (REVIEW_2026-12-22_days19-26.md): x"
+   },
+   {
+    "item": [
+     "«Шоу Кливленда» / The Cleveland Show",
+     "«Гриффины» / Family Guy"
+    ],
+    "why": "оценка 22.12.2026 (REVIEW_2026-12-22_days19-26.md): x"
+   },
+   {
+    "item": [
+     "«Лучше звоните Солу» / Better Call Saul",
+     "«Во все тяжкие» / Breaking Bad"
+    ],
+    "why": "оценка 22.12.2026 (REVIEW_2026-12-22_days19-26.md): x"
+   },
+   {
+    "item": [
+     "«Дом Дракона» / House of the Dragon",
+     "«Игра престолов» / Game of Thrones"
+    ],
+    "why": "оценка 22.12.2026 (REVIEW_2026-12-22_days19-26.md): x"
    }
   ],
   "cols": [
    "Спин-офф",
    "Откуда вырос"
+  ],
+  "note": "«Симпсоны» начинались как короткие заставки в «Шоу Трейси Ульман» (1987). «Морк и Минди» выросли из серии «Счастливых дней», где Робин Уильямс впервые сыграл пришельца Морка. «Лу Грант» -- редкий случай, когда из комедии вырос драматический сериал. «Андор» -- приквел фильма «Изгой-один».",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Torchwood",
+   "https://en.wikipedia.org/wiki/Xena:_Warrior_Princess",
+   "https://en.wikipedia.org/wiki/The_Simpsons",
+   "https://en.wikipedia.org/wiki/Mork_&_Mindy",
+   "https://en.wikipedia.org/wiki/Lou_Grant_(TV_series)",
+   "https://en.wikipedia.org/wiki/Andor_(TV_series)"
   ]
  },
  {
@@ -7925,19 +8034,38 @@
     "«Челюсти» / Jaws",
     "«Психо» / Psycho",
     "«Шрек» / Shrek",
-    "«Бойцовский клуб» / Fight Club",
+    "«Миссис Даутфайр» / Mrs. Doubtfire",
     "«Крепкий орешек» / Die Hard"
    ],
    "Оригинальный сценарий": [
     "«Титаник» / Titanic",
     "«Назад в будущее» / Back to the Future",
-    "«Матрица» / The Matrix",
+    "«Вечное сияние чистого разума» / Eternal Sunshine of the Spotless Mind",
     "«Начало» / Inception",
     "«Аватар» / Avatar",
-    "«Криминальное чтиво» / Pulp Fiction"
+    "«Шоу Трумана» / The Truman Show"
    ]
   },
-  "note": "Подвохи: «Шрек» — по детской книжке Уильяма Стейга (1990), «Крепкий орешек» — по роману Родерика Торпа «Ничто не вечно»."
+  "note": "Подвохи: «Шрек» — по детской книжке Уильяма Стейга (1990), «Крепкий орешек» — по роману Родерика Торпа «Ничто не вечно». «Миссис Даутфайр» -- по роману Энн Файн «Мадам Даутфайр». «Шоу Трумана» (Эндрю Никкол) и «Вечное сияние чистого разума» (Чарли Кауфман) -- оригинальные сценарии.",
+  "reserve": [
+   {
+    "item": "«Криминальное чтиво» / Pulp Fiction",
+    "why": "оценка 22.12.2026 (REVIEW_2026-12-22_days19-26.md): «слишком просто можно подобрать более сложные примеры», x"
+   },
+   {
+    "item": "«Матрица» / The Matrix",
+    "why": "оценка 22.12.2026 (REVIEW_2026-12-22_days19-26.md): «слишком просто можно подобрать более сложные примеры», x"
+   },
+   {
+    "item": "«Бойцовский клуб» / Fight Club",
+    "why": "оценка 22.12.2026 (REVIEW_2026-12-22_days19-26.md): «слишком просто можно подобрать более сложные примеры», x"
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mrs._Doubtfire",
+   "https://en.wikipedia.org/wiki/The_Truman_Show",
+   "https://en.wikipedia.org/wiki/Eternal_Sunshine_of_the_Spotless_Mind"
+  ]
  },
  {
   "id": "band-members",
@@ -8063,16 +8191,16 @@
     "Мадонна"
    ],
    [
-    "Chasing Cars",
-    "Snow Patrol"
+    "Mr. Brightside",
+    "The Killers"
    ],
    [
     "Since U Been Gone",
     "Келли Кларксон"
    ],
    [
-    "Take Me Out",
-    "Franz Ferdinand"
+    "Seven Nation Army",
+    "The White Stripes"
    ],
    [
     "Bad Day",
@@ -8087,22 +8215,15 @@
     "Нелли Фуртадо"
    ],
    [
-    "Hot n Cold",
-    "Кэти Перри"
+    "Crazy",
+    "Gnarls Barkley"
    ],
    [
-    "Boulevard of Broken Dreams",
-    "Green Day"
+    "Rehab",
+    "Эми Уайнхаус"
    ]
   ],
   "reserve": [
-   {
-    "item": [
-     "Crazy",
-     "Gnarls Barkley"
-    ],
-    "why": "затёртые хиты (решение 36, 06.12.2026)"
-   },
    {
     "item": [
      "Umbrella",
@@ -8119,20 +8240,6 @@
    },
    {
     "item": [
-     "Mr. Brightside",
-     "The Killers"
-    ],
-    "why": "затёртые хиты (решение 36, 06.12.2026)"
-   },
-   {
-    "item": [
-     "Seven Nation Army",
-     "The White Stripes"
-    ],
-    "why": "затёртые хиты (решение 36, 06.12.2026)"
-   },
-   {
-    "item": [
      "Hips Don't Lie",
      "Шакира"
     ],
@@ -8142,13 +8249,6 @@
     "item": [
      "Lose Yourself",
      "Эминем"
-    ],
-    "why": "затёртые хиты (решение 36, 06.12.2026)"
-   },
-   {
-    "item": [
-     "Rehab",
-     "Эми Уайнхаус"
     ],
     "why": "затёртые хиты (решение 36, 06.12.2026)"
    },
@@ -8193,11 +8293,45 @@
      "Джеймс Блант"
     ],
     "why": "запас"
+   },
+   {
+    "item": [
+     "Hot n Cold",
+     "Кэти Перри"
+    ],
+    "why": "оценка 22.12.2026 (REVIEW_2026-12-22_days19-26.md): x"
+   },
+   {
+    "item": [
+     "Chasing Cars",
+     "Snow Patrol"
+    ],
+    "why": "оценка 22.12.2026 (REVIEW_2026-12-22_days19-26.md): x"
+   },
+   {
+    "item": [
+     "Take Me Out",
+     "Franz Ferdinand"
+    ],
+    "why": "оценка 22.12.2026 (REVIEW_2026-12-22_days19-26.md): x"
+   },
+   {
+    "item": [
+     "Boulevard of Broken Dreams",
+     "Green Day"
+    ],
+    "why": "оценка 22.12.2026 (REVIEW_2026-12-22_days19-26.md): x"
    }
   ],
   "cols": [
    "Хит",
    "Исполнитель"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Crazy_(Gnarls_Barkley_song)",
+   "https://en.wikipedia.org/wiki/Mr._Brightside",
+   "https://en.wikipedia.org/wiki/Seven_Nation_Army",
+   "https://en.wikipedia.org/wiki/Rehab_(Amy_Winehouse_song)"
   ]
  },
  {
@@ -8254,7 +8388,8 @@
   "cols": [
    "Песня",
    "Исполнитель"
-  ]
+  ],
+  "parked": "оценка 22.12.2026 (REVIEW_2026-12-22_days19-26.md): «не хотим русский мир»"
  },
  {
   "id": "rapper-or-river",
@@ -8687,7 +8822,8 @@
     "Фобос",
     "Энцелад"
    ]
-  }
+  },
+  "parked": "оценка 22.12.2026 (REVIEW_2026-12-22_days19-26.md): «слишком просто, в помойку»"
  },
  {
   "id": "chem-formula",
@@ -8811,7 +8947,8 @@
     ],
     "why": "запас"
    }
-  ]
+  ],
+  "parked": "оценка 22.12.2026 (REVIEW_2026-12-22_days19-26.md): «слишком сложно в пизду»"
  },
  {
   "id": "mammal-or-not",
@@ -8929,7 +9066,8 @@
     "Дол-Гулдур"
    ]
   },
-  "note": "Рохтак — город в Индии, Минас — в Уругвае, Ургенч — в Узбекистане, Эрзурум — в Турции, Мазари-Шариф — в Афганистане."
+  "note": "Рохтак — город в Индии, Минас — в Уругвае, Ургенч — в Узбекистане, Эрзурум — в Турции, Мазари-Шариф — в Афганистане.",
+  "parked": "оценка 22.12.2026 (REVIEW_2026-12-22_days19-26.md): «расизм, лучше убрать, не нравится»"
  },
  {
   "id": "currency",
@@ -8985,7 +9123,8 @@
   "cols": [
    "Валюта",
    "Страна"
-  ]
+  ],
+  "bench": "оценка 22.12.2026 (REVIEW_2026-12-22_days19-26.md): «простовато, убери в запас»"
  },
  {
   "id": "landlocked",
@@ -9039,24 +9178,24 @@
     "Средиземное море"
    ],
    [
-    "Енисей",
-    "Карское море"
+    "Замбези",
+    "Индийский океан"
    ],
    [
-    "Амур",
-    "Охотское море (Амурский лиман)"
+    "Нигер",
+    "Гвинейский залив"
    ],
    [
-    "Рейн",
-    "Северное море"
+    "Маккензи",
+    "море Бофорта"
    ],
    [
     "Янцзы",
     "Восточно-Китайское море"
    ],
    [
-    "Лена",
-    "море Лаптевых"
+    "Юкон",
+    "Берингово море"
    ],
    [
     "Миссисипи",
@@ -9098,13 +9237,6 @@
    },
    {
     "item": [
-     "Замбези",
-     "Индийский океан"
-    ],
-    "why": "запас (не сверено с Wikidata)"
-   },
-   {
-    "item": [
      "Инд",
      "Аравийское море"
     ],
@@ -9116,11 +9248,45 @@
      "Бохайский залив"
     ],
     "why": "запас (не сверено с Wikidata)"
+   },
+   {
+    "item": [
+     "Енисей",
+     "Карское море"
+    ],
+    "why": "оценка 22.12.2026 (REVIEW_2026-12-22_days19-26.md): «добавь больше африки и сев америки и меньше евразии и россии»"
+   },
+   {
+    "item": [
+     "Амур",
+     "Охотское море (Амурский лиман)"
+    ],
+    "why": "оценка 22.12.2026 (REVIEW_2026-12-22_days19-26.md): «добавь больше африки и сев америки и меньше евразии и россии»"
+   },
+   {
+    "item": [
+     "Лена",
+     "море Лаптевых"
+    ],
+    "why": "оценка 22.12.2026 (REVIEW_2026-12-22_days19-26.md): «добавь больше африки и сев америки и меньше евразии и россии»"
+   },
+   {
+    "item": [
+     "Рейн",
+     "Северное море"
+    ],
+    "why": "оценка 22.12.2026 (REVIEW_2026-12-22_days19-26.md): «добавь больше африки и сев америки и меньше евразии и россии»"
    }
   ],
   "cols": [
    "Река",
    "Куда впадает"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Zambezi",
+   "https://en.wikipedia.org/wiki/Niger_River",
+   "https://en.wikipedia.org/wiki/Yukon_River",
+   "https://en.wikipedia.org/wiki/Mackenzie_River"
   ]
  },
  {
@@ -9276,44 +9442,44 @@
   "prompt": "Сопоставьте событие с годом.",
   "items": [
    [
-    "Великий пожар в Лондоне",
-    "1666"
+    "танцевальная чума в Страсбурге",
+    "1518"
    ],
    [
-    "падение Берлинской стены",
-    "1989"
+    "потоп из патоки в Бостоне",
+    "1919"
    ],
    [
-    "полёт Гагарина",
-    "1961"
+    "из Лувра украли «Мону Лизу»",
+    "1911"
    ],
    [
-    "высадка союзников в Нормандии",
-    "1944"
+    "Великое зловоние в Лондоне",
+    "1858"
    ],
    [
-    "распад СССР",
-    "1991"
+    "пивной потоп в Лондоне",
+    "1814"
    ],
    [
     "Лютер опубликовал 95 тезисов",
     "1517"
    ],
    [
-    "первые Олимпийские игры современности",
-    "1896"
+    "эпидемия смеха в Танганьике",
+    "1962"
    ],
    [
-    "крещение Руси",
-    "988"
+    "крах тюльпаномании в Голландии",
+    "1637"
    ],
    [
     "открыли гробницу Тутанхамона",
     "1922"
    ],
    [
-    "гибель «Титаника»",
-    "1912"
+    "станция «Скайлэб» упала на Австралию",
+    "1979"
    ]
   ],
   "reserve": [
@@ -9386,11 +9552,80 @@
      "1453"
     ],
     "why": "запас"
+   },
+   {
+    "item": [
+     "Великий пожар в Лондоне",
+     "1666"
+    ],
+    "why": "оценка 22.12.2026 (REVIEW_2026-12-22_days19-26.md): x («сильно более обскурные»)"
+   },
+   {
+    "item": [
+     "крещение Руси",
+     "988"
+    ],
+    "why": "оценка 22.12.2026 (REVIEW_2026-12-22_days19-26.md): x («сильно более обскурные»)"
+   },
+   {
+    "item": [
+     "распад СССР",
+     "1991"
+    ],
+    "why": "оценка 22.12.2026 (REVIEW_2026-12-22_days19-26.md): x («сильно более обскурные»)"
+   },
+   {
+    "item": [
+     "высадка союзников в Нормандии",
+     "1944"
+    ],
+    "why": "оценка 22.12.2026 (REVIEW_2026-12-22_days19-26.md): x («сильно более обскурные»)"
+   },
+   {
+    "item": [
+     "полёт Гагарина",
+     "1961"
+    ],
+    "why": "оценка 22.12.2026 (REVIEW_2026-12-22_days19-26.md): x («сильно более обскурные»)"
+   },
+   {
+    "item": [
+     "падение Берлинской стены",
+     "1989"
+    ],
+    "why": "оценка 22.12.2026 (REVIEW_2026-12-22_days19-26.md): x («сильно более обскурные»)"
+   },
+   {
+    "item": [
+     "первые Олимпийские игры современности",
+     "1896"
+    ],
+    "why": "оценка 22.12.2026 (REVIEW_2026-12-22_days19-26.md): x («сильно более обскурные»)"
+   },
+   {
+    "item": [
+     "гибель «Титаника»",
+     "1912"
+    ],
+    "why": "оценка 22.12.2026 (REVIEW_2026-12-22_days19-26.md): x («сильно более обскурные»)"
    }
   ],
   "cols": [
    "Событие",
    "Год"
+  ],
+  "note": "В Страсбурге 1518 года сотни людей неделями танцевали на улицах. Лондонский пивной потоп: лопнул чан пивоварни, погибли 8 человек. Великое зловоние: Темза летом 1858-го воняла так, что парламент срочно одобрил канализацию. В Бостоне 1919 года волна патоки затопила квартал.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dancing_plague_of_1518",
+   "https://en.wikipedia.org/wiki/Tulip_mania",
+   "https://en.wikipedia.org/wiki/London_Beer_Flood",
+   "https://en.wikipedia.org/wiki/Great_Stink",
+   "https://en.wikipedia.org/wiki/Mona_Lisa",
+   "https://en.wikipedia.org/wiki/Great_Molasses_Flood",
+   "https://en.wikipedia.org/wiki/Tanganyika_laughter_epidemic",
+   "https://en.wikipedia.org/wiki/Skylab",
+   "https://en.wikipedia.org/wiki/Ninety-five_Theses",
+   "https://en.wikipedia.org/wiki/KV62"
   ]
  },
  {
@@ -10226,7 +10461,8 @@
     "why": "запас 17.12",
     "source": "https://ru.wiktionary.org/wiki/artist"
    }
-  ]
+  ],
+  "parked": "оценка 22.12.2026 (REVIEW_2026-12-22_days19-26.md): «минус, слишком просто»"
  },
  {
   "id": "noun-gender",
@@ -10254,7 +10490,8 @@
     "моль",
     "канифоль"
    ]
-  }
+  },
+  "parked": "оценка 22.12.2026 (REVIEW_2026-12-22_days19-26.md): «слишком просто в помойку»"
  },
  {
   "id": "he-and-she",
@@ -10502,12 +10739,12 @@
   "prompt": "Сопоставьте первую строку с автором.",
   "items": [
    [
-    "«Проснувшись однажды утром после беспокойного сна, Грегор Замза обнаружил…»",
-    "Франц Кафка"
+    "«Давно уже я привык укладываться рано»",
+    "Марсель Пруст"
    ],
    [
-    "«Земную жизнь пройдя до половины, я очутился в сумрачном лесу»",
-    "Данте Алигьери"
+    "«Зовите меня Измаил»",
+    "Герман Мелвилл"
    ],
    [
     "«Сегодня умерла мама. Или, может, вчера, не знаю»",
@@ -10530,12 +10767,12 @@
     "Габриэль Гарсиа Маркес"
    ],
    [
-    "«Мистер и миссис Дурсль проживали в доме номер четыре…»",
-    "Джоан Роулинг"
+    "«Это было лучшее из всех времён, это было худшее из всех времён…»",
+    "Чарльз Диккенс"
    ],
    [
-    "«В земле была нора, а в норе жил хоббит»",
-    "Джон Р. Р. Толкин"
+    "«Все знают, что молодой человек, располагающий средствами, должен подыскивать себе жену»",
+    "Джейн Остин"
    ],
    [
     "«Был холодный ясный апрельский день, и часы пробили тринадцать»",
@@ -10548,33 +10785,55 @@
      "«Все счастливые семьи похожи друг на друга…»",
      "Лев Толстой"
     ],
-    "why": "мировой топ-1 первых строк (п. 1); русских больше трёх (п. 3)"
+    "why": "мировой топ-1 первых строк (п. 1); русских больше трёх (п. 3)",
+    "rejected": "оценка 22.12.2026 (REVIEW_2026-12-22_days19-26.md): x"
    },
    {
     "item": [
      "«Мой дядя самых честных правил…»",
      "Александр Пушкин"
     ],
-    "why": "мировой топ первых строк (решение 35, 06.12.2026)"
+    "why": "мировой топ первых строк (решение 35, 06.12.2026)",
+    "rejected": "оценка 22.12.2026 (REVIEW_2026-12-22_days19-26.md): x"
    },
    {
     "item": [
-     "«Зовите меня Измаил»",
-     "Герман Мелвилл"
+     "«Земную жизнь пройдя до половины, я очутился в сумрачном лесу»",
+     "Данте Алигьери"
     ],
-    "why": "мировой топ первых строк (решение 35, 06.12.2026)"
+    "why": "оценка 22.12.2026 (REVIEW_2026-12-22_days19-26.md): x"
    },
    {
     "item": [
-     "«Это было лучшее из всех времён, это было худшее из всех времён…»",
-     "Чарльз Диккенс"
+     "«Мистер и миссис Дурсль проживали в доме номер четыре…»",
+     "Джоан Роулинг"
     ],
-    "why": "мировой топ первых строк (решение 35, 06.12.2026)"
+    "why": "оценка 22.12.2026 (REVIEW_2026-12-22_days19-26.md): x"
+   },
+   {
+    "item": [
+     "«В земле была нора, а в норе жил хоббит»",
+     "Джон Р. Р. Толкин"
+    ],
+    "why": "оценка 22.12.2026 (REVIEW_2026-12-22_days19-26.md): x"
+   },
+   {
+    "item": [
+     "«Проснувшись однажды утром после беспокойного сна, Грегор Замза обнаружил…»",
+     "Франц Кафка"
+    ],
+    "why": "оценка 22.12.2026 (REVIEW_2026-12-22_days19-26.md): x"
    }
   ],
   "cols": [
    "Первая строка",
    "Автор"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Moby-Dick",
+   "https://en.wikipedia.org/wiki/A_Tale_of_Two_Cities",
+   "https://en.wikipedia.org/wiki/Pride_and_Prejudice",
+   "https://en.wikipedia.org/wiki/In_Search_of_Lost_Time"
   ]
  },
  {
@@ -12825,5 +13084,502 @@
    "строццапрети": "русские написания плавают (строццапрети / страццапрети), засчёт тут не нужен (groups)"
   },
   "parked": "оценка 18.12.2026 (REVIEW_2026-12-17_days15-19.md): «переделано в pasta-names (сопоставление: паста -- что значит название)»"
+ },
+ {
+  "id": "spells-or-law",
+  "title": "Заклинание или право?",
+  "section": "Язык",
+  "engine": "groups",
+  "visual": false,
+  "era": "world",
+  "difficulty": 3,
+  "prompt": "Что из этого заклинание из «Гарри Поттера», а что настоящий юридический термин на латыни?",
+  "groups": {
+   "Заклинание из «Гарри Поттера»": [
+    "Mobilicorpus",
+    "Finite Incantatem",
+    "Specialis Revelio",
+    "Cave Inimicum",
+    "Rennervate",
+    "Impedimenta"
+   ],
+   "Юридическая латынь": [
+    "Habeas corpus",
+    "Ultra vires",
+    "Mens rea",
+    "Res judicata",
+    "Nolle prosequi",
+    "Obiter dictum"
+   ]
+  },
+  "reserve": [
+   {
+    "item": "Priori Incantatem",
+    "why": "запас (заклинание)"
+   },
+   {
+    "item": "Salvio Hexia",
+    "why": "запас (заклинание)"
+   },
+   {
+    "item": "Deprimo",
+    "why": "запас (заклинание)"
+   },
+   {
+    "item": "Piertotum Locomotor",
+    "why": "запас (заклинание)"
+   },
+   {
+    "item": "Amicus curiae",
+    "why": "запас (право)"
+   },
+   {
+    "item": "Corpus delicti",
+    "why": "запас (право)"
+   },
+   {
+    "item": "Sub judice",
+    "why": "запас (право)"
+   },
+   {
+    "item": "Actus reus",
+    "why": "запас (право)"
+   },
+   {
+    "item": "Certiorari",
+    "why": "запас (право)"
+   }
+  ],
+  "note": "Mens rea -- «виновный умысел», res judicata -- «дело решено», nolle prosequi -- отказ обвинения от преследования, obiter dictum -- «сказанное попутно» в решении суда. Mobilicorpus двигает тело, Finite Incantatem снимает чары, Cave Inimicum защищает лагерь.",
+  "sources": [
+   "https://harrypotter.fandom.com/wiki/List_of_spells",
+   "https://en.wikipedia.org/wiki/Habeas_corpus",
+   "https://en.wikipedia.org/wiki/Ultra_vires",
+   "https://en.wikipedia.org/wiki/Mens_rea",
+   "https://en.wikipedia.org/wiki/Res_judicata",
+   "https://en.wikipedia.org/wiki/Nolle_prosequi",
+   "https://en.wikipedia.org/wiki/Obiter_dictum"
+  ]
+ },
+ {
+  "id": "dark-or-happy",
+  "title": "Весёлая или мрачная?",
+  "section": "Музыка",
+  "engine": "groups",
+  "visual": false,
+  "era": "world",
+  "difficulty": 2,
+  "prompt": "Все эти песни звучат бодро. О чём они на самом деле: о мрачном или о хорошем?",
+  "groups": {
+   "О мрачном": [
+    "Pumped Up Kicks (Foster the People)",
+    "99 Luftballons (Nena)",
+    "Every Breath You Take (The Police)",
+    "I Don't Like Mondays (The Boomtown Rats)",
+    "Semi-Charmed Life (Third Eye Blind)",
+    "Born in the U.S.A. (Брюс Спрингстин)"
+   ],
+   "О хорошем": [
+    "Don't Worry, Be Happy (Бобби Макферрин)",
+    "Mr. Blue Sky (Electric Light Orchestra)",
+    "Good Vibrations (The Beach Boys)",
+    "Walking on Sunshine (Katrina and the Waves)",
+    "I Gotta Feeling (The Black Eyed Peas)",
+    "Here Comes the Sun (The Beatles)"
+   ]
+  },
+  "reserve": [
+   {
+    "item": "Macarena (Los del Río)",
+    "why": "о мрачном? история про измену не нашлась в en.wiki, не ставим"
+   },
+   {
+    "item": "Lovely Day (Bill Withers)",
+    "why": "о хорошем; статья en.wiki не открылась, не проверено"
+   }
+  ],
+  "note": "Pumped Up Kicks -- мысли подростка о стрельбе, 99 Luftballons -- ядерная война из-за шариков, Every Breath You Take -- слежка ревнивца (Стинг сам называл её зловещей), I Don't Like Mondays -- стрельба в школе Сан-Диего 1979 года, Semi-Charmed Life -- метамфетамин, Born in the U.S.A. -- ветеран Вьетнама, которому нет места дома.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pumped_Up_Kicks",
+   "https://en.wikipedia.org/wiki/99_Luftballons",
+   "https://en.wikipedia.org/wiki/Every_Breath_You_Take",
+   "https://en.wikipedia.org/wiki/I_Don't_Like_Mondays",
+   "https://en.wikipedia.org/wiki/Semi-Charmed_Life",
+   "https://en.wikipedia.org/wiki/Born_in_the_U.S.A._(song)",
+   "https://en.wikipedia.org/wiki/Don't_Worry,_Be_Happy",
+   "https://en.wikipedia.org/wiki/Mr._Blue_Sky",
+   "https://en.wikipedia.org/wiki/Good_Vibrations",
+   "https://en.wikipedia.org/wiki/Walking_on_Sunshine_(Katrina_and_the_Waves_song)",
+   "https://en.wikipedia.org/wiki/I_Gotta_Feeling",
+   "https://en.wikipedia.org/wiki/Here_Comes_the_Sun"
+  ]
+ },
+ {
+  "id": "war-cause",
+  "title": "Из-за чего воевали?",
+  "section": "История",
+  "engine": "pairs",
+  "visual": false,
+  "era": "world",
+  "difficulty": 3,
+  "prompt": "Сопоставьте войну (или почти войну) с тем, что стало поводом.",
+  "cols": [
+   "Кто с кем",
+   "Повод"
+  ],
+  "items": [
+   [
+    "Сальвадор и Гондурас, 1969",
+    "футбольные матчи"
+   ],
+   [
+    "Великобритания и Испания, 1739",
+    "отрезанное ухо капитана"
+   ],
+   [
+    "Франция и Мексика, 1838",
+    "разгромленная кондитерская"
+   ],
+   [
+    "США и Великобритания, 1859",
+    "застреленная свинья"
+   ],
+   [
+    "Болонья и Модена, 1325",
+    "украденное ведро"
+   ],
+   [
+    "Греция и Болгария, 1925",
+    "сбежавшая собака"
+   ],
+   [
+    "США и Новая Гранада (Панама), 1856",
+    "кусок арбуза"
+   ],
+   [
+    "Великобритания и ашанти, 1900",
+    "священный табурет"
+   ],
+   [
+    "австралийская армия и эму, 1932",
+    "съеденная пшеница"
+   ],
+   [
+    "Исландия и Великобритания, 1958-1976",
+    "треска"
+   ]
+  ],
+  "reserve": [],
+  "note": "Футбольная война, Война за ухо Дженкинса, Кондитерская война, Свиная война, Война за ведро, Война бродячей собаки (солдат побежал за собакой через границу), Арбузный бунт в Панаме (американец не заплатил за ломтик), Война за Золотой табурет (губернатор потребовал на нём сидеть), Война с эму, Тресковые войны.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_War",
+   "https://en.wikipedia.org/wiki/War_of_Jenkins'_Ear",
+   "https://en.wikipedia.org/wiki/Pastry_War",
+   "https://en.wikipedia.org/wiki/Pig_War_(1859)",
+   "https://en.wikipedia.org/wiki/War_of_the_Bucket",
+   "https://en.wikipedia.org/wiki/Incident_at_Petrich",
+   "https://en.wikipedia.org/wiki/Watermelon_War",
+   "https://en.wikipedia.org/wiki/War_of_the_Golden_Stool",
+   "https://en.wikipedia.org/wiki/Emu_War",
+   "https://en.wikipedia.org/wiki/Cod_Wars"
+  ]
+ },
+ {
+  "id": "nobel-or-ig",
+  "title": "Нобелевка или Шнобелевка?",
+  "section": "Наука",
+  "engine": "groups",
+  "visual": false,
+  "era": "world",
+  "difficulty": 3,
+  "prompt": "За какие исследования дали Нобелевскую премию, а за какие Шнобелевскую?",
+  "groups": {
+   "Шнобелевская": [
+    "левитация лягушки в магнитном поле",
+    "почему какашки вомбата кубические",
+    "почему у дятла не болит голова",
+    "куры предпочитают красивых людей",
+    "млекопитающие писают примерно 21 секунду",
+    "дыхание через задний проход"
+   ],
+   "Нобелевская": [
+    "как пчёлы танцем показывают дорогу",
+    "как мухи-дрозофилы чувствуют время суток",
+    "как клетка переваривает саму себя",
+    "память морского зайца-аплизии",
+    "бактерия в желудке вызывает язву",
+    "как устроены рецепторы запаха"
+   ]
+  },
+  "reserve": [
+   {
+    "item": "коровы с кличками дают больше молока (Шнобелевская, 2009)",
+    "why": "запас"
+   }
+  ],
+  "note": "Шнобелевские: лягушка (2000, Андре Гейм; через 10 лет он получил и Нобелевскую), вомбаты (2019), дятлы (2006), куры (2003), 21 секунда (2015), дыхание кишечником (2024). Нобелевские: Карл фон Фриш (1973), Холл, Росбаш и Янг (2017), Осуми (2016), Кандель (2000), Маршалл и Уоррен (2005), Бак и Аксель (2004).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Ig_Nobel_Prize_winners",
+   "https://en.wikipedia.org/wiki/Karl_von_Frisch",
+   "https://en.wikipedia.org/wiki/Jeffrey_C._Hall",
+   "https://en.wikipedia.org/wiki/Yoshinori_Ohsumi",
+   "https://en.wikipedia.org/wiki/Eric_Kandel",
+   "https://en.wikipedia.org/wiki/Barry_Marshall",
+   "https://en.wikipedia.org/wiki/Linda_B._Buck"
+  ]
+ },
+ {
+  "id": "chess-or-cocktail",
+  "title": "Дебют или коктейль?",
+  "section": "Искусство и спорт",
+  "engine": "groups",
+  "visual": false,
+  "era": "world",
+  "difficulty": 3,
+  "prompt": "Что из этого шахматный дебют или вариант, а что коктейль?",
+  "groups": {
+   "Шахматы": [
+    "Жареная печень / Fried Liver",
+    "Отравленная пешка / Poisoned Pawn",
+    "Франкенштейн-Дракула / Frankenstein-Dracula",
+    "Гамбит Хеллоуин / Halloween Gambit",
+    "Защита гиппопотама / Hippopotamus",
+    "Орангутан / Orangutan"
+   ],
+   "Коктейль": [
+    "Оживитель трупов / Corpse Reviver",
+    "Обезьянья железа / Monkey Gland",
+    "Усы Сатаны / Satan's Whiskers",
+    "Кровь и песок / Blood and Sand",
+    "Пенициллин / Penicillin",
+    "Смерть после полудня / Death in the Afternoon"
+   ]
+  },
+  "reserve": [
+   {
+    "item": "Обезьяний зад / Monkey's Bum (шахматы)",
+    "why": "запас"
+   },
+   {
+    "item": "Последнее слово / Last Word (коктейль)",
+    "why": "запас"
+   },
+   {
+    "item": "Ржавый гвоздь / Rusty Nail (коктейль)",
+    "why": "запас"
+   }
+  ],
+  "note": "Франкенштейн-Дракула -- вариант венской партии, Орангутан -- дебют Сокольского 1.b4. «Смерть после полудня» -- шампанское с абсентом, рецепт Хемингуэя.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fried_Liver_Attack",
+   "https://en.wikipedia.org/wiki/Poisoned_Pawn_Variation",
+   "https://en.wikipedia.org/wiki/Vienna_Game",
+   "https://en.wikipedia.org/wiki/Halloween_Gambit",
+   "https://en.wikipedia.org/wiki/Hippopotamus_Defence",
+   "https://en.wikipedia.org/wiki/Sokolsky_Opening",
+   "https://en.wikipedia.org/wiki/Corpse_Reviver",
+   "https://en.wikipedia.org/wiki/Monkey_Gland",
+   "https://en.wikipedia.org/wiki/Satan's_Whiskers",
+   "https://en.wikipedia.org/wiki/Blood_and_Sand_(cocktail)",
+   "https://en.wikipedia.org/wiki/Penicillin_(cocktail)",
+   "https://en.wikipedia.org/wiki/Death_in_the_Afternoon_(cocktail)"
+  ]
+ },
+ {
+  "id": "german-literal",
+  "title": "Немецкий буквально",
+  "section": "Язык",
+  "engine": "pairs",
+  "visual": false,
+  "era": "world",
+  "difficulty": 2,
+  "prompt": "Сопоставьте немецкое слово (в буквальном переводе) с тем, что оно значит.",
+  "cols": [
+   "Буквально",
+   "Что это"
+  ],
+  "items": [
+   [
+    "Stinktier, «вонючий зверь»",
+    "скунс"
+   ],
+   [
+    "Nilpferd, «нильская лошадь»",
+    "бегемот"
+   ],
+   [
+    "Glühbirne, «светящаяся груша»",
+    "лампочка"
+   ],
+   [
+    "Handschuh, «ручной башмак»",
+    "перчатка"
+   ],
+   [
+    "Schildkröte, «щитовая жаба»",
+    "черепаха"
+   ],
+   [
+    "Stachelschwein, «колючая свинья»",
+    "дикобраз"
+   ],
+   [
+    "Waschbär, «медведь-мойщик»",
+    "енот"
+   ],
+   [
+    "Zahnfleisch, «зубное мясо»",
+    "дёсны"
+   ],
+   [
+    "Drahtesel, «проволочный осёл»",
+    "велосипед"
+   ],
+   [
+    "Fingerhut, «шляпа для пальца»",
+    "напёрсток"
+   ]
+  ],
+  "reserve": [
+   {
+    "item": [
+     "Brustwarze, «грудная бородавка»",
+     "сосок"
+    ],
+    "why": "запас"
+   },
+   {
+    "item": [
+     "Erdbeere, «земляная ягода»",
+     "клубника"
+    ],
+    "why": "запас"
+   },
+   {
+    "item": [
+     "Faultier, «ленивое животное»",
+     "ленивец"
+    ],
+    "why": "запас: ответ слишком прямой"
+   }
+  ],
+  "note": "Drahtesel -- разговорное шутливое слово; обычный велосипед по-немецки Fahrrad.",
+  "sources": [
+   "https://en.wiktionary.org/wiki/Stinktier",
+   "https://en.wiktionary.org/wiki/Nilpferd",
+   "https://en.wiktionary.org/wiki/Glühbirne",
+   "https://en.wiktionary.org/wiki/Handschuh",
+   "https://en.wiktionary.org/wiki/Schildkröte",
+   "https://en.wiktionary.org/wiki/Stachelschwein",
+   "https://en.wiktionary.org/wiki/Waschbär",
+   "https://en.wiktionary.org/wiki/Zahnfleisch",
+   "https://en.wiktionary.org/wiki/Drahtesel",
+   "https://en.wiktionary.org/wiki/Fingerhut"
+  ]
+ },
+ {
+  "id": "pirate-real",
+  "title": "Настоящий пират?",
+  "section": "История",
+  "engine": "groups",
+  "visual": false,
+  "era": "world",
+  "difficulty": 2,
+  "prompt": "Какие из этих пиратов существовали на самом деле, а какие придуманы?",
+  "groups": {
+   "Был на самом деле": [
+    "Стид Боннет",
+    "Чжэн Ши",
+    "Бартоломью Робертс",
+    "Калико Джек",
+    "Энн Бонни",
+    "Хайреддин Барбаросса"
+   ],
+   "Придуман": [
+    "Капитан Блад",
+    "Долговязый Джон Сильвер",
+    "Гектор Барбосса",
+    "Капитан Флинт",
+    "Чёрный Корсар",
+    "Сандокан"
+   ]
+  },
+  "reserve": [
+   {
+    "item": "Капитан Крюк (придуман)",
+    "why": "запас: слишком просто"
+   },
+   {
+    "item": "Джек Воробей (придуман)",
+    "why": "запас: слишком просто"
+   },
+   {
+    "item": "Мэри Рид (была)",
+    "why": "запас"
+   },
+   {
+    "item": "Генри Морган (был)",
+    "why": "запас"
+   }
+  ],
+  "note": "Стид Боннет -- «пират-джентльмен», богатый плантатор, ушедший в пираты. Чжэн Ши командовала флотом в сотни кораблей у берегов Китая. Капитан Блад -- герой романов Сабатини, Чёрный Корсар и Сандокан -- Сальгари, Флинт и Сильвер -- «Остров сокровищ».",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Stede_Bonnet",
+   "https://en.wikipedia.org/wiki/Ching_Shih",
+   "https://en.wikipedia.org/wiki/Bartholomew_Roberts",
+   "https://en.wikipedia.org/wiki/Calico_Jack",
+   "https://en.wikipedia.org/wiki/Anne_Bonny",
+   "https://en.wikipedia.org/wiki/Hayreddin_Barbarossa",
+   "https://en.wikipedia.org/wiki/Captain_Blood_(novel)",
+   "https://en.wikipedia.org/wiki/Long_John_Silver",
+   "https://en.wikipedia.org/wiki/Hector_Barbossa",
+   "https://en.wikipedia.org/wiki/Captain_Flint",
+   "https://en.wikipedia.org/wiki/The_Black_Corsair",
+   "https://en.wikipedia.org/wiki/Sandokan"
+  ]
+ },
+ {
+  "id": "extinct-or-alive",
+  "title": "Вымер или живёт?",
+  "section": "Природа",
+  "engine": "groups",
+  "visual": false,
+  "era": "world",
+  "difficulty": 3,
+  "prompt": "Какие из этих животных вымерли, а какие живы (часть из них долго считали вымершими)?",
+  "groups": {
+   "Жив": [
+    "латимерия",
+    "такахе",
+    "бермудский тайфунник",
+    "гаттерия",
+    "лаосская скальная крыса",
+    "чакский пекари"
+   ],
+   "Вымер": [
+    "сумчатый волк",
+    "странствующий голубь",
+    "стеллерова корова",
+    "бескрылая гагарка",
+    "квагга",
+    "тур"
+   ]
+  },
+  "reserve": [],
+  "note": "Латимерию знали по окаменелостям, живую поймали в 1938-м; такахе нашли снова в 1948-м, бермудского тайфунника в 1951-м, чакского пекари (знали по ископаемым) в 1975-м. Последний сумчатый волк умер в 1936-м, странствующий голубь в 1914-м, последний тур в 1627-м.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Coelacanth",
+   "https://en.wikipedia.org/wiki/Takahē",
+   "https://en.wikipedia.org/wiki/Bermuda_petrel",
+   "https://en.wikipedia.org/wiki/Tuatara",
+   "https://en.wikipedia.org/wiki/Laotian_rock_rat",
+   "https://en.wikipedia.org/wiki/Chacoan_peccary",
+   "https://en.wikipedia.org/wiki/Thylacine",
+   "https://en.wikipedia.org/wiki/Passenger_pigeon",
+   "https://en.wikipedia.org/wiki/Steller's_sea_cow",
+   "https://en.wikipedia.org/wiki/Great_auk",
+   "https://en.wikipedia.org/wiki/Quagga",
+   "https://en.wikipedia.org/wiki/Aurochs"
+  ]
  }
 ]
