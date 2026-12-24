@@ -6013,18 +6013,18 @@ export const DAYS = [
     "section": "Язык",
     "engine": "groups",
     "prompt": "Что из этого заклинание из «Гарри Поттера», а что настоящий юридический термин на латыни?",
-    "note": "Mens rea -- «виновный умысел», res judicata -- «дело решено», nolle prosequi -- отказ обвинения от преследования, obiter dictum -- «сказанное попутно» в решении суда. Mobilicorpus двигает тело, Finite incantatem снимает чары, Cave inimicum защищает лагерь.",
+    "note": "Mens rea -- «виновный умысел», res judicata -- «дело решено», certiorari -- истребование дела вышестоящим судом для пересмотра, obiter dictum -- «сказанное попутно» в решении суда. Mobilicorpus двигает тело, Finite incantatem снимает чары, Cave inimicum защищает лагерь.",
     "labels": [
      "Заклинание из «Гарри Поттера»",
      "Юридическая латынь"
     ],
     "cards": [
      {
-      "t": "Rennervate",
+      "t": "Piertotum locomotor",
       "g": 0
      },
      {
-      "t": "Nolle prosequi",
+      "t": "Certiorari",
       "g": 1
      },
      {
@@ -6036,7 +6036,7 @@ export const DAYS = [
       "g": 0
      },
      {
-      "t": "Impedimenta",
+      "t": "Salvio hexia",
       "g": 0
      },
      {
