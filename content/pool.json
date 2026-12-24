@@ -13098,9 +13098,9 @@
   "groups": {
    "Заклинание из «Гарри Поттера»": [
     "Mobilicorpus",
-    "Finite Incantatem",
-    "Specialis Revelio",
-    "Cave Inimicum",
+    "Finite incantatem",
+    "Specialis revelio",
+    "Cave inimicum",
     "Rennervate",
     "Impedimenta"
    ],
@@ -13115,11 +13115,11 @@
   },
   "reserve": [
    {
-    "item": "Priori Incantatem",
+    "item": "Priori incantatem",
     "why": "запас (заклинание)"
    },
    {
-    "item": "Salvio Hexia",
+    "item": "Salvio hexia",
     "why": "запас (заклинание)"
    },
    {
@@ -13127,7 +13127,7 @@
     "why": "запас (заклинание)"
    },
    {
-    "item": "Piertotum Locomotor",
+    "item": "Piertotum locomotor",
     "why": "запас (заклинание)"
    },
    {
@@ -13151,7 +13151,7 @@
     "why": "запас (право)"
    }
   ],
-  "note": "Mens rea -- «виновный умысел», res judicata -- «дело решено», nolle prosequi -- отказ обвинения от преследования, obiter dictum -- «сказанное попутно» в решении суда. Mobilicorpus двигает тело, Finite Incantatem снимает чары, Cave Inimicum защищает лагерь.",
+  "note": "Mens rea -- «виновный умысел», res judicata -- «дело решено», nolle prosequi -- отказ обвинения от преследования, obiter dictum -- «сказанное попутно» в решении суда. Mobilicorpus двигает тело, Finite incantatem снимает чары, Cave inimicum защищает лагерь.",
   "sources": [
    "https://harrypotter.fandom.com/wiki/List_of_spells",
    "https://en.wikipedia.org/wiki/Habeas_corpus",
