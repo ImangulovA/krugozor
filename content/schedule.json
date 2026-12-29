@@ -166,5 +166,47 @@
   "superhero-names",
   "landmark-zoom",
   "self-names"
+ ],
+ [
+  "controller-pics",
+  "name-in-russian",
+  "nature-records",
+  "philosopher-or-beer"
+ ],
+ [
+  "dance-zoom",
+  "country-old-names",
+  "star-or-dish",
+  "sport-term"
+ ],
+ [
+  "artifact-zoom",
+  "oscar-or-razzie",
+  "animal-group-names",
+  "dino-meaning"
+ ],
+ [
+  "sculpture-zoom",
+  "highest-point",
+  "sample-source",
+  "science-or-pseudo"
+ ],
+ [
+  "mineral-zoom",
+  "tv-format-origin",
+  "mammoth-times",
+  "phobias"
+ ],
+ [
+  "plane-pics",
+  "has-metro",
+  "hit-language",
+  "vangogh-or-monet"
+ ],
+ [
+  "script-pics",
+  "game-quote",
+  "aztec-god-or-dish",
+  "string-or-wind"
  ]
 ]

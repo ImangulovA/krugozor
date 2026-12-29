@@ -8592,5 +8592,2261 @@ export const DAYS = [
     ]
    }
   ]
+ },
+ {
+  "puzzles": [
+   {
+    "id": "controller-pics",
+    "title": "Чей контроллер?",
+    "section": "Масс-культура",
+    "engine": "pairs",
+    "prompt": "Сопоставьте контроллер с приставкой.",
+    "note": "Световой пистолет Zapper делали для NES; у нас его знали по Dendy, клону NES. Светящийся «рожок» -- PlayStation Move для PlayStation 3. Virtual Boy (1995) -- стереоскопическая приставка Nintendo с очками на подставке; провалилась за год.",
+    "left": [
+     "Картинка 1",
+     "Картинка 2",
+     "Картинка 3",
+     "Картинка 4",
+     "Картинка 5",
+     "Картинка 6",
+     "Картинка 7",
+     "Картинка 8",
+     "Картинка 9",
+     "Картинка 10"
+    ],
+    "right": [
+     "PlayStation",
+     "Wii",
+     "Nintendo 64",
+     "Nintendo Switch",
+     "GameCube",
+     "Atari 2600",
+     "Xbox 360",
+     "NES (у нас -- Dendy)",
+     "PlayStation 3",
+     "Virtual Boy"
+    ],
+    "cols": [
+     "Контроллер",
+     "Приставка"
+    ],
+    "lorder": [
+     7,
+     6,
+     4,
+     8,
+     1,
+     3,
+     2,
+     9,
+     5,
+     0
+    ],
+    "rorder": [
+     0,
+     9,
+     1,
+     5,
+     6,
+     8,
+     7,
+     2,
+     4,
+     3
+    ],
+    "pics": [
+     {
+      "img": "img/controller-pics/0.jpg",
+      "credit": "Evan-Amos, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:PSX-Original-Controller.jpg"
+     },
+     {
+      "img": "img/controller-pics/1.jpg",
+      "credit": "Greyson Orlando, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Wii_Remote_Image.jpg"
+     },
+     {
+      "img": "img/controller-pics/2.jpg",
+      "credit": "Evan-Amos, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Nintendo-64-Controller-Gray-Flat.jpg"
+     },
+     {
+      "img": "img/controller-pics/3.jpg",
+      "credit": "Owen1962, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_Joy-Con_Controllers.png"
+     },
+     {
+      "img": "img/controller-pics/4.jpg",
+      "credit": "Evan-amos derivative work: Alphathon™ (talk), CC BY-SA 3.0",
+      "link": "https://commons.wikimedia.org/wiki/File:GameCube_controller.png"
+     },
+     {
+      "img": "img/controller-pics/5.jpg",
+      "credit": "Evan-Amos, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Atari-2600-Joystick.jpg"
+     },
+     {
+      "img": "img/controller-pics/6.jpg",
+      "credit": "Evan-Amos, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Xbox-360-Wireless-Controller-White.jpg"
+     },
+     {
+      "img": "img/controller-pics/7.jpg",
+      "credit": "Evan-Amos, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Nintendo-Entertainment-System-NES-Zapper-Gray-L.jpg"
+     },
+     {
+      "img": "img/controller-pics/8.jpg",
+      "credit": "Evan-Amos, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Sony-PlayStation-Move-Controller.png"
+     },
+     {
+      "img": "img/controller-pics/9.jpg",
+      "credit": "Evan-Amos, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Virtual-Boy-Set.png"
+     }
+    ],
+    "images": "Википедия/Викисклад, свободные лицензии"
+   },
+   {
+    "id": "name-in-russian",
+    "title": "Как его звали бы по-русски?",
+    "section": "Язык",
+    "engine": "input",
+    "prompt": "Фамилию знаменитости перевели на русский. Кто это?",
+    "note": "Shake + spear; Colombo -- «голубь» по-итальянски; ein Stein -- «один камень»; Newton -- «новый город»; kavka -- «галка» по-чешски (галка была на вывеске отца Кафки); Bach -- «ручей»; verde -- «зелёный»; gut + Berg -- «добрая гора»; roux -- «рыжий»; Andersen -- «сын Андерса (Андрея)».",
+    "items": [
+     {
+      "q": "Вильгельм Трясикопьё, драматург",
+      "a": "Шекспир",
+      "alt": [
+       "Уильям Шекспир"
+      ]
+     },
+     {
+      "q": "Христофор Голубь, мореплаватель",
+      "a": "Колумб",
+      "alt": [
+       "Христофор Колумб"
+      ]
+     },
+     {
+      "q": "Альберт Одинкамень, физик",
+      "a": "Эйнштейн",
+      "alt": [
+       "Альберт Эйнштейн"
+      ]
+     },
+     {
+      "q": "Исаак Новгородов, физик",
+      "a": "Ньютон",
+      "alt": [
+       "Исаак Ньютон"
+      ]
+     },
+     {
+      "q": "Франц Галкин, писатель",
+      "a": "Кафка",
+      "alt": [
+       "Франц Кафка"
+      ]
+     },
+     {
+      "q": "Иоганн Себастьян Ручей, композитор",
+      "a": "Бах",
+      "alt": [
+       "Иоганн Себастьян Бах"
+      ]
+     },
+     {
+      "q": "Иосиф Зелёный, композитор",
+      "a": "Верди",
+      "alt": [
+       "Джузеппе Верди"
+      ]
+     },
+     {
+      "q": "Иоганн Доброгоров, первопечатник",
+      "a": "Гутенберг",
+      "alt": [
+       "Иоганн Гутенберг"
+      ]
+     },
+     {
+      "q": "Жан-Жак Рыжов, философ",
+      "a": "Руссо",
+      "alt": [
+       "Жан-Жак Руссо"
+      ]
+     },
+     {
+      "q": "Ганс Христиан Андреев, сказочник",
+      "a": "Андерсен",
+      "alt": [
+       "Ганс Христиан Андерсен"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "nature-records",
+    "title": "Рекордсмены природы",
+    "section": "Природа",
+    "engine": "pairs",
+    "prompt": "Сопоставьте рекорд с животным.",
+    "note": "Сапсан в пике быстрее 320 км/ч; гренландской акуле по одной оценке 272-510 лет; щелчки кашалота до 236 дБ; глаза колоссального кальмара 27-30 см; карликовый конёк плывёт около 1,5 м в час; землеройка весит около 1,8 г.",
+    "left": [
+     "самый быстрый (в пике)",
+     "самый долгоживущий позвоночный",
+     "самый громкий",
+     "самый крупный за всю историю Земли",
+     "самая ядовитая змея",
+     "самая долгая миграция",
+     "самые большие глаза",
+     "самая медленная рыба",
+     "самое лёгкое млекопитающее",
+     "самый сильный укус"
+    ],
+    "right": [
+     "сапсан",
+     "гренландская полярная акула",
+     "кашалот",
+     "синий кит",
+     "тайпан Маккоя",
+     "полярная крачка",
+     "колоссальный кальмар",
+     "карликовый морской конёк",
+     "этрусская землеройка",
+     "гребнистый крокодил"
+    ],
+    "cols": [
+     "Рекорд",
+     "Кто"
+    ],
+    "lorder": [
+     1,
+     5,
+     0,
+     6,
+     9,
+     2,
+     3,
+     7,
+     4,
+     8
+    ],
+    "rorder": [
+     1,
+     5,
+     6,
+     4,
+     7,
+     0,
+     9,
+     3,
+     8,
+     2
+    ]
+   },
+   {
+    "id": "philosopher-or-beer",
+    "title": "Философ или пиво?",
+    "section": "История",
+    "engine": "groups",
+    "prompt": "Кто здесь немецкий философ, а что -- марка немецкого пива?",
+    "note": "Хольстен -- Гамбург, Шпатен и Пауланер -- Мюнхен, Эрдингер -- Эрдинг, Йевер -- Фрисландия, Варштайнер -- Зауэрланд.",
+    "labels": [
+     "Философ",
+     "Пиво"
+    ],
+    "cards": [
+     {
+      "t": "Варштайнер",
+      "g": 1
+     },
+     {
+      "t": "Шопенгауэр",
+      "g": 0
+     },
+     {
+      "t": "Кант",
+      "g": 0
+     },
+     {
+      "t": "Шеллинг",
+      "g": 0
+     },
+     {
+      "t": "Пауланер",
+      "g": 1
+     },
+     {
+      "t": "Шпатен",
+      "g": 1
+     },
+     {
+      "t": "Хайдеггер",
+      "g": 0
+     },
+     {
+      "t": "Фихте",
+      "g": 0
+     },
+     {
+      "t": "Хольстен",
+      "g": 1
+     },
+     {
+      "t": "Гегель",
+      "g": 0
+     },
+     {
+      "t": "Йевер",
+      "g": 1
+     },
+     {
+      "t": "Эрдингер",
+      "g": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "puzzles": [
+   {
+    "id": "dance-zoom",
+    "title": "Танец по кусочку",
+    "section": "Музыка",
+    "engine": "reveal",
+    "prompt": "Угадайте танец по фрагменту фото.",
+    "mode": "zoom",
+    "items": [
+     {
+      "q": "Картинка 1",
+      "a": "танго",
+      "img": "img/dance-zoom/0.jpg",
+      "credit": "Coquimbo58, CC BY-SA 4.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Tango_dancers_in_Montevideo.png",
+      "crops": [
+       1.89,
+       1.7,
+       1.25
+      ]
+     },
+     {
+      "q": "Картинка 2",
+      "a": "фламенко",
+      "img": "img/dance-zoom/1.jpg",
+      "credit": "см. страницу файла (Attribution)",
+      "link": "https://commons.wikimedia.org/wiki/File:Belen_maya.jpg",
+      "crops": [
+       1.67,
+       1.67,
+       1.25
+      ]
+     },
+     {
+      "q": "Картинка 3",
+      "a": "канкан",
+      "img": "img/dance-zoom/2.jpg",
+      "credit": "Brendan from Vancouver , Canada, CC BY 2.0",
+      "link": "https://commons.wikimedia.org/wiki/File:The_Can_Can_-_Flickr_-_Dance_Photographer_-_Brendan_Lally.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
+     },
+     {
+      "q": "Картинка 4",
+      "a": "хака",
+      "img": "img/dance-zoom/3.jpg",
+      "credit": "Merrett, Joseph Jenner, 1816-1854., общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:MaoriWardanceKahuroa.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
+     },
+     {
+      "q": "Картинка 5",
+      "a": "хула",
+      "img": "img/dance-zoom/4.jpg",
+      "credit": "Ron Ardis, CC BY-SA 2.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Hula_Kahiko_Hawaii_Volcanoes_National_Park_01.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
+     },
+     {
+      "q": "Картинка 6",
+      "a": "капоэйра",
+      "img": "img/dance-zoom/5.jpg",
+      "credit": "Johann Moritz Rugendas, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Rugendasroda.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
+     },
+     {
+      "q": "Картинка 7",
+      "a": "чечётка",
+      "alt": [
+       "степ",
+       "тэп"
+      ],
+      "img": "img/dance-zoom/6.jpg",
+      "credit": "Jack Delano, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Iowatapdancers.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
+     },
+     {
+      "q": "Картинка 8",
+      "a": "брейк-данс",
+      "alt": [
+       "брейкинг",
+       "брейк"
+      ],
+      "img": "img/dance-zoom/7.jpg",
+      "credit": "BugWarp, CC BY-SA 4.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Dancesport_at_the_2018_Summer_Youth_Olympics_%E2%80%93_Mixed_Team_%E2%80%93_Battle_for_3rd_Place_(53).jpeg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
+     },
+     {
+      "q": "Картинка 9",
+      "a": "ирландский степ",
+      "alt": [
+       "ирландский танец",
+       "риверданс"
+      ],
+      "img": "img/dance-zoom/8.jpg",
+      "credit": "John Benson, CC BY 2.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Trinity_Academy_of_Irish_Dance.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
+     },
+     {
+      "q": "Картинка 10",
+      "a": "сиртаки",
+      "img": "img/dance-zoom/9.jpg",
+      "credit": "Simon Bonaventure, CC BY-SA 2.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Sirtaki_at_Accroches_coeurs.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
+     }
+    ],
+    "images": "Википедия/Викисклад, свободные лицензии"
+   },
+   {
+    "id": "country-old-names",
+    "title": "Как называется теперь?",
+    "section": "География",
+    "engine": "input",
+    "prompt": "Как эта страна называется сейчас?",
+    "note": "Северная Родезия стала Замбией, Южная -- Зимбабве. Свазиленд переименовался в Эсватини в 2018 году.",
+    "items": [
+     {
+      "q": "Цейлон",
+      "a": "Шри-Ланка",
+      "alt": [
+       "Шри Ланка"
+      ]
+     },
+     {
+      "q": "Сиам",
+      "a": "Таиланд",
+      "alt": [
+       "Тайланд"
+      ]
+     },
+     {
+      "q": "Персия",
+      "a": "Иран"
+     },
+     {
+      "q": "Бирма",
+      "a": "Мьянма",
+      "alt": [
+       "Мьянма (Бирма)"
+      ]
+     },
+     {
+      "q": "Абиссиния",
+      "a": "Эфиопия"
+     },
+     {
+      "q": "Южная Родезия",
+      "a": "Зимбабве"
+     },
+     {
+      "q": "Верхняя Вольта",
+      "a": "Буркина-Фасо",
+      "alt": [
+       "Буркина Фасо"
+      ]
+     },
+     {
+      "q": "Дагомея",
+      "a": "Бенин"
+     },
+     {
+      "q": "Свазиленд",
+      "a": "Эсватини"
+     },
+     {
+      "q": "Заир",
+      "a": "ДР Конго",
+      "alt": [
+       "Демократическая Республика Конго",
+       "ДРК",
+       "Конго"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "star-or-dish",
+    "title": "Звезда или блюдо?",
+    "section": "Наука",
+    "engine": "groups",
+    "prompt": "Что здесь звезда, а что -- блюдо арабской кухни?",
+    "note": "Названия всех шести звёзд тоже арабские: Альдебаран -- «следующий», Фомальгаут -- «рот рыбы», Альтаир -- «летящий орёл». Мансаф -- Иордания, мусахан -- Палестина, кабса -- Саудовская Аравия.",
+    "labels": [
+     "Звезда",
+     "Блюдо"
+    ],
+    "cards": [
+     {
+      "t": "Альдебаран",
+      "g": 0
+     },
+     {
+      "t": "Мусахан",
+      "g": 1
+     },
+     {
+      "t": "Бетельгейзе",
+      "g": 0
+     },
+     {
+      "t": "Альтаир",
+      "g": 0
+     },
+     {
+      "t": "Мансаф",
+      "g": 1
+     },
+     {
+      "t": "Кабса",
+      "g": 1
+     },
+     {
+      "t": "Альфард",
+      "g": 0
+     },
+     {
+      "t": "Фомальгаут",
+      "g": 0
+     },
+     {
+      "t": "Мулухия",
+      "g": 1
+     },
+     {
+      "t": "Фаттуш",
+      "g": 1
+     },
+     {
+      "t": "Мицар",
+      "g": 0
+     },
+     {
+      "t": "Мутаббаль",
+      "g": 1
+     }
+    ]
+   },
+   {
+    "id": "sport-term",
+    "title": "Из какого спорта?",
+    "section": "Искусство и спорт",
+    "engine": "pairs",
+    "prompt": "Сопоставьте термин с видом спорта.",
+    "note": "Альбатрос -- лунка на три удара меньше пара; спэр -- все кегли за два броска; хаус -- круглая мишень на льду.",
+    "left": [
+     "альбатрос",
+     "иппон",
+     "хоум-ран",
+     "аксель",
+     "спэр",
+     "уикет",
+     "хаус",
+     "пит-стоп",
+     "туше",
+     "тачдаун"
+    ],
+    "right": [
+     "гольф",
+     "дзюдо",
+     "бейсбол",
+     "фигурное катание",
+     "боулинг",
+     "крикет",
+     "кёрлинг",
+     "автогонки",
+     "фехтование",
+     "американский футбол"
+    ],
+    "cols": [
+     "Термин",
+     "Спорт"
+    ],
+    "lorder": [
+     5,
+     1,
+     4,
+     2,
+     6,
+     3,
+     7,
+     8,
+     9,
+     0
+    ],
+    "rorder": [
+     7,
+     3,
+     0,
+     5,
+     2,
+     9,
+     4,
+     1,
+     8,
+     6
+    ]
+   }
+  ]
+ },
+ {
+  "puzzles": [
+   {
+    "id": "artifact-zoom",
+    "title": "Экспонат по кусочку",
+    "section": "История",
+    "engine": "reveal",
+    "prompt": "Угадайте знаменитый экспонат по фрагменту.",
+    "mode": "zoom",
+    "items": [
+     {
+      "q": "Картинка 1",
+      "a": "Розеттский камень",
+      "img": "img/artifact-zoom/0.jpg",
+      "credit": "Hans Hillewaert, CC BY-SA 4.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Rosetta_Stone.JPG",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
+     },
+     {
+      "q": "Картинка 2",
+      "a": "Ковёр из Байё",
+      "alt": [
+       "Байёский ковёр",
+       "гобелен из Байё"
+      ],
+      "img": "img/artifact-zoom/1.jpg",
+      "credit": "общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Odo_bayeux_tapestry.png",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
+     },
+     {
+      "q": "Картинка 3",
+      "a": "Антикитерский механизм",
+      "img": "img/artifact-zoom/2.jpg",
+      "credit": "Logg Tandy, CC BY 4.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Antikythera_Fragment_A_(Front).webp",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
+     },
+     {
+      "q": "Картинка 4",
+      "a": "Небесный диск из Небры",
+      "alt": [
+       "диск из Небры"
+      ],
+      "img": "img/artifact-zoom/3.jpg",
+      "credit": "Frank Vincentz, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Nebra_disc_1.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
+     },
+     {
+      "q": "Картинка 5",
+      "a": "Льюисские шахматы",
+      "alt": [
+       "шахматы с острова Льюис"
+      ],
+      "img": "img/artifact-zoom/4.jpg",
+      "credit": "National Museums Scotland, CC BY-SA 4.0",
+      "link": "https://commons.wikimedia.org/wiki/File:NMSLewisChessmen28.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
+     },
+     {
+      "q": "Картинка 6",
+      "a": "Ворота Иштар",
+      "img": "img/artifact-zoom/5.jpg",
+      "credit": "LBM1948, CC BY-SA 4.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Berl%C3%ADn,_Museo_de_P%C3%A9rgamo_05.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
+     },
+     {
+      "q": "Картинка 7",
+      "a": "Фестский диск",
+      "img": "img/artifact-zoom/6.jpg",
+      "credit": "Gleb Simonov, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Phaistos_Disc_%E2%80%94_Side_A.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
+     },
+     {
+      "q": "Картинка 8",
+      "a": "Кодекс Хаммурапи",
+      "alt": [
+       "законы Хаммурапи",
+       "стела Хаммурапи"
+      ],
+      "img": "img/artifact-zoom/7.jpg",
+      "credit": "Mbzt, CC BY 3.0",
+      "link": "https://commons.wikimedia.org/wiki/File:P1050763_Louvre_code_Hammurabi_face_rwk.JPG",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
+     },
+     {
+      "q": "Картинка 9",
+      "a": "Штандарт из Ура",
+      "alt": [
+       "штандарт Ура"
+      ],
+      "img": "img/artifact-zoom/8.jpg",
+      "credit": "Denis Bourez from France, CC BY 2.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Denis_Bourez_-_British_Museum,_London_(8747049029)_(2).jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
+     },
+     {
+      "q": "Картинка 10",
+      "a": "маска Тутанхамона",
+      "alt": [
+       "Тутанхамон"
+      ],
+      "img": "img/artifact-zoom/9.jpg",
+      "credit": "Roland Unger, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:CairoEgMuseumTaaMaskMostlyPhotographed.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
+     }
+    ],
+    "images": "Википедия/Викисклад, свободные лицензии"
+   },
+   {
+    "id": "oscar-or-razzie",
+    "title": "«Оскар» или «Малина»?",
+    "section": "Масс-культура",
+    "engine": "groups",
+    "prompt": "Какой фильм получил «Оскар» за лучший фильм, а какой -- «Золотую малину» за худший?",
+    "note": "«Жижи» (1958) -- «Оскар», «Джильи» (2003) -- «Малина». «Крылья» (1927) -- самый первый лучший фильм. «Повелитель стихий» -- русское название «Последнего мага воздуха» (The Last Airbender); «Женщина-кошка» -- фильм 2004 года с Холли Берри.",
+    "labels": [
+     "«Оскар»",
+     "«Малина»"
+    ],
+    "cards": [
+     {
+      "t": "Поле битвы: Земля",
+      "g": 1
+     },
+     {
+      "t": "Крылья",
+      "g": 0
+     },
+     {
+      "t": "Жижи",
+      "g": 0
+     },
+     {
+      "t": "Гудзонский ястреб",
+      "g": 1
+     },
+     {
+      "t": "Повелитель стихий",
+      "g": 1
+     },
+     {
+      "t": "Том Джонс",
+      "g": 0
+     },
+     {
+      "t": "Шоугёрлз",
+      "g": 1
+     },
+     {
+      "t": "Огненные колесницы",
+      "g": 0
+     },
+     {
+      "t": "Кавалькада",
+      "g": 0
+     },
+     {
+      "t": "Женщина-кошка",
+      "g": 1
+     },
+     {
+      "t": "Джильи",
+      "g": 1
+     },
+     {
+      "t": "Марти",
+      "g": 0
+     }
+    ]
+   },
+   {
+    "id": "animal-group-names",
+    "title": "Стая по-английски",
+    "section": "Язык",
+    "engine": "pairs",
+    "prompt": "В английском у групп животных бывают особые слова. Сопоставьте.",
+    "left": [
+     "вороны",
+     "совы",
+     "львы",
+     "фламинго",
+     "жирафы",
+     "зебры",
+     "гиены",
+     "скворцы",
+     "носороги",
+     "медузы"
+    ],
+    "right": [
+     "murder («убийство»)",
+     "parliament («парламент»)",
+     "pride («гордость»)",
+     "flamboyance («пышность»)",
+     "tower («башня»)",
+     "dazzle («ослепление»)",
+     "cackle («хохот»)",
+     "murmuration («бормотание»)",
+     "crash («грохот»)",
+     "smack («шлепок»)"
+    ],
+    "cols": [
+     "Кто",
+     "Как называют группу"
+    ],
+    "lorder": [
+     3,
+     0,
+     2,
+     1,
+     8,
+     7,
+     4,
+     6,
+     9,
+     5
+    ],
+    "rorder": [
+     0,
+     5,
+     6,
+     7,
+     1,
+     9,
+     8,
+     4,
+     3,
+     2
+    ]
+   },
+   {
+    "id": "dino-meaning",
+    "title": "Динозавр в переводе",
+    "section": "Природа",
+    "engine": "pairs",
+    "prompt": "Сопоставьте динозавра с переводом его имени.",
+    "note": "Овираптора нашли на кладке яиц и решили, что он их крал; позже выяснилось, что он их высиживал.",
+    "left": [
+     "трицератопс",
+     "велоцираптор",
+     "стегозавр",
+     "диплодок",
+     "игуанодон",
+     "анкилозавр",
+     "бронтозавр",
+     "овираптор",
+     "компсогнат",
+     "пахицефалозавр"
+    ],
+    "right": [
+     "трёхрогая морда",
+     "быстрый вор",
+     "ящер-крыша",
+     "двойная балка",
+     "зуб игуаны",
+     "сросшийся ящер",
+     "громовой ящер",
+     "похититель яиц",
+     "изящная челюсть",
+     "толстоголовый ящер"
+    ],
+    "cols": [
+     "Динозавр",
+     "Имя значит"
+    ],
+    "lorder": [
+     9,
+     7,
+     6,
+     2,
+     3,
+     1,
+     0,
+     8,
+     5,
+     4
+    ],
+    "rorder": [
+     3,
+     5,
+     1,
+     4,
+     6,
+     9,
+     7,
+     0,
+     8,
+     2
+    ]
+   }
+  ]
+ },
+ {
+  "puzzles": [
+   {
+    "id": "sculpture-zoom",
+    "title": "Скульптура по кусочку",
+    "section": "Искусство и спорт",
+    "engine": "reveal",
+    "prompt": "Угадайте знаменитую скульптуру по фрагменту.",
+    "mode": "zoom",
+    "items": [
+     {
+      "q": "Картинка 1",
+      "a": "Давид",
+      "alt": [
+       "Давид Микеланджело"
+      ],
+      "img": "img/sculpture-zoom/0.jpg",
+      "credit": "Commonists, CC BY-SA 4.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Michelangelo%27s_David_-_right_view_2.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
+     },
+     {
+      "q": "Картинка 2",
+      "a": "Мыслитель",
+      "img": "img/sculpture-zoom/1.jpg",
+      "credit": "Kaisching, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Le_Penseur_by_Rodin_(Kunsthalle_Bielefeld)_2014-04-10.JPG",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
+     },
+     {
+      "q": "Картинка 3",
+      "a": "Венера Милосская",
+      "alt": [
+       "Афродита Милосская"
+      ],
+      "img": "img/sculpture-zoom/2.jpg",
+      "credit": "Shonagon, CC0",
+      "link": "https://commons.wikimedia.org/wiki/File:V%C3%A9nus_de_Milo_-_Mus%C3%A9e_du_Louvre_AGER_LL_299_;_N_527_;_Ma_399.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
+     },
+     {
+      "q": "Картинка 4",
+      "a": "Ника Самофракийская",
+      "alt": [
+       "Ника"
+      ],
+      "img": "img/sculpture-zoom/3.jpg",
+      "credit": "Shonagon, CC0",
+      "link": "https://commons.wikimedia.org/wiki/File:Victoire_de_Samothrace_-_Musee_du_Louvre_-_20190812.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
+     },
+     {
+      "q": "Картинка 5",
+      "a": "Дискобол",
+      "img": "img/sculpture-zoom/4.jpg",
+      "credit": "MatthiasKabel, CC BY 2.5",
+      "link": "https://commons.wikimedia.org/wiki/File:Roman_bronze_copy_of_Myron%E2%80%99s_Discobolos,_2nd_century_CE_(Glyptothek_Munich).jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
+     },
+     {
+      "q": "Картинка 6",
+      "a": "Лаокоон",
+      "alt": [
+       "Лаокоон и его сыновья"
+      ],
+      "img": "img/sculpture-zoom/5.jpg",
+      "credit": "Wilfredo Rodríguez (Wilfredor), CC0",
+      "link": "https://commons.wikimedia.org/wiki/File:Laoco%C3%B6n_and_his_sons_group.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
+     },
+     {
+      "q": "Картинка 7",
+      "a": "Пьета",
+      "alt": [
+       "Пьета Микеланджело"
+      ],
+      "img": "img/sculpture-zoom/6.jpg",
+      "credit": "Stanislav Traykov, CC BY 2.5",
+      "link": "https://commons.wikimedia.org/wiki/File:Pieta_de_Michelangelo_-_Vaticano.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
+     },
+     {
+      "q": "Картинка 8",
+      "a": "Капитолийская волчица",
+      "alt": [
+       "волчица"
+      ],
+      "img": "img/sculpture-zoom/7.jpg",
+      "credit": "CC0",
+      "link": "https://commons.wikimedia.org/wiki/File:Lupa_Capitolina,_Rome.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
+     },
+     {
+      "q": "Картинка 9",
+      "a": "бюст Нефертити",
+      "alt": [
+       "Нефертити"
+      ],
+      "img": "img/sculpture-zoom/8.jpg",
+      "credit": "Philip Pikart, CC BY-SA 3.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Nofretete_Neues_Museum.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
+     },
+     {
+      "q": "Картинка 10",
+      "a": "Писающий мальчик",
+      "alt": [
+       "Manneken Pis"
+      ],
+      "img": "img/sculpture-zoom/9.jpg",
+      "credit": "Myrabella, CC BY-SA 3.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Bruxelles_Manneken_Pis_cropped.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
+     }
+    ],
+    "images": "Википедия/Викисклад, свободные лицензии"
+   },
+   {
+    "id": "highest-point",
+    "title": "Крыша страны",
+    "section": "География",
+    "engine": "pairs",
+    "prompt": "Сопоставьте страну с её высшей точкой.",
+    "note": "Тейде стоит на Тенерифе, Канарские острова; на материковой Испании выше всех Муласен.",
+    "left": [
+     "Великобритания",
+     "Германия",
+     "Турция",
+     "Танзания",
+     "Аргентина",
+     "Мексика",
+     "Испания",
+     "Греция",
+     "Норвегия",
+     "Япония"
+    ],
+    "right": [
+     "Бен-Невис",
+     "Цугшпитце",
+     "Арарат",
+     "Килиманджаро",
+     "Аконкагуа",
+     "Орисаба",
+     "Тейде",
+     "Олимп",
+     "Гальхёпигген",
+     "Фудзи"
+    ],
+    "cols": [
+     "Страна",
+     "Высшая точка"
+    ],
+    "lorder": [
+     9,
+     8,
+     0,
+     7,
+     2,
+     5,
+     6,
+     1,
+     4,
+     3
+    ],
+    "rorder": [
+     6,
+     7,
+     5,
+     0,
+     3,
+     1,
+     9,
+     8,
+     2,
+     4
+    ]
+   },
+   {
+    "id": "sample-source",
+    "title": "Откуда сэмпл?",
+    "section": "Музыка",
+    "engine": "pairs",
+    "prompt": "Сопоставьте хит с песней, из которой взят его сэмпл.",
+    "note": "В «Bitter Sweet Symphony» звучит оркестровая версия «The Last Time» Эндрю Олдэма; авторские права отошли Джаггеру и Ричардсу, и только в 2019 году они уступили их Ричарду Эшкрофту.",
+    "left": [
+     "«Ice Ice Baby» (Vanilla Ice)",
+     "«U Can't Touch This» (MC Hammer)",
+     "«Gangsta's Paradise» (Coolio)",
+     "«Hung Up» (Мадонна)",
+     "«I'll Be Missing You» (Puff Daddy)",
+     "«Stan» (Эминем)",
+     "«Hard Knock Life» (Jay-Z)",
+     "«Gold Digger» (Канье Уэст)",
+     "«Bitter Sweet Symphony» (The Verve)",
+     "«Toxic» (Бритни Спирс)"
+    ],
+    "right": [
+     "«Under Pressure» (Queen и Дэвид Боуи)",
+     "«Super Freak» (Рик Джеймс)",
+     "«Pastime Paradise» (Стиви Уандер)",
+     "«Gimme! Gimme! Gimme!» (ABBA)",
+     "«Every Breath You Take» (The Police)",
+     "«Thank You» (Дайдо)",
+     "мюзикл «Энни»",
+     "«I Got a Woman» (Рэй Чарльз)",
+     "«The Last Time» (The Rolling Stones)",
+     "«Tere Mere Beech Mein» (болливудский фильм 1981 года)"
+    ],
+    "cols": [
+     "Хит",
+     "Сэмпл из"
+    ],
+    "lorder": [
+     9,
+     3,
+     0,
+     4,
+     2,
+     7,
+     8,
+     6,
+     5,
+     1
+    ],
+    "rorder": [
+     9,
+     6,
+     2,
+     7,
+     5,
+     8,
+     1,
+     4,
+     3,
+     0
+    ]
+   },
+   {
+    "id": "science-or-pseudo",
+    "title": "Наука или лженаука?",
+    "section": "Наука",
+    "engine": "groups",
+    "prompt": "Что здесь наука, а что -- лженаука?",
+    "note": "Дендрохронология датирует по годичным кольцам, палинология изучает пыльцу, ихнология -- окаменевшие следы, оология -- птичьи яйца. Френология определяла характер по шишкам на черепе.",
+    "labels": [
+     "Наука",
+     "Лженаука"
+    ],
+    "cards": [
+     {
+      "t": "Графология",
+      "g": 1
+     },
+     {
+      "t": "Криптозоология",
+      "g": 1
+     },
+     {
+      "t": "Ихнология",
+      "g": 0
+     },
+     {
+      "t": "Астрология",
+      "g": 1
+     },
+     {
+      "t": "Уфология",
+      "g": 1
+     },
+     {
+      "t": "Гляциология",
+      "g": 0
+     },
+     {
+      "t": "Френология",
+      "g": 1
+     },
+     {
+      "t": "Спелеология",
+      "g": 0
+     },
+     {
+      "t": "Палинология",
+      "g": 0
+     },
+     {
+      "t": "Нумерология",
+      "g": 1
+     },
+     {
+      "t": "Дендрохронология",
+      "g": 0
+     },
+     {
+      "t": "Оология",
+      "g": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "puzzles": [
+   {
+    "id": "mineral-zoom",
+    "title": "Камень по кусочку",
+    "section": "Природа",
+    "engine": "reveal",
+    "prompt": "Угадайте камень по фрагменту фото.",
+    "mode": "zoom",
+    "items": [
+     {
+      "q": "Картинка 1",
+      "a": "аметист",
+      "img": "img/mineral-zoom/0.jpg",
+      "credit": "Gonzalo Devia, CC BY-SA 4.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Amatista_Laye_2.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
+     },
+     {
+      "q": "Картинка 2",
+      "a": "малахит",
+      "img": "img/mineral-zoom/1.jpg",
+      "credit": "JJ Harrison (https://www.jjharrison.com.au/), CC BY-SA 3.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Malachite,_Zaire.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
+     },
+     {
+      "q": "Картинка 3",
+      "a": "пирит",
+      "img": "img/mineral-zoom/2.jpg",
+      "credit": "Ivar Leidus, CC BY-SA 4.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Pyrite_-_Huanzala_mine,_Huallanca,_Bolognesi,_Ancash,_Peru.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
+     },
+     {
+      "q": "Картинка 4",
+      "a": "лазурит",
+      "alt": [
+       "ляпис-лазурь"
+      ],
+      "img": "img/mineral-zoom/3.jpg",
+      "credit": "Hannes Grobe, CC BY-SA 2.5",
+      "link": "https://commons.wikimedia.org/wiki/File:Lapis-lazuli_hg.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
+     },
+     {
+      "q": "Картинка 5",
+      "a": "бирюза",
+      "img": "img/mineral-zoom/4.jpg",
+      "credit": "Robert M. Lavinsky, CC BY-SA 3.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Turquoise-40031.jpg",
+      "crops": [
+       1.67,
+       1.67,
+       1.25
+      ]
+     },
+     {
+      "q": "Картинка 6",
+      "a": "обсидиан",
+      "img": "img/mineral-zoom/5.jpg",
+      "credit": "Ji-Elle It feels nice and warm It feels like a love storm, CC BY-SA 3.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Lipari-Obsidienne_(5).jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
+     },
+     {
+      "q": "Картинка 7",
+      "a": "опал",
+      "img": "img/mineral-zoom/6.jpg",
+      "credit": "Robert M. Lavinsky, CC BY-SA 3.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Opal-53714.jpg",
+      "crops": [
+       1.67,
+       1.67,
+       1.25
+      ]
+     },
+     {
+      "q": "Картинка 8",
+      "a": "янтарь",
+      "img": "img/mineral-zoom/7.jpg",
+      "credit": "Anders L. Damgaard - www.amber-inclusions.dk - Baltic-amber-beetle, CC BY-SA 4.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Amber2.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
+     },
+     {
+      "q": "Картинка 9",
+      "a": "агат",
+      "img": "img/mineral-zoom/8.jpg",
+      "credit": "James St. John, CC BY 2.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Malawi_Agate_(Malawi,_southeastern_Africa)_(32734668126).jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
+     },
+     {
+      "q": "Картинка 10",
+      "a": "флюорит",
+      "alt": [
+       "плавиковый шпат"
+      ],
+      "img": "img/mineral-zoom/9.jpg",
+      "credit": "CarlesMillan, CC BY-SA 3.0",
+      "link": "https://commons.wikimedia.org/wiki/File:3192M-fluorite1.jpg",
+      "crops": [
+       2.4,
+       1.7,
+       1.25
+      ]
+     }
+    ],
+    "images": "Википедия/Викисклад, свободные лицензии"
+   },
+   {
+    "id": "tv-format-origin",
+    "title": "Откуда формат?",
+    "section": "Масс-культура",
+    "engine": "pairs",
+    "prompt": "Сопоставьте шоу или сериал со страной, где придумали оригинал.",
+    "note": "Survivor придумал британец Чарли Парсонс, но впервые его сняли в Швеции (Expedition Robinson, 1997). Shark Tank и Dragons' Den -- версии японского Money Tigers. Homeland -- ремейк израильского «Хатуфим».",
+    "left": [
+     "«Кто хочет стать миллионером?»",
+     "«Большой брат»",
+     "«Последний герой» / Survivor",
+     "«Форт Боярд»",
+     "«Маска» / The Masked Singer",
+     "«Своя игра» / Jeopardy!",
+     "«Акулы бизнеса» / Shark Tank",
+     "«Родина» / Homeland",
+     "«Дурнушка» / Ugly Betty",
+     "«Убийство» / The Killing"
+    ],
+    "right": [
+     "Великобритания",
+     "Нидерланды",
+     "Швеция",
+     "Франция",
+     "Южная Корея",
+     "США",
+     "Япония",
+     "Израиль",
+     "Колумбия",
+     "Дания"
+    ],
+    "cols": [
+     "Шоу",
+     "Родина формата"
+    ],
+    "lorder": [
+     6,
+     8,
+     9,
+     7,
+     1,
+     2,
+     5,
+     3,
+     4,
+     0
+    ],
+    "rorder": [
+     0,
+     5,
+     9,
+     1,
+     2,
+     3,
+     4,
+     7,
+     6,
+     8
+    ]
+   },
+   {
+    "id": "mammoth-times",
+    "title": "Застали мамонтов?",
+    "section": "История",
+    "engine": "groups",
+    "prompt": "Последние мамонты жили на острове Врангеля примерно 4000 лет назад. Что появилось ещё при них?",
+    "note": "Пирамида Хеопса -- около 2600 года до н. э., Эци -- около 3230 года до н. э.; Тутанхамон умер около 1323 года до н. э., Рим основан в 753 году до н. э.",
+    "labels": [
+     "При мамонтах",
+     "Уже без них"
+    ],
+    "cards": [
+     {
+      "t": "Колесо",
+      "g": 0
+     },
+     {
+      "t": "Стоунхендж",
+      "g": 0
+     },
+     {
+      "t": "Троянская война",
+      "g": 1
+     },
+     {
+      "t": "Тутанхамон",
+      "g": 1
+     },
+     {
+      "t": "Первые Олимпийские игры",
+      "g": 1
+     },
+     {
+      "t": "Ледяной человек Эци",
+      "g": 0
+     },
+     {
+      "t": "Мохенджо-Даро",
+      "g": 0
+     },
+     {
+      "t": "Будда",
+      "g": 1
+     },
+     {
+      "t": "Клинопись",
+      "g": 0
+     },
+     {
+      "t": "Финикийский алфавит",
+      "g": 1
+     },
+     {
+      "t": "Пирамида Хеопса",
+      "g": 0
+     },
+     {
+      "t": "Основание Рима",
+      "g": 1
+     }
+    ]
+   },
+   {
+    "id": "phobias",
+    "title": "Чего боятся?",
+    "section": "Язык",
+    "engine": "pairs",
+    "prompt": "Сопоставьте фобию с тем, чего боятся.",
+    "note": "Название «боязни длинных слов» -- шутка: оно само одно из самых длинных слов.",
+    "left": [
+     "трискайдекафобия",
+     "коулрофобия",
+     "номофобия",
+     "трипофобия",
+     "арахибутирофобия",
+     "гиппопотомонстросесквиппедалиофобия",
+     "гексакосиойгексеконтагексафобия",
+     "омфалофобия",
+     "эргофобия",
+     "никтофобия"
+    ],
+    "right": [
+     "числа 13",
+     "клоунов",
+     "остаться без телефона",
+     "скоплений мелких дырочек",
+     "арахисовой пасты, прилипшей к нёбу",
+     "длинных слов",
+     "числа 666",
+     "пупков",
+     "работы",
+     "темноты"
+    ],
+    "cols": [
+     "Фобия",
+     "Страх"
+    ],
+    "lorder": [
+     0,
+     3,
+     6,
+     4,
+     1,
+     5,
+     9,
+     7,
+     2,
+     8
+    ],
+    "rorder": [
+     1,
+     7,
+     8,
+     0,
+     3,
+     9,
+     6,
+     4,
+     2,
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "puzzles": [
+   {
+    "id": "plane-pics",
+    "title": "Что за самолёт?",
+    "section": "Наука",
+    "engine": "pairs",
+    "prompt": "Сопоставьте самолёт с фото.",
+    "note": "«Конкорд» и Ту-144 -- два сверхзвуковых пассажирских лайнера; Ту-144 полетел первым, в 1968 году. Ан-225 «Мрия» построили в Киеве; единственный экземпляр уничтожен в 2022 году в Гостомеле.",
+    "left": [
+     "Картинка 1",
+     "Картинка 2",
+     "Картинка 3",
+     "Картинка 4",
+     "Картинка 5",
+     "Картинка 6",
+     "Картинка 7",
+     "Картинка 8",
+     "Картинка 9",
+     "Картинка 10"
+    ],
+    "right": [
+     "«Флайер» братьев Райт",
+     "«Дух Сент-Луиса»",
+     "Spitfire",
+     "«Конкорд»",
+     "Boeing 747",
+     "Ан-225 «Мрия»",
+     "SR-71 Blackbird",
+     "Airbus A380",
+     "Ту-144",
+     "Hughes H-4 Hercules"
+    ],
+    "cols": [
+     "Фото",
+     "Самолёт"
+    ],
+    "lorder": [
+     3,
+     4,
+     7,
+     0,
+     5,
+     6,
+     1,
+     8,
+     9,
+     2
+    ],
+    "rorder": [
+     2,
+     9,
+     1,
+     6,
+     7,
+     3,
+     0,
+     4,
+     5,
+     8
+    ],
+    "pics": [
+     {
+      "img": "img/plane-pics/0.jpg",
+      "credit": "John T. Daniels, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:First_flight2.jpg"
+     },
+     {
+      "img": "img/plane-pics/1.jpg",
+      "credit": "Ad Meskens, zie ook:vliegtuigen, CC BY-SA 3.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Spirit_Of_St_Louis2.jpg"
+     },
+     {
+      "img": "img/plane-pics/2.jpg",
+      "credit": "Airwolfhound, CC BY-SA 2.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Spitfire_-_Season_Premiere_Airshow_2018_(cropped).jpg"
+     },
+     {
+      "img": "img/plane-pics/3.jpg",
+      "credit": "Eduard Marmet, CC BY-SA 3.0",
+      "link": "https://commons.wikimedia.org/wiki/File:British_Airways_Concorde_G-BOAC_03.jpg"
+     },
+     {
+      "img": "img/plane-pics/4.jpg",
+      "credit": "Iberia Airlines, CC BY 2.0",
+      "link": "https://commons.wikimedia.org/wiki/File:B-747_Iberia.jpg"
+     },
+     {
+      "img": "img/plane-pics/5.jpg",
+      "credit": "Myroslav Kaplun, CC BY-SA 4.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Antonov_Design_Bureau_Antonov_An-225_Mriya_at_Leipzig_Halle_(EDDP-LEJ).jpg"
+     },
+     {
+      "img": "img/plane-pics/6.jpg",
+      "credit": "USAF / Judson Brohmer, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:Lockheed_SR-71_Blackbird.jpg"
+     },
+     {
+      "img": "img/plane-pics/7.jpg",
+      "credit": "Maarten Visser from Capelle aan den IJssel, Nederland, CC BY-SA 2.0",
+      "link": "https://commons.wikimedia.org/wiki/File:A6-EDY_A380_Emirates_31_jan_2013_jfk_(8442269364)_(cropped).jpg"
+     },
+     {
+      "img": "img/plane-pics/8.jpg",
+      "credit": "clipperarctic, CC BY-SA 2.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Tupolev_TU-144_(6060104119).jpg"
+     },
+     {
+      "img": "img/plane-pics/9.jpg",
+      "credit": "SDASM Archives, общественное достояние",
+      "link": "https://commons.wikimedia.org/wiki/File:H-4_Hercules_2.jpg"
+     }
+    ],
+    "images": "Википедия/Викисклад, свободные лицензии"
+   },
+   {
+    "id": "has-metro",
+    "title": "Есть метро?",
+    "section": "География",
+    "engine": "groups",
+    "prompt": "В каком городе есть метро, а в каком нет?",
+    "note": "Метро Пхеньяна открыто в 1973 году, Алжира -- в 2011-м. В Дублине метро MetroLink только строят, в Риге проект метро свернули в 1990-е; в Загребе, Риге и Таллине ходят трамваи.",
+    "labels": [
+     "Есть",
+     "Нет"
+    ],
+    "cards": [
+     {
+      "t": "Баку",
+      "g": 0
+     },
+     {
+      "t": "Рейкьявик",
+      "g": 1
+     },
+     {
+      "t": "Рига",
+      "g": 1
+     },
+     {
+      "t": "Ташкент",
+      "g": 0
+     },
+     {
+      "t": "Алжир",
+      "g": 0
+     },
+     {
+      "t": "Каракас",
+      "g": 0
+     },
+     {
+      "t": "Дублин",
+      "g": 1
+     },
+     {
+      "t": "Пхеньян",
+      "g": 0
+     },
+     {
+      "t": "Таллин",
+      "g": 1
+     },
+     {
+      "t": "Загреб",
+      "g": 1
+     },
+     {
+      "t": "Найроби",
+      "g": 1
+     },
+     {
+      "t": "Тегеран",
+      "g": 0
+     }
+    ]
+   },
+   {
+    "id": "hit-language",
+    "title": "На каком языке хит?",
+    "section": "Музыка",
+    "engine": "pairs",
+    "prompt": "Сопоставьте хит с языком, на котором его поют.",
+    "note": "«Dragostea din tei» пела молдавская группа O-Zone. «Sukiyaki» на самом деле называется «Уэ о муйтэ аруко» («Иду, глядя вверх»); сукияки -- блюдо, которого в песне нет.",
+    "left": [
+     "«Gangnam Style»",
+     "«Dragostea din tei»",
+     "«99 Luftballons»",
+     "«Sukiyaki»",
+     "«Volare»",
+     "«Ievan polkka»",
+     "«Ai Se Eu Te Pego!»",
+     "«Jerusalema»",
+     "«Macarena»",
+     "«Joe le taxi»"
+    ],
+    "right": [
+     "корейский",
+     "румынский",
+     "немецкий",
+     "японский",
+     "итальянский",
+     "финский",
+     "португальский",
+     "зулу",
+     "испанский",
+     "французский"
+    ],
+    "cols": [
+     "Хит",
+     "Язык"
+    ],
+    "lorder": [
+     4,
+     8,
+     2,
+     3,
+     5,
+     7,
+     0,
+     6,
+     9,
+     1
+    ],
+    "rorder": [
+     0,
+     9,
+     5,
+     7,
+     2,
+     3,
+     6,
+     4,
+     8,
+     1
+    ]
+   },
+   {
+    "id": "vangogh-or-monet",
+    "title": "Ван Гог или Моне?",
+    "section": "Искусство и спорт",
+    "engine": "groups",
+    "prompt": "Чья это картина: Ван Гога или Моне?",
+    "note": "Стога, Руанский собор и мост Ватерлоо -- серии: Моне писал один вид при разном свете десятки раз.",
+    "labels": [
+     "Ван Гог",
+     "Моне"
+    ],
+    "cards": [
+     {
+      "t": "Руанский собор",
+      "g": 1
+     },
+     {
+      "t": "Вокзал Сен-Лазар",
+      "g": 1
+     },
+     {
+      "t": "Пшеничное поле с воронами",
+      "g": 0
+     },
+     {
+      "t": "Мост Ватерлоо",
+      "g": 1
+     },
+     {
+      "t": "Стога сена",
+      "g": 1
+     },
+     {
+      "t": "Звёздная ночь над Роной",
+      "g": 0
+     },
+     {
+      "t": "Ночная терраса кафе",
+      "g": 0
+     },
+     {
+      "t": "Спальня в Арле",
+      "g": 0
+     },
+     {
+      "t": "Дама с зонтиком",
+      "g": 1
+     },
+     {
+      "t": "Едоки картофеля",
+      "g": 0
+     },
+     {
+      "t": "Цветущие ветки миндаля",
+      "g": 0
+     },
+     {
+      "t": "Сорока",
+      "g": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "puzzles": [
+   {
+    "id": "script-pics",
+    "title": "Какая письменность?",
+    "section": "Язык",
+    "engine": "pairs",
+    "prompt": "Сопоставьте надпись с письменностью.",
+    "note": "На каждой картинке -- название языка на нём самом: картули, айерен, иврит, аль-арабия, хинди, пхаса тхай, хангуго, амарынья, тамиль, пё-йиг.",
+    "left": [
+     "Картинка 1",
+     "Картинка 2",
+     "Картинка 3",
+     "Картинка 4",
+     "Картинка 5",
+     "Картинка 6",
+     "Картинка 7",
+     "Картинка 8",
+     "Картинка 9",
+     "Картинка 10"
+    ],
+    "right": [
+     "грузинская",
+     "армянская",
+     "еврейская (иврит)",
+     "арабская",
+     "деванагари",
+     "тайская",
+     "хангыль (корейская)",
+     "эфиопская (геэз)",
+     "тамильская",
+     "тибетская"
+    ],
+    "cols": [
+     "Надпись",
+     "Письменность"
+    ],
+    "lorder": [
+     0,
+     1,
+     8,
+     9,
+     3,
+     6,
+     7,
+     5,
+     4,
+     2
+    ],
+    "rorder": [
+     5,
+     9,
+     0,
+     1,
+     7,
+     2,
+     3,
+     4,
+     8,
+     6
+    ],
+    "pics": [
+     {
+      "img": "img/script-pics/0.jpg",
+      "credit": "набрано шрифтами Windows, рендер скриптом",
+      "link": ""
+     },
+     {
+      "img": "img/script-pics/1.jpg",
+      "credit": "набрано шрифтами Windows, рендер скриптом",
+      "link": ""
+     },
+     {
+      "img": "img/script-pics/2.jpg",
+      "credit": "набрано шрифтами Windows, рендер скриптом",
+      "link": ""
+     },
+     {
+      "img": "img/script-pics/3.jpg",
+      "credit": "набрано шрифтами Windows, рендер скриптом",
+      "link": ""
+     },
+     {
+      "img": "img/script-pics/4.jpg",
+      "credit": "набрано шрифтами Windows, рендер скриптом",
+      "link": ""
+     },
+     {
+      "img": "img/script-pics/5.jpg",
+      "credit": "набрано шрифтами Windows, рендер скриптом",
+      "link": ""
+     },
+     {
+      "img": "img/script-pics/6.jpg",
+      "credit": "набрано шрифтами Windows, рендер скриптом",
+      "link": ""
+     },
+     {
+      "img": "img/script-pics/7.jpg",
+      "credit": "набрано шрифтами Windows, рендер скриптом",
+      "link": ""
+     },
+     {
+      "img": "img/script-pics/8.jpg",
+      "credit": "набрано шрифтами Windows, рендер скриптом",
+      "link": ""
+     },
+     {
+      "img": "img/script-pics/9.jpg",
+      "credit": "набрано шрифтами Windows, рендер скриптом",
+      "link": ""
+     }
+    ],
+    "images": "набрано системными шрифтами Windows"
+   },
+   {
+    "id": "game-quote",
+    "title": "Из какой игры?",
+    "section": "Масс-культура",
+    "engine": "pairs",
+    "prompt": "Сопоставьте фразу с игрой.",
+    "left": [
+     "«The cake is a lie»",
+     "«Would you kindly...»",
+     "«It's dangerous to go alone! Take this.»",
+     "«War. War never changes.»",
+     "«...but our princess is in another castle!»",
+     "«Finish him!»",
+     "«...then I took an arrow in the knee»",
+     "«All your base are belong to us»",
+     "«Leeeroy Jenkins!»",
+     "«Press F to pay respects»"
+    ],
+    "right": [
+     "Portal",
+     "BioShock",
+     "The Legend of Zelda",
+     "Fallout",
+     "Super Mario Bros.",
+     "Mortal Kombat",
+     "Skyrim",
+     "Zero Wing",
+     "World of Warcraft",
+     "Call of Duty"
+    ],
+    "cols": [
+     "Фраза",
+     "Игра"
+    ],
+    "lorder": [
+     7,
+     2,
+     1,
+     9,
+     6,
+     0,
+     3,
+     5,
+     8,
+     4
+    ],
+    "rorder": [
+     0,
+     4,
+     3,
+     2,
+     5,
+     9,
+     7,
+     8,
+     6,
+     1
+    ]
+   },
+   {
+    "id": "aztec-god-or-dish",
+    "title": "Бог ацтеков или блюдо?",
+    "section": "История",
+    "engine": "groups",
+    "prompt": "Кто здесь бог ацтеков, а что -- блюдо мексиканской кухни?",
+    "note": "Тлалок -- бог дождя, Тонатиу -- солнца, Сентеотль -- кукурузы. Эскамолес -- личинки муравьёв, уитлакоче -- кукурузная головня, гриб на початках; тлаюда -- большая лепёшка из Оахаки.",
+    "labels": [
+     "Бог",
+     "Блюдо"
+    ],
+    "cards": [
+     {
+      "t": "Чилакилес",
+      "g": 1
+     },
+     {
+      "t": "Тлалок",
+      "g": 0
+     },
+     {
+      "t": "Уитлакоче",
+      "g": 1
+     },
+     {
+      "t": "Коатликуэ",
+      "g": 0
+     },
+     {
+      "t": "Сентеотль",
+      "g": 0
+     },
+     {
+      "t": "Тонатиу",
+      "g": 0
+     },
+     {
+      "t": "Тескатлипока",
+      "g": 0
+     },
+     {
+      "t": "Посоле",
+      "g": 1
+     },
+     {
+      "t": "Тлаюда",
+      "g": 1
+     },
+     {
+      "t": "Шолотль",
+      "g": 0
+     },
+     {
+      "t": "Тамале",
+      "g": 1
+     },
+     {
+      "t": "Эскамолес",
+      "g": 1
+     }
+    ]
+   },
+   {
+    "id": "string-or-wind",
+    "title": "Струнный или духовой?",
+    "section": "Музыка",
+    "engine": "groups",
+    "prompt": "Какой инструмент струнный, а какой духовой?",
+    "note": "Серпент -- изогнутый змеёй басовый духовой; сакбут -- старинный тромбон; нюккельхарпа -- шведская скрипка с клавишами.",
+    "labels": [
+     "Струнный",
+     "Духовой"
+    ],
+    "cards": [
+     {
+      "t": "Псалтерий",
+      "g": 0
+     },
+     {
+      "t": "Шалмей",
+      "g": 1
+     },
+     {
+      "t": "Цитра",
+      "g": 0
+     },
+     {
+      "t": "Офиклеид",
+      "g": 1
+     },
+     {
+      "t": "Сакбут",
+      "g": 1
+     },
+     {
+      "t": "Бузуки",
+      "g": 0
+     },
+     {
+      "t": "Теорба",
+      "g": 0
+     },
+     {
+      "t": "Дудук",
+      "g": 1
+     },
+     {
+      "t": "Серпент",
+      "g": 1
+     },
+     {
+      "t": "Нюккельхарпа",
+      "g": 0
+     },
+     {
+      "t": "Кото",
+      "g": 0
+     },
+     {
+      "t": "Крумхорн",
+      "g": 1
+     }
+    ]
+   }
+  ]
  }
 ];
