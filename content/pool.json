@@ -13992,7 +13992,8 @@
    "https://en.wikipedia.org/wiki/Warsteiner",
    "https://en.wikipedia.org/wiki/Warstein",
    "https://en.wikipedia.org/wiki/Erdinger"
-  ]
+  ],
+  "parked": "решение Амаля 30.12.2026: «убери, не нужно столько еды»"
  },
  {
   "id": "dance-zoom",
@@ -14205,7 +14206,8 @@
    "https://en.wikipedia.org/wiki/Benin",
    "https://en.wikipedia.org/wiki/Eswatini",
    "https://en.wikipedia.org/wiki/Democratic_Republic_of_the_Congo"
-  ]
+  ],
+  "parked": "решение Амаля 30.12.2026: «убери» (похоже на renamed-cities)"
  },
  {
   "id": "star-or-dish",
@@ -14248,7 +14250,8 @@
    "https://en.wikipedia.org/wiki/Baba_ghanoush",
    "https://en.wikipedia.org/wiki/Kabsa",
    "https://en.wikipedia.org/wiki/Fattoush"
-  ]
+  ],
+  "parked": "решение Амаля 30.12.2026: «убери, не нужно столько еды»"
  },
  {
   "id": "sport-term",
@@ -15808,7 +15811,8 @@
    "https://en.wikipedia.org/wiki/Escamoles",
    "https://en.wikipedia.org/wiki/Tamale",
    "https://en.wikipedia.org/wiki/Huitlacoche"
-  ]
+  ],
+  "parked": "решение Амаля 30.12.2026: «убери, не нужно столько еды»"
  },
  {
   "id": "string-or-wind",
@@ -15851,6 +15855,206 @@
    "https://en.wikipedia.org/wiki/Shawm",
    "https://en.wikipedia.org/wiki/Crumhorn",
    "https://en.wikipedia.org/wiki/Duduk"
+  ]
+ },
+ {
+  "id": "greek-or-roman",
+  "title": "Грек или римлянин?",
+  "section": "История",
+  "engine": "groups",
+  "visual": false,
+  "era": "world",
+  "difficulty": 2,
+  "prompt": "Кто здесь древний грек, а кто -- древний римлянин?",
+  "groups": {
+   "Грек": [
+    "Сократ",
+    "Платон",
+    "Архимед",
+    "Пифагор",
+    "Гомер",
+    "Геродот"
+   ],
+   "Римлянин": [
+    "Цицерон",
+    "Сенека",
+    "Вергилий",
+    "Овидий",
+    "Тацит",
+    "Катон"
+   ]
+  },
+  "note": "Архимед жил в греческих Сиракузах на Сицилии и погиб при взятии города римлянами. Сенека родился в Кордове, в римской провинции Бетика. Катон -- Старший, цензор.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Socrates",
+   "https://en.wikipedia.org/wiki/Plato",
+   "https://en.wikipedia.org/wiki/Archimedes",
+   "https://en.wikipedia.org/wiki/Pythagoras",
+   "https://en.wikipedia.org/wiki/Homer",
+   "https://en.wikipedia.org/wiki/Herodotus",
+   "https://en.wikipedia.org/wiki/Cicero",
+   "https://en.wikipedia.org/wiki/Seneca_the_Younger",
+   "https://en.wikipedia.org/wiki/Virgil",
+   "https://en.wikipedia.org/wiki/Ovid",
+   "https://en.wikipedia.org/wiki/Tacitus",
+   "https://en.wikipedia.org/wiki/Cato_the_Elder"
+  ]
+ },
+ {
+  "id": "virus-or-bacteria",
+  "title": "Вирус или бактерия?",
+  "section": "Наука",
+  "engine": "groups",
+  "visual": false,
+  "era": "world",
+  "difficulty": 3,
+  "prompt": "Какую болезнь вызывает вирус, а какую -- бактерия?",
+  "groups": {
+   "Вирус": [
+    "Бешенство",
+    "Свинка",
+    "Краснуха",
+    "Оспа",
+    "Полиомиелит",
+    "Корь"
+   ],
+   "Бактерия": [
+    "Коклюш",
+    "Дифтерия",
+    "Столбняк",
+    "Чума",
+    "Холера",
+    "Проказа"
+   ]
+  },
+  "note": "Свинка -- эпидемический паротит; проказа -- лепра, её вызывает Mycobacterium leprae. Чума -- Yersinia pestis, холера -- Vibrio cholerae, коклюш -- Bordetella pertussis.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rabies",
+   "https://en.wikipedia.org/wiki/Mumps",
+   "https://en.wikipedia.org/wiki/Rubella",
+   "https://en.wikipedia.org/wiki/Smallpox",
+   "https://en.wikipedia.org/wiki/Polio",
+   "https://en.wikipedia.org/wiki/Measles",
+   "https://en.wikipedia.org/wiki/Whooping_cough",
+   "https://en.wikipedia.org/wiki/Diphtheria",
+   "https://en.wikipedia.org/wiki/Tetanus",
+   "https://en.wikipedia.org/wiki/Plague_(disease)",
+   "https://en.wikipedia.org/wiki/Cholera",
+   "https://en.wikipedia.org/wiki/Leprosy"
+  ]
+ },
+ {
+  "id": "island-country",
+  "title": "Чей остров?",
+  "section": "География",
+  "engine": "pairs",
+  "visual": false,
+  "era": "world",
+  "difficulty": 2,
+  "prompt": "Сопоставьте остров со страной, которой он принадлежит.",
+  "cols": [
+   "Остров",
+   "Страна"
+  ],
+  "items": [
+   [
+    "Гренландия",
+    "Дания"
+   ],
+   [
+    "Шпицберген",
+    "Норвегия"
+   ],
+   [
+    "Мадейра",
+    "Португалия"
+   ],
+   [
+    "Корсика",
+    "Франция"
+   ],
+   [
+    "Сардиния",
+    "Италия"
+   ],
+   [
+    "Тасмания",
+    "Австралия"
+   ],
+   [
+    "Сокотра",
+    "Йемен"
+   ],
+   [
+    "Остров Пасхи",
+    "Чили"
+   ],
+   [
+    "Занзибар",
+    "Танзания"
+   ],
+   [
+    "Майорка",
+    "Испания"
+   ]
+  ],
+  "note": "Гренландия -- автономная территория в составе Королевства Дания; Занзибар -- полуавтономный регион Танзании. Корсика и Сардиния разделены проливом шириной около 11 км, но страны у них разные.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Greenland",
+   "https://en.wikipedia.org/wiki/Svalbard",
+   "https://en.wikipedia.org/wiki/Madeira",
+   "https://en.wikipedia.org/wiki/Corsica",
+   "https://en.wikipedia.org/wiki/Sardinia",
+   "https://en.wikipedia.org/wiki/Tasmania",
+   "https://en.wikipedia.org/wiki/Socotra",
+   "https://en.wikipedia.org/wiki/Easter_Island",
+   "https://en.wikipedia.org/wiki/Zanzibar",
+   "https://en.wikipedia.org/wiki/Mallorca",
+   "https://en.wikipedia.org/wiki/Strait_of_Bonifacio"
+  ]
+ },
+ {
+  "id": "moon-walker",
+  "title": "Ходил по Луне?",
+  "section": "История",
+  "engine": "groups",
+  "visual": false,
+  "era": "world",
+  "difficulty": 3,
+  "prompt": "Кто из американских астронавтов ходил по Луне, а кто нет?",
+  "groups": {
+   "Ходил": [
+    "Армстронг",
+    "Олдрин",
+    "Шепард",
+    "Конрад",
+    "Янг",
+    "Сернан"
+   ],
+   "Не ходил": [
+    "Коллинз",
+    "Ловелл",
+    "Гленн",
+    "Гриссом",
+    "Борман",
+    "Андерс"
+   ]
+  },
+  "note": "Коллинз ждал на орбите, пока Армстронг и Олдрин гуляли по Луне. Ловелл дважды летал к Луне (Аполлон-8 и Аполлон-13), но так и не ступил на неё. Борман и Андерс облетели Луну на Аполлоне-8, Андерс снял там «Восход Земли». Гриссом погиб при пожаре Аполлона-1 в 1967 году. Гленн -- первый американец на орбите Земли. Шепард -- первый американец в космосе, а в 1971 году, в 47 лет, ходил по Луне. Сернан -- последний человек на Луне (1972).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Apollo_astronauts",
+   "https://en.wikipedia.org/wiki/Neil_Armstrong",
+   "https://en.wikipedia.org/wiki/Buzz_Aldrin",
+   "https://en.wikipedia.org/wiki/Alan_Shepard",
+   "https://en.wikipedia.org/wiki/Pete_Conrad",
+   "https://en.wikipedia.org/wiki/John_Young_(astronaut)",
+   "https://en.wikipedia.org/wiki/Gene_Cernan",
+   "https://en.wikipedia.org/wiki/Apollo_11",
+   "https://en.wikipedia.org/wiki/Jim_Lovell",
+   "https://en.wikipedia.org/wiki/John_Glenn",
+   "https://en.wikipedia.org/wiki/Gus_Grissom",
+   "https://en.wikipedia.org/wiki/Frank_Borman",
+   "https://en.wikipedia.org/wiki/William_Anders"
   ]
  }
 ]
