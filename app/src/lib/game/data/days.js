@@ -8384,7 +8384,12 @@ export const DAYS = [
       "a": "Саграда Фамилия",
       "alt": [
        "Храм Святого Семейства",
-       "Sagrada Familia"
+       "Sagrada Familia",
+       "Собор Святого Семейства",
+       "Святое Семейство",
+       "Саграда",
+       "Собор Гауди",
+       "Храм Гауди"
       ],
       "img": "img/landmark-zoom/0.jpg",
       "credit": "Canaan, CC BY-SA 4.0",
@@ -8400,7 +8405,8 @@ export const DAYS = [
       "a": "Ангкор-Ват",
       "alt": [
        "Ангкор Ват",
-       "Ангкор"
+       "Ангкор",
+       "Angkor Wat"
       ],
       "img": "img/landmark-zoom/1.jpg",
       "credit": "Bjørn Christian Tørrissen, CC BY-SA 4.0",
@@ -8415,7 +8421,13 @@ export const DAYS = [
       "q": "Картинка 3",
       "a": "Петра",
       "alt": [
-       "Аль-Хазне"
+       "Аль-Хазне",
+       "Ад-Дейр",
+       "Эд-Дейр",
+       "Аль-Дейр",
+       "Монастырь Ад-Дейр",
+       "Монастырь",
+       "Petra"
       ],
       "img": "img/landmark-zoom/2.jpg",
       "credit": "Azurfrog, CC BY-SA 3.0",
@@ -8430,7 +8442,14 @@ export const DAYS = [
       "q": "Картинка 4",
       "a": "Нойшванштайн",
       "alt": [
-       "замок Нойшванштайн"
+       "замок Нойшванштайн",
+       "Neuschwanstein",
+       "Замок Людвига",
+       "Замок Людвига II",
+       "Замок Людвига Баварского",
+       "Лебединый замок",
+       "Замок Спящей красавицы",
+       "Замок Диснея"
       ],
       "img": "img/landmark-zoom/3.jpg",
       "credit": "AuHaidhausen, CC BY 4.0",
@@ -8445,7 +8464,12 @@ export const DAYS = [
       "q": "Картинка 5",
       "a": "Тауэрский мост",
       "alt": [
-       "Tower Bridge"
+       "Tower Bridge",
+       "Тауэр-бридж",
+       "Тауэр бридж",
+       "Тауэрбридж",
+       "Тауэр",
+       "Лондонский мост"
       ],
       "img": "img/landmark-zoom/4.jpg",
       "credit": "Fuzzypiggy, CC BY-SA 3.0",
@@ -8462,7 +8486,12 @@ export const DAYS = [
       "alt": [
        "статуи моаи",
        "остров Пасхи",
-       "Аху-Тонгарики"
+       "Аху-Тонгарики",
+       "Истуканы",
+       "Истуканы острова Пасхи",
+       "Рапа-Нуи",
+       "Рапануи",
+       "Moai"
       ],
       "img": "img/landmark-zoom/5.jpg",
       "credit": "Rivi, CC BY-SA 3.0",
@@ -8476,6 +8505,10 @@ export const DAYS = [
      {
       "q": "Картинка 7",
       "a": "Мачу-Пикчу",
+      "alt": [
+       "Machu Picchu",
+       "Город инков"
+      ],
       "img": "img/landmark-zoom/6.jpg",
       "credit": "Draceane, CC BY-SA 4.0",
       "link": "https://commons.wikimedia.org/wiki/File:Machu_Picchu,_2023_(012).jpg",
@@ -8489,7 +8522,15 @@ export const DAYS = [
       "q": "Картинка 8",
       "a": "Храм Василия Блаженного",
       "alt": [
-       "Покровский собор"
+       "Покровский собор",
+       "Собор Василия Блаженного",
+       "Василий Блаженный",
+       "Церковь Василия Блаженного",
+       "Собор Покрова на Рву",
+       "Храм Покрова на Рву",
+       "Собор Покрова Пресвятой Богородицы",
+       "Saint Basil's Cathedral",
+       "St. Basil's Cathedral"
       ],
       "img": "img/landmark-zoom/7.jpg",
       "credit": "Tsy1980, CC BY-SA 4.0",
@@ -8503,6 +8544,10 @@ export const DAYS = [
      {
       "q": "Картинка 9",
       "a": "Атомиум",
+      "alt": [
+       "Atomium",
+       "Атом"
+      ],
       "img": "img/landmark-zoom/8.jpg",
       "credit": "Trougnouf (Benoit Brummer), CC BY 4.0",
       "link": "https://commons.wikimedia.org/wiki/File:The_Atomium_during_civil_twilight_(DSCF1135).jpg",
@@ -8518,7 +8563,9 @@ export const DAYS = [
       "alt": [
        "Флэтайрон",
        "Утюг",
-       "Фуллер-билдинг"
+       "Фуллер-билдинг",
+       "Flatiron Building",
+       "Дом-утюг"
       ],
       "img": "img/landmark-zoom/9.jpg",
       "credit": "Imelenchon (original work), общественное достояние",
