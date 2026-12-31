@@ -8767,70 +8767,87 @@ export const DAYS = [
       "q": "Вильгельм Трясикопьё, драматург",
       "a": "Шекспир",
       "alt": [
-       "Уильям Шекспир"
+       "Уильям Шекспир",
+       "Shakespeare",
+       "William Shakespeare"
       ]
      },
      {
       "q": "Христофор Голубь, мореплаватель",
       "a": "Колумб",
       "alt": [
-       "Христофор Колумб"
+       "Христофор Колумб",
+       "Columbus",
+       "Christopher Columbus"
       ]
      },
      {
       "q": "Альберт Одинкамень, физик",
       "a": "Эйнштейн",
       "alt": [
-       "Альберт Эйнштейн"
+       "Альберт Эйнштейн",
+       "Einstein"
       ]
      },
      {
       "q": "Исаак Новгородов, физик",
       "a": "Ньютон",
       "alt": [
-       "Исаак Ньютон"
+       "Исаак Ньютон",
+       "Newton",
+       "Isaac Newton"
       ]
      },
      {
       "q": "Франц Галкин, писатель",
       "a": "Кафка",
       "alt": [
-       "Франц Кафка"
+       "Франц Кафка",
+       "Kafka"
       ]
      },
      {
       "q": "Иоганн Себастьян Ручей, композитор",
       "a": "Бах",
       "alt": [
-       "Иоганн Себастьян Бах"
+       "Иоганн Себастьян Бах",
+       "Баха",
+       "Bach",
+       "J. S. Bach",
+       "Johann Sebastian Bach"
       ]
      },
      {
       "q": "Иосиф Зелёный, композитор",
       "a": "Верди",
       "alt": [
-       "Джузеппе Верди"
+       "Джузеппе Верди",
+       "Verdi"
       ]
      },
      {
       "q": "Иоганн Доброгоров, первопечатник",
       "a": "Гутенберг",
       "alt": [
-       "Иоганн Гутенберг"
+       "Иоганн Гутенберг",
+       "Gutenberg"
       ]
      },
      {
       "q": "Жан-Жак Рыжов, философ",
       "a": "Руссо",
       "alt": [
-       "Жан-Жак Руссо"
+       "Жан-Жак Руссо",
+       "Rousseau",
+       "Jean-Jacques Rousseau"
       ]
      },
      {
       "q": "Ганс Христиан Андреев, сказочник",
       "a": "Андерсен",
       "alt": [
-       "Ганс Христиан Андерсен"
+       "Ганс Христиан Андерсен",
+       "Andersen"
       ]
      }
     ]
@@ -8972,6 +8989,9 @@ export const DAYS = [
      {
       "q": "Картинка 1",
       "a": "танго",
+      "alt": [
+       "tango"
+      ],
       "img": "img/dance-zoom/0.jpg",
       "credit": "Coquimbo58, CC BY-SA 4.0",
       "link": "https://commons.wikimedia.org/wiki/File:Tango_dancers_in_Montevideo.png",
@@ -8984,6 +9004,10 @@ export const DAYS = [
      {
       "q": "Картинка 2",
       "a": "фламенко",
+      "alt": [
+       "испанский танец",
+       "flamenco"
+      ],
       "img": "img/dance-zoom/1.jpg",
       "credit": "см. страницу файла (Attribution)",
       "link": "https://commons.wikimedia.org/wiki/File:Belen_maya.jpg",
@@ -8996,6 +9020,12 @@ export const DAYS = [
      {
       "q": "Картинка 3",
       "a": "канкан",
+      "alt": [
+       "кан-кан",
+       "френч-канкан",
+       "cancan",
+       "French cancan"
+      ],
       "img": "img/dance-zoom/2.jpg",
       "credit": "Brendan from Vancouver , Canada, CC BY 2.0",
       "link": "https://commons.wikimedia.org/wiki/File:The_Can_Can_-_Flickr_-_Dance_Photographer_-_Brendan_Lally.jpg",
@@ -9008,6 +9038,12 @@ export const DAYS = [
      {
       "q": "Картинка 4",
       "a": "хака",
+      "alt": [
+       "танец маори",
+       "боевой танец маори",
+       "маори",
+       "haka"
+      ],
       "img": "img/dance-zoom/3.jpg",
       "credit": "Merrett, Joseph Jenner, 1816-1854., общественное достояние",
       "link": "https://commons.wikimedia.org/wiki/File:MaoriWardanceKahuroa.jpg",
@@ -9020,6 +9056,12 @@ export const DAYS = [
      {
       "q": "Картинка 5",
       "a": "хула",
+      "alt": [
+       "хула-хула",
+       "хулу",
+       "гавайский танец",
+       "hula"
+      ],
       "img": "img/dance-zoom/4.jpg",
       "credit": "Ron Ardis, CC BY-SA 2.0",
       "link": "https://commons.wikimedia.org/wiki/File:Hula_Kahiko_Hawaii_Volcanoes_National_Park_01.jpg",
@@ -9032,6 +9074,10 @@ export const DAYS = [
      {
       "q": "Картинка 6",
       "a": "капоэйра",
+      "alt": [
+       "капоэра",
+       "capoeira"
+      ],
       "img": "img/dance-zoom/5.jpg",
       "credit": "Johann Moritz Rugendas, общественное достояние",
       "link": "https://commons.wikimedia.org/wiki/File:Rugendasroda.jpg",
@@ -9046,7 +9092,11 @@ export const DAYS = [
       "a": "чечётка",
       "alt": [
        "степ",
-       "тэп"
+       "тэп",
+       "степ-данс",
+       "тэп-данс",
+       "tap dance",
+       "tap"
       ],
       "img": "img/dance-zoom/6.jpg",
       "credit": "Jack Delano, общественное достояние",
@@ -9062,7 +9112,13 @@ export const DAYS = [
       "a": "брейк-данс",
       "alt": [
        "брейкинг",
-       "брейк"
+       "брейк",
+       "брейкданс",
+       "breakdance",
+       "breaking",
+       "би-боинг",
+       "бибоинг",
+       "b-boying"
       ],
       "img": "img/dance-zoom/7.jpg",
       "credit": "BugWarp, CC BY-SA 4.0",
@@ -9078,7 +9134,12 @@ export const DAYS = [
       "a": "ирландский степ",
       "alt": [
        "ирландский танец",
-       "риверданс"
+       "риверданс",
+       "ирландские танцы",
+       "irish dance",
+       "джига",
+       "ирландская джига",
+       "Riverdance"
       ],
       "img": "img/dance-zoom/8.jpg",
       "credit": "John Benson, CC BY 2.0",
@@ -9092,6 +9153,12 @@ export const DAYS = [
      {
       "q": "Картинка 10",
       "a": "сиртаки",
+      "alt": [
+       "греческий танец",
+       "танец Зорбы",
+       "sirtaki",
+       "syrtaki"
+      ],
       "img": "img/dance-zoom/9.jpg",
       "credit": "Simon Bonaventure, CC BY-SA 2.0",
       "link": "https://commons.wikimedia.org/wiki/File:Sirtaki_at_Accroches_coeurs.jpg",
@@ -9301,6 +9368,12 @@ export const DAYS = [
      {
       "q": "Картинка 1",
       "a": "Розеттский камень",
+      "alt": [
+       "Розетский камень",
+       "камень из Розетты",
+       "Розетта",
+       "Rosetta Stone"
+      ],
       "img": "img/artifact-zoom/0.jpg",
       "credit": "Hans Hillewaert, CC BY-SA 4.0",
       "link": "https://commons.wikimedia.org/wiki/File:Rosetta_Stone.JPG",
@@ -9315,7 +9388,10 @@ export const DAYS = [
       "a": "Ковёр из Байё",
       "alt": [
        "Байёский ковёр",
-       "гобелен из Байё"
+       "гобелен из Байё",
+       "Байеский гобелен",
+       "вышивка из Байё",
+       "Bayeux Tapestry"
       ],
       "img": "img/artifact-zoom/1.jpg",
       "credit": "общественное достояние",
@@ -9329,6 +9405,10 @@ export const DAYS = [
      {
       "q": "Картинка 3",
       "a": "Антикитерский механизм",
+      "alt": [
+       "Антикиферский механизм",
+       "Antikythera mechanism"
+      ],
       "img": "img/artifact-zoom/2.jpg",
       "credit": "Logg Tandy, CC BY 4.0",
       "link": "https://commons.wikimedia.org/wiki/File:Antikythera_Fragment_A_(Front).webp",
@@ -9342,7 +9422,8 @@ export const DAYS = [
       "q": "Картинка 4",
       "a": "Небесный диск из Небры",
       "alt": [
-       "диск из Небры"
+       "диск из Небры",
+       "Nebra sky disc"
       ],
       "img": "img/artifact-zoom/3.jpg",
       "credit": "Frank Vincentz, общественное достояние",
@@ -9357,7 +9438,8 @@ export const DAYS = [
       "q": "Картинка 5",
       "a": "Льюисские шахматы",
       "alt": [
-       "шахматы с острова Льюис"
+       "шахматы с острова Льюис",
+       "Lewis chessmen"
       ],
       "img": "img/artifact-zoom/4.jpg",
       "credit": "National Museums Scotland, CC BY-SA 4.0",
@@ -9371,6 +9453,11 @@ export const DAYS = [
      {
       "q": "Картинка 6",
       "a": "Ворота Иштар",
+      "alt": [
+       "Врата Иштар",
+       "Вавилонские ворота",
+       "Ishtar Gate"
+      ],
       "img": "img/artifact-zoom/5.jpg",
       "credit": "LBM1948, CC BY-SA 4.0",
       "link": "https://commons.wikimedia.org/wiki/File:Berl%C3%ADn,_Museo_de_P%C3%A9rgamo_05.jpg",
@@ -9383,6 +9470,11 @@ export const DAYS = [
      {
       "q": "Картинка 7",
       "a": "Фестский диск",
+      "alt": [
+       "диск из Феста",
+       "Фестосский диск",
+       "Phaistos disc"
+      ],
       "img": "img/artifact-zoom/6.jpg",
       "credit": "Gleb Simonov, общественное достояние",
       "link": "https://commons.wikimedia.org/wiki/File:Phaistos_Disc_%E2%80%94_Side_A.jpg",
@@ -9397,7 +9489,8 @@ export const DAYS = [
       "a": "Кодекс Хаммурапи",
       "alt": [
        "законы Хаммурапи",
-       "стела Хаммурапи"
+       "стела Хаммурапи",
+       "Code of Hammurabi"
       ],
       "img": "img/artifact-zoom/7.jpg",
       "credit": "Mbzt, CC BY 3.0",
@@ -9412,7 +9505,10 @@ export const DAYS = [
       "q": "Картинка 9",
       "a": "Штандарт из Ура",
       "alt": [
-       "штандарт Ура"
+       "штандарт Ура",
+       "Урский штандарт",
+       "Standard of Ur",
+       "Ур"
       ],
       "img": "img/artifact-zoom/8.jpg",
       "credit": "Denis Bourez from France, CC BY 2.0",
@@ -9427,7 +9523,10 @@ export const DAYS = [
       "q": "Картинка 10",
       "a": "маска Тутанхамона",
       "alt": [
-       "Тутанхамон"
+       "Тутанхамон",
+       "маска фараона",
+       "золотая маска",
+       "Tutankhamun mask"
       ],
       "img": "img/artifact-zoom/9.jpg",
       "credit": "Roland Unger, общественное достояние",
@@ -9638,7 +9737,8 @@ export const DAYS = [
       "q": "Картинка 1",
       "a": "Давид",
       "alt": [
-       "Давид Микеланджело"
+       "Давид Микеланджело",
+       "статуя Давида"
       ],
       "img": "img/sculpture-zoom/0.jpg",
       "credit": "Commonists, CC BY-SA 4.0",
@@ -9652,6 +9752,11 @@ export const DAYS = [
      {
       "q": "Картинка 2",
       "a": "Мыслитель",
+      "alt": [
+       "The Thinker",
+       "Le Penseur",
+       "Роден"
+      ],
       "img": "img/sculpture-zoom/1.jpg",
       "credit": "Kaisching, общественное достояние",
       "link": "https://commons.wikimedia.org/wiki/File:Le_Penseur_by_Rodin_(Kunsthalle_Bielefeld)_2014-04-10.JPG",
@@ -9665,7 +9770,8 @@ export const DAYS = [
       "q": "Картинка 3",
       "a": "Венера Милосская",
       "alt": [
-       "Афродита Милосская"
+       "Афродита Милосская",
+       "Venus de Milo"
       ],
       "img": "img/sculpture-zoom/2.jpg",
       "credit": "Shonagon, CC0",
@@ -9680,7 +9786,10 @@ export const DAYS = [
       "q": "Картинка 4",
       "a": "Ника Самофракийская",
       "alt": [
-       "Ника"
+       "Ника",
+       "Крылатая Ника",
+       "Winged Victory",
+       "Нике"
       ],
       "img": "img/sculpture-zoom/3.jpg",
       "credit": "Shonagon, CC0",
@@ -9694,6 +9803,10 @@ export const DAYS = [
      {
       "q": "Картинка 5",
       "a": "Дискобол",
+      "alt": [
+       "метатель диска",
+       "Discobolus"
+      ],
       "img": "img/sculpture-zoom/4.jpg",
       "credit": "MatthiasKabel, CC BY 2.5",
       "link": "https://commons.wikimedia.org/wiki/File:Roman_bronze_copy_of_Myron%E2%80%99s_Discobolos,_2nd_century_CE_(Glyptothek_Munich).jpg",
@@ -9707,7 +9820,8 @@ export const DAYS = [
       "q": "Картинка 6",
       "a": "Лаокоон",
       "alt": [
-       "Лаокоон и его сыновья"
+       "Лаокоон и его сыновья",
+       "Laocoon"
       ],
       "img": "img/sculpture-zoom/5.jpg",
       "credit": "Wilfredo Rodríguez (Wilfredor), CC0",
@@ -9722,7 +9836,10 @@ export const DAYS = [
       "q": "Картинка 7",
       "a": "Пьета",
       "alt": [
-       "Пьета Микеланджело"
+       "Пьета Микеланджело",
+       "Пиета",
+       "Оплакивание Христа",
+       "Pieta"
       ],
       "img": "img/sculpture-zoom/6.jpg",
       "credit": "Stanislav Traykov, CC BY 2.5",
@@ -9737,7 +9854,10 @@ export const DAYS = [
       "q": "Картинка 8",
       "a": "Капитолийская волчица",
       "alt": [
-       "волчица"
+       "волчица",
+       "Ромул и Рем",
+       "римская волчица",
+       "Capitoline Wolf"
       ],
       "img": "img/sculpture-zoom/7.jpg",
       "credit": "CC0",
@@ -9752,7 +9872,8 @@ export const DAYS = [
       "q": "Картинка 9",
       "a": "бюст Нефертити",
       "alt": [
-       "Нефертити"
+       "Нефертити",
+       "Nefertiti"
       ],
       "img": "img/sculpture-zoom/8.jpg",
       "credit": "Philip Pikart, CC BY-SA 3.0",
@@ -9767,7 +9888,9 @@ export const DAYS = [
       "q": "Картинка 10",
       "a": "Писающий мальчик",
       "alt": [
-       "Manneken Pis"
+       "Manneken Pis",
+       "Маннекен Пис",
+       "Маннекен-Пис"
       ],
       "img": "img/sculpture-zoom/9.jpg",
       "credit": "Myrabella, CC BY-SA 3.0",
@@ -9978,6 +10101,11 @@ export const DAYS = [
      {
       "q": "Картинка 1",
       "a": "аметист",
+      "alt": [
+       "фиолетовый кварц",
+       "кварц",
+       "amethyst"
+      ],
       "img": "img/mineral-zoom/0.jpg",
       "credit": "Gonzalo Devia, CC BY-SA 4.0",
       "link": "https://commons.wikimedia.org/wiki/File:Amatista_Laye_2.jpg",
@@ -9990,6 +10118,9 @@ export const DAYS = [
      {
       "q": "Картинка 2",
       "a": "малахит",
+      "alt": [
+       "malachite"
+      ],
       "img": "img/mineral-zoom/1.jpg",
       "credit": "JJ Harrison (https://www.jjharrison.com.au/), CC BY-SA 3.0",
       "link": "https://commons.wikimedia.org/wiki/File:Malachite,_Zaire.jpg",
@@ -10002,6 +10133,14 @@ export const DAYS = [
      {
       "q": "Картинка 3",
       "a": "пирит",
+      "alt": [
+       "золото дураков",
+       "кошачье золото",
+       "серный колчедан",
+       "железный колчедан",
+       "колчедан",
+       "pyrite"
+      ],
       "img": "img/mineral-zoom/2.jpg",
       "credit": "Ivar Leidus, CC BY-SA 4.0",
       "link": "https://commons.wikimedia.org/wiki/File:Pyrite_-_Huanzala_mine,_Huallanca,_Bolognesi,_Ancash,_Peru.jpg",
@@ -10015,7 +10154,8 @@ export const DAYS = [
       "q": "Картинка 4",
       "a": "лазурит",
       "alt": [
-       "ляпис-лазурь"
+       "ляпис-лазурь",
+       "lapis lazuli"
       ],
       "img": "img/mineral-zoom/3.jpg",
       "credit": "Hannes Grobe, CC BY-SA 2.5",
@@ -10029,6 +10169,9 @@ export const DAYS = [
      {
       "q": "Картинка 5",
       "a": "бирюза",
+      "alt": [
+       "turquoise"
+      ],
       "img": "img/mineral-zoom/4.jpg",
       "credit": "Robert M. Lavinsky, CC BY-SA 3.0",
       "link": "https://commons.wikimedia.org/wiki/File:Turquoise-40031.jpg",
@@ -10041,6 +10184,10 @@ export const DAYS = [
      {
       "q": "Картинка 6",
       "a": "обсидиан",
+      "alt": [
+       "вулканическое стекло",
+       "obsidian"
+      ],
       "img": "img/mineral-zoom/5.jpg",
       "credit": "Ji-Elle It feels nice and warm It feels like a love storm, CC BY-SA 3.0",
       "link": "https://commons.wikimedia.org/wiki/File:Lipari-Obsidienne_(5).jpg",
@@ -10053,6 +10200,9 @@ export const DAYS = [
      {
       "q": "Картинка 7",
       "a": "опал",
+      "alt": [
+       "opal"
+      ],
       "img": "img/mineral-zoom/6.jpg",
       "credit": "Robert M. Lavinsky, CC BY-SA 3.0",
       "link": "https://commons.wikimedia.org/wiki/File:Opal-53714.jpg",
@@ -10065,6 +10215,9 @@ export const DAYS = [
      {
       "q": "Картинка 8",
       "a": "янтарь",
+      "alt": [
+       "amber"
+      ],
       "img": "img/mineral-zoom/7.jpg",
       "credit": "Anders L. Damgaard - www.amber-inclusions.dk - Baltic-amber-beetle, CC BY-SA 4.0",
       "link": "https://commons.wikimedia.org/wiki/File:Amber2.jpg",
@@ -10077,6 +10230,10 @@ export const DAYS = [
      {
       "q": "Картинка 9",
       "a": "агат",
+      "alt": [
+       "халцедон",
+       "agate"
+      ],
       "img": "img/mineral-zoom/8.jpg",
       "credit": "James St. John, CC BY 2.0",
       "link": "https://commons.wikimedia.org/wiki/File:Malawi_Agate_(Malawi,_southeastern_Africa)_(32734668126).jpg",
@@ -10090,7 +10247,9 @@ export const DAYS = [
       "q": "Картинка 10",
       "a": "флюорит",
       "alt": [
-       "плавиковый шпат"
+       "плавиковый шпат",
+       "флуорит",
+       "fluorite"
       ],
       "img": "img/mineral-zoom/9.jpg",
       "credit": "CarlesMillan, CC BY-SA 3.0",
