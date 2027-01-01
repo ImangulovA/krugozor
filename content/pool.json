@@ -14011,9 +14011,9 @@
    "фламенко|испанский танец|flamenco",
    "канкан|кан-кан|френч-канкан|cancan|French cancan",
    "хака|танец маори|боевой танец маори|маори|haka",
-   "хула|хула-хула|хулу|гавайский танец|hula",
+   "танец живота|беллиданс|белли-данс|восточный танец|belly dance|bellydance",
    "капоэйра|капоэра|capoeira",
-   "чечётка|степ|тэп|степ-данс|тэп-данс|tap dance|tap",
+   "балет|классический балет|классический танец|ballet",
    "брейк-данс|брейкинг|брейк|брейкданс|breakdance|breaking|би-боинг|бибоинг|b-boying",
    "ирландский степ|ирландский танец|риверданс|ирландские танцы|irish dance|джига|ирландская джига|Riverdance",
    "сиртаки|греческий танец|танец Зорбы|sirtaki|syrtaki"
@@ -14028,7 +14028,9 @@
    "https://en.wikipedia.org/wiki/Tap_dance",
    "https://en.wikipedia.org/wiki/Breakdancing",
    "https://en.wikipedia.org/wiki/Irish_stepdance",
-   "https://en.wikipedia.org/wiki/Sirtaki"
+   "https://en.wikipedia.org/wiki/Sirtaki",
+   "https://commons.wikimedia.org/wiki/File:20111110_Egypt_0421_Cairo_dinner_cruise_(cropped).jpg",
+   "https://commons.wikimedia.org/wiki/File:EnPointeFoot.jpg"
   ],
   "media": [
    {
@@ -14040,6 +14042,9 @@
      1.89,
      1.7,
      1.25
+    ],
+    "steps": [
+     2
     ]
    },
    {
@@ -14051,6 +14056,9 @@
      1.67,
      1.67,
      1.25
+    ],
+    "steps": [
+     2
     ]
    },
    {
@@ -14062,6 +14070,9 @@
      2.4,
      1.7,
      1.25
+    ],
+    "steps": [
+     2
     ]
    },
    {
@@ -14073,17 +14084,18 @@
      2.4,
      1.7,
      1.25
+    ],
+    "steps": [
+     3.2
     ]
    },
    {
     "src": "img/dance-zoom/4.jpg",
-    "credit": "Ron Ardis, CC BY-SA 2.0",
-    "link": "https://commons.wikimedia.org/wiki/File:Hula_Kahiko_Hawaii_Volcanoes_National_Park_01.jpg",
-    "page": "https://en.wikipedia.org/wiki/Hula",
-    "crops": [
-     2.4,
-     1.7,
-     1.25
+    "credit": "Dan Lundberg, CC BY-SA 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File:20111110_Egypt_0421_Cairo_dinner_cruise_(cropped).jpg",
+    "page": "https://en.wikipedia.org/wiki/Belly_dance",
+    "steps": [
+     2
     ]
    },
    {
@@ -14095,17 +14107,18 @@
      2.4,
      1.7,
      1.25
+    ],
+    "steps": [
+     2
     ]
    },
    {
     "src": "img/dance-zoom/6.jpg",
-    "credit": "Jack Delano, общественное достояние",
-    "link": "https://commons.wikimedia.org/wiki/File:Iowatapdancers.jpg",
-    "page": "https://en.wikipedia.org/wiki/Tap_dance",
-    "crops": [
-     2.4,
-     1.7,
-     1.25
+    "credit": "Lambtron, CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:EnPointeFoot.jpg",
+    "page": "https://en.wikipedia.org/wiki/Pointe_technique",
+    "steps": [
+     2
     ]
    },
    {
@@ -14117,6 +14130,9 @@
      2.4,
      1.7,
      1.25
+    ],
+    "steps": [
+     3.2
     ]
    },
    {
@@ -14128,6 +14144,9 @@
      2.4,
      1.7,
      1.25
+    ],
+    "steps": [
+     2
     ]
    },
    {
@@ -14139,6 +14158,9 @@
      2.4,
      1.7,
      1.25
+    ],
+    "steps": [
+     2
     ]
    }
   ]
@@ -14276,8 +14298,8 @@
     "дзюдо"
    ],
    [
-    "хоум-ран",
-    "бейсбол"
+    "буллит",
+    "хоккей"
    ],
    [
     "аксель",
@@ -14312,14 +14334,14 @@
   "sources": [
    "https://en.wikipedia.org/wiki/Albatross_(golf)",
    "https://en.wikipedia.org/wiki/Ippon",
-   "https://en.wikipedia.org/wiki/Home_run",
    "https://en.wikipedia.org/wiki/Axel_jump",
    "https://en.wikipedia.org/wiki/Spare_(bowling)",
    "https://en.wikipedia.org/wiki/Wicket",
    "https://en.wikipedia.org/wiki/Curling",
    "https://en.wikipedia.org/wiki/Pit_stop",
    "https://en.wikipedia.org/wiki/Touché",
-   "https://en.wikipedia.org/wiki/Touchdown"
+   "https://en.wikipedia.org/wiki/Touchdown",
+   "https://ru.wikipedia.org/wiki/Буллит"
   ]
  },
  {
@@ -15958,24 +15980,24 @@
   ],
   "items": [
    [
-    "Гренландия",
-    "Дания"
+    "Таити",
+    "Франция"
    ],
    [
-    "Шпицберген",
-    "Норвегия"
+    "Кюрасао",
+    "Нидерланды"
    ],
    [
     "Мадейра",
     "Португалия"
    ],
    [
-    "Корсика",
-    "Франция"
+    "Хайнань",
+    "Китай"
    ],
    [
-    "Сардиния",
-    "Италия"
+    "Гуам",
+    "США"
    ],
    [
     "Тасмания",
@@ -15998,19 +16020,18 @@
     "Испания"
    ]
   ],
-  "note": "Гренландия -- автономная территория в составе Королевства Дания; Занзибар -- полуавтономный регион Танзании. Корсика и Сардиния разделены проливом шириной около 11 км, но страны у них разные.",
+  "note": "Таити -- часть Французской Полинезии, заморской территории Франции; Кюрасао -- самоуправляемая страна в составе Королевства Нидерландов; Гуам -- неинкорпорированная территория США; Занзибар -- полуавтономный регион Танзании.",
   "sources": [
-   "https://en.wikipedia.org/wiki/Greenland",
-   "https://en.wikipedia.org/wiki/Svalbard",
    "https://en.wikipedia.org/wiki/Madeira",
-   "https://en.wikipedia.org/wiki/Corsica",
-   "https://en.wikipedia.org/wiki/Sardinia",
    "https://en.wikipedia.org/wiki/Tasmania",
    "https://en.wikipedia.org/wiki/Socotra",
    "https://en.wikipedia.org/wiki/Easter_Island",
    "https://en.wikipedia.org/wiki/Zanzibar",
    "https://en.wikipedia.org/wiki/Mallorca",
-   "https://en.wikipedia.org/wiki/Strait_of_Bonifacio"
+   "https://en.wikipedia.org/wiki/Tahiti",
+   "https://en.wikipedia.org/wiki/Cura%C3%A7ao",
+   "https://en.wikipedia.org/wiki/Hainan",
+   "https://en.wikipedia.org/wiki/Guam"
   ]
  },
  {

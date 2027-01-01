@@ -8995,6 +8995,9 @@ export const DAYS = [
       "img": "img/dance-zoom/0.jpg",
       "credit": "Coquimbo58, CC BY-SA 4.0",
       "link": "https://commons.wikimedia.org/wiki/File:Tango_dancers_in_Montevideo.png",
+      "steps": [
+       2
+      ],
       "crops": [
        1.89,
        1.7,
@@ -9011,6 +9014,9 @@ export const DAYS = [
       "img": "img/dance-zoom/1.jpg",
       "credit": "см. страницу файла (Attribution)",
       "link": "https://commons.wikimedia.org/wiki/File:Belen_maya.jpg",
+      "steps": [
+       2
+      ],
       "crops": [
        1.67,
        1.67,
@@ -9029,6 +9035,9 @@ export const DAYS = [
       "img": "img/dance-zoom/2.jpg",
       "credit": "Brendan from Vancouver , Canada, CC BY 2.0",
       "link": "https://commons.wikimedia.org/wiki/File:The_Can_Can_-_Flickr_-_Dance_Photographer_-_Brendan_Lally.jpg",
+      "steps": [
+       2
+      ],
       "crops": [
        2.4,
        1.7,
@@ -9047,6 +9056,9 @@ export const DAYS = [
       "img": "img/dance-zoom/3.jpg",
       "credit": "Merrett, Joseph Jenner, 1816-1854., общественное достояние",
       "link": "https://commons.wikimedia.org/wiki/File:MaoriWardanceKahuroa.jpg",
+      "steps": [
+       3.2
+      ],
       "crops": [
        2.4,
        1.7,
@@ -9055,20 +9067,19 @@ export const DAYS = [
      },
      {
       "q": "Картинка 5",
-      "a": "хула",
+      "a": "танец живота",
       "alt": [
-       "хула-хула",
-       "хулу",
-       "гавайский танец",
-       "hula"
+       "беллиданс",
+       "белли-данс",
+       "восточный танец",
+       "belly dance",
+       "bellydance"
       ],
       "img": "img/dance-zoom/4.jpg",
-      "credit": "Ron Ardis, CC BY-SA 2.0",
-      "link": "https://commons.wikimedia.org/wiki/File:Hula_Kahiko_Hawaii_Volcanoes_National_Park_01.jpg",
-      "crops": [
-       2.4,
-       1.7,
-       1.25
+      "credit": "Dan Lundberg, CC BY-SA 2.0",
+      "link": "https://commons.wikimedia.org/wiki/File:20111110_Egypt_0421_Cairo_dinner_cruise_(cropped).jpg",
+      "steps": [
+       2
       ]
      },
      {
@@ -9081,6 +9092,9 @@ export const DAYS = [
       "img": "img/dance-zoom/5.jpg",
       "credit": "Johann Moritz Rugendas, общественное достояние",
       "link": "https://commons.wikimedia.org/wiki/File:Rugendasroda.jpg",
+      "steps": [
+       2
+      ],
       "crops": [
        2.4,
        1.7,
@@ -9089,22 +9103,17 @@ export const DAYS = [
      },
      {
       "q": "Картинка 7",
-      "a": "чечётка",
+      "a": "балет",
       "alt": [
-       "степ",
-       "тэп",
-       "степ-данс",
-       "тэп-данс",
-       "tap dance",
-       "tap"
+       "классический балет",
+       "классический танец",
+       "ballet"
       ],
       "img": "img/dance-zoom/6.jpg",
-      "credit": "Jack Delano, общественное достояние",
-      "link": "https://commons.wikimedia.org/wiki/File:Iowatapdancers.jpg",
-      "crops": [
-       2.4,
-       1.7,
-       1.25
+      "credit": "Lambtron, CC BY-SA 4.0",
+      "link": "https://commons.wikimedia.org/wiki/File:EnPointeFoot.jpg",
+      "steps": [
+       2
       ]
      },
      {
@@ -9123,6 +9132,9 @@ export const DAYS = [
       "img": "img/dance-zoom/7.jpg",
       "credit": "BugWarp, CC BY-SA 4.0",
       "link": "https://commons.wikimedia.org/wiki/File:Dancesport_at_the_2018_Summer_Youth_Olympics_%E2%80%93_Mixed_Team_%E2%80%93_Battle_for_3rd_Place_(53).jpeg",
+      "steps": [
+       3.2
+      ],
       "crops": [
        2.4,
        1.7,
@@ -9144,6 +9156,9 @@ export const DAYS = [
       "img": "img/dance-zoom/8.jpg",
       "credit": "John Benson, CC BY 2.0",
       "link": "https://commons.wikimedia.org/wiki/File:Trinity_Academy_of_Irish_Dance.jpg",
+      "steps": [
+       2
+      ],
       "crops": [
        2.4,
        1.7,
@@ -9162,6 +9177,9 @@ export const DAYS = [
       "img": "img/dance-zoom/9.jpg",
       "credit": "Simon Bonaventure, CC BY-SA 2.0",
       "link": "https://commons.wikimedia.org/wiki/File:Sirtaki_at_Accroches_coeurs.jpg",
+      "steps": [
+       2
+      ],
       "crops": [
        2.4,
        1.7,
@@ -9177,13 +9195,13 @@ export const DAYS = [
     "section": "География",
     "engine": "pairs",
     "prompt": "Сопоставьте остров со страной, которой он принадлежит.",
-    "note": "Гренландия -- автономная территория в составе Королевства Дания; Занзибар -- полуавтономный регион Танзании. Корсика и Сардиния разделены проливом шириной около 11 км, но страны у них разные.",
+    "note": "Таити -- часть Французской Полинезии, заморской территории Франции; Кюрасао -- самоуправляемая страна в составе Королевства Нидерландов; Гуам -- неинкорпорированная территория США; Занзибар -- полуавтономный регион Танзании.",
     "left": [
-     "Гренландия",
-     "Шпицберген",
+     "Таити",
+     "Кюрасао",
      "Мадейра",
-     "Корсика",
-     "Сардиния",
+     "Хайнань",
+     "Гуам",
      "Тасмания",
      "Сокотра",
      "Остров Пасхи",
@@ -9191,11 +9209,11 @@ export const DAYS = [
      "Майорка"
     ],
     "right": [
-     "Дания",
-     "Норвегия",
-     "Португалия",
      "Франция",
-     "Италия",
+     "Нидерланды",
+     "Португалия",
+     "Китай",
+     "США",
      "Австралия",
      "Йемен",
      "Чили",
@@ -9303,7 +9321,7 @@ export const DAYS = [
     "left": [
      "альбатрос",
      "иппон",
-     "хоум-ран",
+     "буллит",
      "аксель",
      "спэр",
      "уикет",
@@ -9315,7 +9333,7 @@ export const DAYS = [
     "right": [
      "гольф",
      "дзюдо",
-     "бейсбол",
+     "хоккей",
      "фигурное катание",
      "боулинг",
      "крикет",
